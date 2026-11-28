@@ -1,62 +1,50 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-28T10:42:17Z",
+  "gerado_em": "2026-11-28T23:43:05Z",
   "data": "2026-11-28",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "Saídas dos ETFs de BTC à vista em novembro já passam de US$ 5 bi, segundo a Investing.com",
+      "texto": "ETFs de BTC à vista têm 8ª sessão seguida de saídas (US$ 389 mi na sexta, IBIT US$ 327 mi); novembro soma recorde de US$ 5,78 bi",
       "categoria": "cripto",
-      "fonte": "Investing.com",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180"
+      "fonte": "BigGo Finance (dados SoSoValue)",
+      "url": "https://finance.biggo.com/news/627a634c-87f0-43bc-a27b-cf0e2b8dd6c4"
     },
     {
-      "texto": "Baleias (1.000 a 10.000 BTC) acumularam 121.117 BTC entre 30/09 e 21/11 enquanto o preço caía 29,5%, segundo a CryptoQuant",
-      "categoria": "cripto",
-      "fonte": "Investing.com (citando CryptoQuant)",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180"
+      "texto": "CENTCOM nega alegações iranianas de ataque ao USS Abraham Lincoln, retomada de petroleiros e pedágio de US$ 2,5 mi por navio em Hormuz",
+      "categoria": "geopolitica",
+      "fonte": "The Boston Report",
+      "url": "https://thebostonreport.com/2026/11/28/centcom-rejects-iran-claims-uss-abraham-lincoln-hormuz-toll"
     },
     {
-      "texto": "Binance concluiu em 26/11 a retomada dos saques, quase quatro semanas após o hack de 29/10; poucas redes seguem pausadas",
-      "categoria": "cripto",
-      "fonte": "crypto.news",
-      "url": "https://crypto.news/bitcoin-60k-binance-sec-tokenized-stocks-weekly-recap/"
+      "texto": "Caso Kuwait: Tajani diz que italianos morreram por estilhaços de drone interceptado; Irã fala em \"false flag\" e Von der Leyen pede mais pressão sobre Teerã",
+      "categoria": "geopolitica",
+      "fonte": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike"
     },
     {
-      "texto": "Golfo: CENTCOM diz ter desviado 158 navios e desabilitado seis no bloqueio ao Irã; IRGC alega petroleiros atingidos por minas perto de Khasab (sem confirmação)",
+      "texto": "Arábia Saudita diz ter derrubado míssil de cruzeiro houthi rumo a Riad; mídia houthi relata ataque saudita em Sanaa; UKMTO informa navio tomado perto de Balhaf (Iêmen)",
       "categoria": "geopolitica",
       "fonte": "Gulf News",
-      "url": "https://gulfnews.com/uae/uae-residents-update-regional-tensions-mecca-pact-and-hormuz-standoff-1.500763959"
+      "url": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
     },
     {
-      "texto": "Kuwait convocou o embaixador do Irã após ataque de drone em 26/11 que matou dois italianos; Itália diz que o drone era de fabricação iraniana, Teerã nega",
-      "categoria": "geopolitica",
-      "fonte": "Gulf News",
-      "url": "https://gulfnews.com/uae/uae-residents-update-regional-tensions-mecca-pact-and-hormuz-standoff-1.500763959"
-    },
-    {
-      "texto": "OPEP+ se reúne domingo (29/11) e deve manter as metas de produção do 1º trimestre de 2027, segundo fontes",
+      "texto": "OPEP+ faz quatro reuniões neste domingo (29/11) com acordo de princípio para manter as metas do 1º tri de 2027; Iraque e Cazaquistão contestam revisão de capacidade",
       "categoria": "agenda",
-      "fonte": "JBizNews",
-      "url": "https://jbiznews.com/opec-set-to-keep-q1-2027-output-targets-unchanged-at-sunday-meeting-sources-say/"
-    },
-    {
-      "texto": "Comitê consultivo de investidores da SEC discute ações americanas tokenizadas em 03/12, a partir das 11h30 de Brasília (09h30 em Nova York)",
-      "categoria": "agenda",
-      "fonte": "crypto.news",
-      "url": "https://crypto.news/bitcoin-60k-binance-sec-tokenized-stocks-weekly-recap/"
+      "fonte": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC devolve o repique e cai de 62.125 para 58.719 com liquidações de US$ 478 mi e vencimento de ~US$ 7 bi em opções na Deribit; 59.224 às 07h40 (−3,78% em 24 h)",
+      "texto": "BTC estável perto de 60.000 no sábado: 59.324 às 20h40 (−0,75% em 24 h), após queda de 26,3% desde 28/10",
       "categoria": "cripto",
-      "fonte": "Investing.com; precos.json (Yahoo/Deribit)",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180"
+      "fonte": "Cryptonomist; precos.json (Yahoo/Deribit)",
+      "url": "https://en.cryptonomist.ch/2026/11/28/bitcoin-price-decline-3/"
     },
     {
-      "texto": "DVOL sobe para 53,3 (+8,8% em 24 h) com a queda do BTC",
+      "texto": "DVOL em 54,3 (+5,3% em 24 h)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)",
       "url": "https://www.deribit.com/statistics/BTC/volatility-index"
@@ -68,7 +56,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta em 09/12 segue quase toda precificada e o yield de 30 anos está em 5,32%",
+      "porque": "Alta em 09/12 segue quase toda precificada; sem novidade no fim de semana",
       "revisao": "2026-12-09"
     },
     {
@@ -76,28 +64,28 @@
       "tema": "Repique de risco na Ásia e em Wall Street",
       "vies": "bull",
       "peso": 2,
-      "porque": "S&P 500 teve a melhor semana desde abril de 2025, SOX +4,7% e VIX abaixo de 25 na sexta"
+      "porque": "Sexta fechou com NQ +2,55%, SOX +4,69%, KOSPI +4,34% e VIX −11%; reabertura no domingo testa a continuidade"
     },
     {
       "chave": "selloff-semis-ia",
       "tema": "Sell-off de semis e dúvidas sobre IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "Repique recuperou só ~12% da queda de 24% no mês"
+      "porque": "SOX fez mínima de 3 meses em 25/11; repique recuperou só parte da queda do mês"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Bloqueio dos EUA, ataque no Kuwait e alegações de minas em Hormuz; OPEP+ se reúne no domingo (29/11)"
+      "porque": "Bloqueio dos EUA, caso Kuwait, troca de ataques Arábia Saudita-Houthis e navio tomado no Iêmen; OPEP+ no domingo (29/11)"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC perto de 60.000",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC cai 3,8% em 24 h, abaixo de 60.000, com US$ 478 mi em liquidações e saídas de ETFs acima de US$ 5 bi no mês"
+      "porque": "BTC abaixo de 60.000 com saídas recordes de US$ 5,78 bi dos ETFs em novembro e 8 sessões seguidas de resgates"
     },
     {
       "chave": "payroll-04-12",
