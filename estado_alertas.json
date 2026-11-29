@@ -1,16 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "VIX|acima|acima|2026-11-19": {
-      "em": "2026-11-19T21:20:23Z",
-      "status": "enviado",
-      "texto": "⚠️ VIX em 29,08 (gatilho: acima de 25,0)"
-    },
-    "noticia|2026-10-29-hack-binance": {
-      "em": "2026-11-19T21:20:29Z",
-      "status": "expirado",
-      "texto": "Hack de cerca de US$ 6,3 bi na Binance"
-    },
     "KOSPI|variacao_dia_pct|queda|2026-11-20": {
       "em": "2026-11-20T02:57:19Z",
       "status": "enviado",
@@ -140,6 +130,11 @@
       "em": "2026-11-27T18:03:27Z",
       "status": "enviado",
       "texto": "🟢 SOX +4,7% no dia (gatilho: alta > 4,0%) · 9.186,71"
+    },
+    "noticia|2026-10-29-hack-binance": {
+      "em": "2026-11-29T23:41:36Z",
+      "status": "expirado",
+      "texto": "Hack de cerca de US$ 6,3 bi na Binance"
     }
   },
   "ultima_config_valida": {
