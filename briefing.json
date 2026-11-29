@@ -1,47 +1,77 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-29T10:42:29Z",
+  "gerado_em": "2026-11-29T23:44:12Z",
   "data": "2026-11-29",
-  "janela": "manha",
-  "modo": "fim_de_semana",
+  "janela": "noite",
+  "modo": "domingo_noite",
   "fatos_relevantes": [
     {
-      "texto": "Chefe do Exército do Irã, Amir Hatami, diz na mensagem do Dia da Marinha que Hormuz seguirá fechado até as condições de Teerã serem atendidas",
-      "categoria": "geopolitica",
-      "fonte": "Gulf News",
-      "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+      "texto": "OPEP+ mantém as metas de produção no 1º tri de 2027, mas adia as cotas de 2027 para a reunião de junho de 2027 após disputa de capacidade com Iraque e Cazaquistão",
+      "categoria": "mercados",
+      "fonte": "Reuters (via AOL)",
+      "url": "https://www.aol.com/articles/opec-set-keep-oil-output-082814000.html"
     },
     {
-      "texto": "Coalizão saudita diz ter interceptado três mísseis balísticos houthis rumo à Província Oriental e a Riad neste domingo (29/11) e promete resposta; no sábado foram cinco",
+      "texto": "Guarda Revolucionária do Irã diz que dois petroleiros bateram em minas em Hormuz neste domingo (29/11); sem confirmação independente, e o CENTCOM nega o fechamento do estreito",
       "categoria": "geopolitica",
-      "fonte": "Express Tribune (Anadolu)",
-      "url": "https://tribune.com.pk/story/2642949/saudi-led-coalition-says-it-intercepted-three-houthi-missiles-vows-response"
+      "fonte": "ABC News",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
     },
     {
-      "texto": "OPEP+ abre hoje (29/11) às 10h de Brasília (13h GMT) a primeira de quatro reuniões, com acordo de princípio para manter as metas do 1º tri de 2027",
+      "texto": "Houthis dizem ter atacado o porto saudita de Jidá por volta das 16h de Brasília; coalizão saudita afirma ter destruído 24 alvos houthis no domingo",
+      "categoria": "geopolitica",
+      "fonte": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-29-2026"
+    },
+    {
+      "texto": "Fed em período de silêncio até 10/12; decisão em 09/12 às 16h de Brasília e coletiva de Warsh às 16h30; ata de novembro viu novas altas como prováveis",
+      "categoria": "bc",
+      "fonte": "MarketReview",
+      "url": "https://www.marketreview.com/news/fed-december-2026-blackout/"
+    },
+    {
+      "texto": "Terça (01/12): ISM industrial e JOLTS às 12h de Brasília (consenso ISM 55,2) e balanço da Marvell após o fechamento; quarta (02/12): ADP às 10h15 (consenso 80 mil)",
       "categoria": "agenda",
-      "fonte": "Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/11/opec-expected-hold-q1-2027-output-steady-amid-disputes"
+      "fonte": "FXEmpire",
+      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
     },
     {
-      "texto": "Gasto online na Black Friday nos EUA bate recorde de US$ 13,1 bi, alta de 11% sobre 2025",
-      "categoria": "macro",
-      "fonte": "Gulf News",
-      "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
+      "texto": "Jensen Huang depõe a comissões da Câmara a portas fechadas em 01/12 e em audiência pública no Comitê Bancário do Senado em 03/12, sobre controles de exportação",
+      "categoria": "semis",
+      "fonte": "Engadget",
+      "url": "https://www.engadget.com/2325655/nvidia-jensen-huang-will-testify-publlicly-before-senators-on-december-3/"
+    },
+    {
+      "texto": "Payroll de novembro na sexta (04/12) às 10h30 de Brasília: consenso de +92 mil vagas (anterior 165 mil) e desemprego em 4,1%; ISM de serviços na quinta (03/12) às 12h",
+      "categoria": "agenda",
+      "fonte": "FXEmpire",
+      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+    },
+    {
+      "texto": "CPI de novembro sai em 10/12 às 10h30 de Brasília, um dia depois da decisão do Fed",
+      "categoria": "agenda",
+      "fonte": "MarketReview",
+      "url": "https://www.marketreview.com/news/fed-december-2026-blackout/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC recua para 58.346 às 07h40 deste domingo (−1,48% em 24 h), abaixo dos 59.345 de sábado; ETFs de ETH também somam 9 sessões de saídas",
-      "categoria": "cripto",
-      "fonte": "Wisevoter; precos.json (Yahoo/Deribit)",
-      "url": "https://wisevoter.com/world/2026/11/29/bitcoin-ether-slide-spot-etf-outflows"
+      "texto": "Futuros reabrem em alta no domingo (29/11): NQ em 26.930,5 (+0,62%) e ES em 7.340,25 (+0,44%) às 20h30 de Brasília",
+      "categoria": "mercados",
+      "fonte": "precos.json (Yahoo/Deribit)",
+      "url": "https://finance.yahoo.com/quote/NQ=F"
     },
     {
-      "texto": "DVOL em 55,9 (+5,0% em 24 h)",
-      "categoria": "marco_preco",
-      "fonte": "precos.json (Yahoo/Deribit)",
-      "url": "https://www.deribit.com/statistics/BTC/volatility-index"
+      "texto": "BTC em 59.840 às 20h41 (+0,87% em 24 h) após novembro com saídas recorde de US$ 5,78 bi dos ETFs à vista; índice de medo e ganância em 11",
+      "categoria": "cripto",
+      "fonte": "crypto.news; precos.json (Yahoo/Deribit)",
+      "url": "https://crypto.news/bitcoin-price-etf-outflows-market-bottom/"
+    },
+    {
+      "texto": "Rial iraniano cai à mínima recorde de 3 milhões por dólar; presidente do Irã diz que o país está em guerra econômica",
+      "categoria": "geopolitica",
+      "fonte": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-29-2026"
     }
   ],
   "pontos_sugeridos": [
@@ -50,7 +80,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta em 09/12 segue quase toda precificada; sem novidade no fim de semana",
+      "porque": "Alta em 09/12 segue esperada e a ata viu novas altas; payroll (04/12) é o último dado antes do silêncio terminar",
       "revisao": "2026-12-09"
     },
     {
@@ -58,35 +88,35 @@
       "tema": "Repique de risco na Ásia e em Wall Street",
       "vies": "bull",
       "peso": 2,
-      "porque": "Sexta fechou com NQ +2,55%, SOX +4,69%, KOSPI +4,34% e VIX −11%; reabertura hoje à noite testa a continuidade"
+      "porque": "Semana passada com Nasdaq +6,68%; futuros reabrem em alta (NQ +0,62%, ES +0,44%)"
     },
     {
       "chave": "selloff-semis-ia",
       "tema": "Sell-off de semis e dúvidas sobre IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "SOX fez mínima de 3 meses em 25/11; repique recuperou só parte da queda do mês"
+      "porque": "SOX fez mínima de 3 meses em 25/11; Huang depõe no Congresso em 01/12 e 03/12 sobre exportações"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Irã reafirma Hormuz fechado e houthis seguem disparando mísseis contra a Arábia Saudita; OPEP+ reúne hoje (29/11)"
+      "porque": "Irã alega petroleiros atingidos por minas em Hormuz e houthis atacam Jidá; OPEP+ não alivia oferta"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC abaixo de 60.000",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC cede para 58.346 no domingo, com saídas recordes dos ETFs em novembro e 8 sessões seguidas de resgates"
+      "porque": "BTC segue perto de 59.800, com saídas recorde dos ETFs em novembro e 17 dias de medo extremo"
     },
     {
       "chave": "payroll-04-12",
       "tema": "Payroll de novembro em 04/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Último dado forte antes do Fed; acima de +90 mil reforça a alta → bear, dado fraco → bull",
+      "porque": "Consenso de +92 mil; dado acima reforça a alta do Fed → bear, dado fraco → bull",
       "revisao": "2026-12-04"
     }
   ],
