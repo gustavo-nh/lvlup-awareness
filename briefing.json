@@ -1,50 +1,44 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-28T23:43:05Z",
-  "data": "2026-11-28",
-  "janela": "noite",
+  "gerado_em": "2026-11-29T10:42:29Z",
+  "data": "2026-11-29",
+  "janela": "manha",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "ETFs de BTC à vista têm 8ª sessão seguida de saídas (US$ 389 mi na sexta, IBIT US$ 327 mi); novembro soma recorde de US$ 5,78 bi",
-      "categoria": "cripto",
-      "fonte": "BigGo Finance (dados SoSoValue)",
-      "url": "https://finance.biggo.com/news/627a634c-87f0-43bc-a27b-cf0e2b8dd6c4"
-    },
-    {
-      "texto": "CENTCOM nega alegações iranianas de ataque ao USS Abraham Lincoln, retomada de petroleiros e pedágio de US$ 2,5 mi por navio em Hormuz",
-      "categoria": "geopolitica",
-      "fonte": "The Boston Report",
-      "url": "https://thebostonreport.com/2026/11/28/centcom-rejects-iran-claims-uss-abraham-lincoln-hormuz-toll"
-    },
-    {
-      "texto": "Caso Kuwait: Tajani diz que italianos morreram por estilhaços de drone interceptado; Irã fala em \"false flag\" e Von der Leyen pede mais pressão sobre Teerã",
-      "categoria": "geopolitica",
-      "fonte": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike"
-    },
-    {
-      "texto": "Arábia Saudita diz ter derrubado míssil de cruzeiro houthi rumo a Riad; mídia houthi relata ataque saudita em Sanaa; UKMTO informa navio tomado perto de Balhaf (Iêmen)",
+      "texto": "Chefe do Exército do Irã, Amir Hatami, diz na mensagem do Dia da Marinha que Hormuz seguirá fechado até as condições de Teerã serem atendidas",
       "categoria": "geopolitica",
       "fonte": "Gulf News",
-      "url": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810"
+      "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
     },
     {
-      "texto": "OPEP+ faz quatro reuniões neste domingo (29/11) com acordo de princípio para manter as metas do 1º tri de 2027; Iraque e Cazaquistão contestam revisão de capacidade",
+      "texto": "Coalizão saudita diz ter interceptado três mísseis balísticos houthis rumo à Província Oriental e a Riad neste domingo (29/11) e promete resposta; no sábado foram cinco",
+      "categoria": "geopolitica",
+      "fonte": "Express Tribune (Anadolu)",
+      "url": "https://tribune.com.pk/story/2642949/saudi-led-coalition-says-it-intercepted-three-houthi-missiles-vows-response"
+    },
+    {
+      "texto": "OPEP+ abre hoje (29/11) às 10h de Brasília (13h GMT) a primeira de quatro reuniões, com acordo de princípio para manter as metas do 1º tri de 2027",
       "categoria": "agenda",
-      "fonte": "Business Recorder (Reuters)",
-      "url": "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady"
+      "fonte": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/11/opec-expected-hold-q1-2027-output-steady-amid-disputes"
+    },
+    {
+      "texto": "Gasto online na Black Friday nos EUA bate recorde de US$ 13,1 bi, alta de 11% sobre 2025",
+      "categoria": "macro",
+      "fonte": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC estável perto de 60.000 no sábado: 59.324 às 20h40 (−0,75% em 24 h), após queda de 26,3% desde 28/10",
+      "texto": "BTC recua para 58.346 às 07h40 deste domingo (−1,48% em 24 h), abaixo dos 59.345 de sábado; ETFs de ETH também somam 9 sessões de saídas",
       "categoria": "cripto",
-      "fonte": "Cryptonomist; precos.json (Yahoo/Deribit)",
-      "url": "https://en.cryptonomist.ch/2026/11/28/bitcoin-price-decline-3/"
+      "fonte": "Wisevoter; precos.json (Yahoo/Deribit)",
+      "url": "https://wisevoter.com/world/2026/11/29/bitcoin-ether-slide-spot-etf-outflows"
     },
     {
-      "texto": "DVOL em 54,3 (+5,3% em 24 h)",
+      "texto": "DVOL em 55,9 (+5,0% em 24 h)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)",
       "url": "https://www.deribit.com/statistics/BTC/volatility-index"
@@ -64,7 +58,7 @@
       "tema": "Repique de risco na Ásia e em Wall Street",
       "vies": "bull",
       "peso": 2,
-      "porque": "Sexta fechou com NQ +2,55%, SOX +4,69%, KOSPI +4,34% e VIX −11%; reabertura no domingo testa a continuidade"
+      "porque": "Sexta fechou com NQ +2,55%, SOX +4,69%, KOSPI +4,34% e VIX −11%; reabertura hoje à noite testa a continuidade"
     },
     {
       "chave": "selloff-semis-ia",
@@ -78,14 +72,14 @@
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Bloqueio dos EUA, caso Kuwait, troca de ataques Arábia Saudita-Houthis e navio tomado no Iêmen; OPEP+ no domingo (29/11)"
+      "porque": "Irã reafirma Hormuz fechado e houthis seguem disparando mísseis contra a Arábia Saudita; OPEP+ reúne hoje (29/11)"
     },
     {
       "chave": "fraqueza-btc",
-      "tema": "BTC perto de 60.000",
+      "tema": "BTC abaixo de 60.000",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC abaixo de 60.000 com saídas recordes de US$ 5,78 bi dos ETFs em novembro e 8 sessões seguidas de resgates"
+      "porque": "BTC cede para 58.346 no domingo, com saídas recordes dos ETFs em novembro e 8 sessões seguidas de resgates"
     },
     {
       "chave": "payroll-04-12",
