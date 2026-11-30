@@ -1,71 +1,71 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-30T10:44:10Z",
+  "gerado_em": "2026-11-30T23:44:12Z",
   "data": "2026-11-30",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "CENTCOM diz ter destruído um drone naval iraniano que tentava lançar minas em Hormuz (anúncio por volta de 00h de 30/11 em Brasília); Irã alega um terceiro petroleiro atingido por mina no domingo",
-      "categoria": "geopolitica",
-      "fonte": "ABC News",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-    },
-    {
-      "texto": "Chanceler Araghchi diz que a proposta do Irã de reabrir Hormuz em dois dias segue de pé se os EUA aceitarem as exigências, mas sem novidades nas conversas com Washington",
-      "categoria": "geopolitica",
-      "fonte": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
-    },
-    {
-      "texto": "CME FedWatch mostra 95,8% de chance de alta de 0,25 p.p. em dezembro; dólar sobe 2,3% em novembro, melhor mês desde junho",
-      "categoria": "bc",
-      "fonte": "Investing.com (via Yahoo Finance)",
-      "url": "https://ca.finance.yahoo.com/news/asia-fx-muted-dollar-drifts-044901738.html"
-    },
-    {
-      "texto": "MSCI retira Strategy (MSTR) e Metaplanet de seus índices no fechamento de hoje (30/11)",
-      "categoria": "cripto",
-      "fonte": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
-    },
-    {
-      "texto": "Nasdaq começa a operar 23 horas por dia útil a partir de domingo (06/12) às 23h de Brasília (21h em Nova York)",
+      "texto": "ISM industrial de novembro sai amanhã (01/12) às 12h de Brasília (10h em Nova York), consenso 55,0 (anterior 55,5); JOLTS de outubro no mesmo horário",
       "categoria": "agenda",
-      "fonte": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
+      "fonte": "ZeroHedge",
+      "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+    },
+    {
+      "texto": "Jensen Huang depõe a portas fechadas em comitês da Câmara dos EUA amanhã (01/12) e em audiência pública no Comitê Bancário do Senado na quinta (03/12)",
+      "categoria": "semis",
+      "fonte": "ZeroHedge",
+      "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+    },
+    {
+      "texto": "Marvell divulga o balanço do 3º tri fiscal amanhã (01/12), com teleconferência às 18h30 de Brasília (13h30 na Califórnia)",
+      "categoria": "semis",
+      "fonte": "Marvell (RI)",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+    },
+    {
+      "texto": "Houthis dizem ter atacado o porto de Jidá e duas instalações de gás sauditas no domingo (29/11), sem confirmação de Riad; coalizão saudita diz ter destruído alvos no porto de Ras Isa",
+      "categoria": "geopolitica",
+      "fonte": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port"
+    },
+    {
+      "texto": "OPEP+ deixa a próxima decisão de produção para 06/06/2027 (ou antes, se o mercado permitir); Brent caminha para queda de cerca de 18% em novembro",
+      "categoria": "mercados",
+      "fonte": "Energy News Beat",
+      "url": "https://energynewsbeat.co/crude-oil/both-escape-routes-under-fire-hormuz-mines-and-houthi-threats-to-saudi-red-sea-ports/"
+    },
+    {
+      "texto": "Strategy comprou 1.195 BTC (US$ 71,5 mi, preço médio de 59.842) entre 23 e 29/11 e chega a 852.500 BTC, no dia em que sai dos índices MSCI",
+      "categoria": "cripto",
+      "fonte": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/bitcoin-price-below-59000-strategy-msci-index-exit/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "KOSPI fecha em alta de 6,21% (5.221,17), com sidecar de compra às 00h16 de Brasília (12h16 em Seul), após bancos aceitarem ampliar o fundo de estabilização para 20 tri de wons",
+      "texto": "Wall Street fecha novembro em alta: Nasdaq +1,45% (24.479,21), S&P 500 +0,65% (7.344,73) e Dow +0,10%; S&P ainda recua cerca de 2,5% no mês",
       "categoria": "mercados",
-      "fonte": "Korea JoongAng Daily",
-      "url": "https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294"
+      "fonte": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
     },
     {
-      "texto": "Chips lideram na Ásia: SK hynix +11,44%, Samsung Electronics +7,04% e Kioxia +12,38%; Nikkei +2,32% (60.070,75)",
+      "texto": "SOX sobe 2,74% (9.438,7) com Micron, Broadcom, Seagate e Western Digital à frente; Marvell +7% antes do balanço e Nvidia perto da estabilidade",
       "categoria": "semis",
-      "fonte": "TradingKey",
-      "url": "https://www.tradingkey.com/analysis/stocks/more/262327193-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+      "fonte": "Vista Partners",
+      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
     },
     {
-      "texto": "Taiwan sobe 4,6% e Xangai 1,9%; Brent avança 1,5%, a US$ 92,19, com a tensão em Hormuz",
-      "categoria": "mercados",
-      "fonte": "AP (via ABC News)",
-      "url": "https://abcnews.com/Business/wireStory/asian-markets-advance-weeks-recovery-wall-street-138524025"
-    },
-    {
-      "texto": "Futuros em alta na manhã de segunda (30/11): NQ em 27.041,75 (+1,03%) e ES em 7.346,5 (+0,52%) às 07h31 de Brasília; VIX em 23,56",
+      "texto": "VIX cai 7,8% no dia, a 21,96; futuros à noite com NQ em 27.160,5 (+0,22%) e ES em 7.365,25 (+0,19%) às 20h30 de Brasília",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)",
-      "url": "https://finance.yahoo.com/quote/NQ=F"
+      "url": "https://finance.yahoo.com/quote/%5EVIX"
     },
     {
-      "texto": "BTC em 59.580 às 07h41 de Brasília (+2,12% em 24 h), ainda abaixo de 60.000; DVOL cai 5,4% em 24 h, a 52,88",
+      "texto": "BTC perde 59.000 durante o dia (58.873 às 12h49 de Brasília) e está em 59.687 às 20h41 (−0,34% em 24 h); DVOL em 52,24",
       "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit)",
-      "url": "https://www.deribit.com/futures/BTC-PERPETUAL"
+      "fonte": "CryptoTicker / precos.json (Yahoo/Deribit)",
+      "url": "https://cryptoticker.io/en/bitcoin-price-below-59000-strategy-msci-index-exit/"
     }
   ],
   "pontos_sugeridos": [
@@ -74,7 +74,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta em 09/12 com 95,8% de chance no FedWatch e dólar forte; payroll (04/12) é o último dado de peso antes da decisão",
+      "porque": "Mercado precifica alta de 0,25 p.p. em 09/12; Fed em período de silêncio e ISM, JOLTS e payroll desta semana são os últimos dados antes da decisão",
       "revisao": "2026-12-09"
     },
     {
@@ -82,35 +82,35 @@
       "tema": "Repique de risco na Ásia e em Wall Street",
       "vies": "bull",
       "peso": 2,
-      "porque": "KOSPI +6,21% com sidecar de compra, chips coreanos +7% a +11% e futuros em alta (NQ +1,03%)"
+      "porque": "Depois da Ásia, Nasdaq sobe 1,45% e SOX 2,74% no fechamento do mês; VIX recua para perto de 22"
     },
     {
       "chave": "selloff-semis-ia",
       "tema": "Sell-off de semis e dúvidas sobre IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "Tema perde força com a alta dos chips na Ásia, mas SOX segue perto da mínima de 3 meses e Huang depõe no Congresso em 01/12 e 03/12"
+      "porque": "Tema perde força com a alta dos chips, mas SOX segue longe da máxima e Huang depõe no Congresso em 01/12 e 03/12; Marvell divulga balanço em 01/12"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Irã alega terceiro petroleiro minado e EUA destroem drone que lançaria minas; Brent sobe 1,5% e conversas sem avanço"
+      "porque": "Minas em Hormuz sem avanço nas conversas EUA-Irã e Houthis alegam ataques a Jidá e a instalações de gás sauditas"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC abaixo de 60.000",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC repica 2% mas segue abaixo de 60.000 após saídas recorde dos ETFs; Strategy sai dos índices MSCI hoje"
+      "porque": "BTC não acompanha o repique das bolsas, chega a perder 59.000 e segue abaixo de 60.000 no dia da saída da Strategy dos índices MSCI"
     },
     {
       "chave": "payroll-04-12",
       "tema": "Payroll de novembro em 04/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Consenso perto de +90 mil; dado forte reforça a alta do Fed → bear, dado fraco → bull",
+      "porque": "Consenso de +90 mil (anterior +165 mil), sai às 10h30 de Brasília; dado forte reforça a alta do Fed → bear, dado fraco → bull",
       "revisao": "2026-12-04"
     }
   ],
