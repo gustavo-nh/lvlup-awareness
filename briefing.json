@@ -1,77 +1,71 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-29T23:44:12Z",
-  "data": "2026-11-29",
-  "janela": "noite",
-  "modo": "domingo_noite",
+  "gerado_em": "2026-11-30T10:44:10Z",
+  "data": "2026-11-30",
+  "janela": "manha",
+  "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "OPEP+ mantém as metas de produção no 1º tri de 2027, mas adia as cotas de 2027 para a reunião de junho de 2027 após disputa de capacidade com Iraque e Cazaquistão",
-      "categoria": "mercados",
-      "fonte": "Reuters (via AOL)",
-      "url": "https://www.aol.com/articles/opec-set-keep-oil-output-082814000.html"
-    },
-    {
-      "texto": "Guarda Revolucionária do Irã diz que dois petroleiros bateram em minas em Hormuz neste domingo (29/11); sem confirmação independente, e o CENTCOM nega o fechamento do estreito",
+      "texto": "CENTCOM diz ter destruído um drone naval iraniano que tentava lançar minas em Hormuz (anúncio por volta de 00h de 30/11 em Brasília); Irã alega um terceiro petroleiro atingido por mina no domingo",
       "categoria": "geopolitica",
       "fonte": "ABC News",
-      "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
     },
     {
-      "texto": "Houthis dizem ter atacado o porto saudita de Jidá por volta das 16h de Brasília; coalizão saudita afirma ter destruído 24 alvos houthis no domingo",
+      "texto": "Chanceler Araghchi diz que a proposta do Irã de reabrir Hormuz em dois dias segue de pé se os EUA aceitarem as exigências, mas sem novidades nas conversas com Washington",
       "categoria": "geopolitica",
-      "fonte": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-29-2026"
+      "fonte": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
     },
     {
-      "texto": "Fed em período de silêncio até 10/12; decisão em 09/12 às 16h de Brasília e coletiva de Warsh às 16h30; ata de novembro viu novas altas como prováveis",
+      "texto": "CME FedWatch mostra 95,8% de chance de alta de 0,25 p.p. em dezembro; dólar sobe 2,3% em novembro, melhor mês desde junho",
       "categoria": "bc",
-      "fonte": "MarketReview",
-      "url": "https://www.marketreview.com/news/fed-december-2026-blackout/"
+      "fonte": "Investing.com (via Yahoo Finance)",
+      "url": "https://ca.finance.yahoo.com/news/asia-fx-muted-dollar-drifts-044901738.html"
     },
     {
-      "texto": "Terça (01/12): ISM industrial e JOLTS às 12h de Brasília (consenso ISM 55,2) e balanço da Marvell após o fechamento; quarta (02/12): ADP às 10h15 (consenso 80 mil)",
+      "texto": "MSCI retira Strategy (MSTR) e Metaplanet de seus índices no fechamento de hoje (30/11)",
+      "categoria": "cripto",
+      "fonte": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
+    },
+    {
+      "texto": "Nasdaq começa a operar 23 horas por dia útil a partir de domingo (06/12) às 23h de Brasília (21h em Nova York)",
       "categoria": "agenda",
-      "fonte": "FXEmpire",
-      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
-    },
-    {
-      "texto": "Jensen Huang depõe a comissões da Câmara a portas fechadas em 01/12 e em audiência pública no Comitê Bancário do Senado em 03/12, sobre controles de exportação",
-      "categoria": "semis",
-      "fonte": "Engadget",
-      "url": "https://www.engadget.com/2325655/nvidia-jensen-huang-will-testify-publlicly-before-senators-on-december-3/"
-    },
-    {
-      "texto": "Payroll de novembro na sexta (04/12) às 10h30 de Brasília: consenso de +92 mil vagas (anterior 165 mil) e desemprego em 4,1%; ISM de serviços na quinta (03/12) às 12h",
-      "categoria": "agenda",
-      "fonte": "FXEmpire",
-      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
-    },
-    {
-      "texto": "CPI de novembro sai em 10/12 às 10h30 de Brasília, um dia depois da decisão do Fed",
-      "categoria": "agenda",
-      "fonte": "MarketReview",
-      "url": "https://www.marketreview.com/news/fed-december-2026-blackout/"
+      "fonte": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros reabrem em alta no domingo (29/11): NQ em 26.930,5 (+0,62%) e ES em 7.340,25 (+0,44%) às 20h30 de Brasília",
+      "texto": "KOSPI fecha em alta de 6,21% (5.221,17), com sidecar de compra às 00h16 de Brasília (12h16 em Seul), após bancos aceitarem ampliar o fundo de estabilização para 20 tri de wons",
+      "categoria": "mercados",
+      "fonte": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294"
+    },
+    {
+      "texto": "Chips lideram na Ásia: SK hynix +11,44%, Samsung Electronics +7,04% e Kioxia +12,38%; Nikkei +2,32% (60.070,75)",
+      "categoria": "semis",
+      "fonte": "TradingKey",
+      "url": "https://www.tradingkey.com/analysis/stocks/more/262327193-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+    },
+    {
+      "texto": "Taiwan sobe 4,6% e Xangai 1,9%; Brent avança 1,5%, a US$ 92,19, com a tensão em Hormuz",
+      "categoria": "mercados",
+      "fonte": "AP (via ABC News)",
+      "url": "https://abcnews.com/Business/wireStory/asian-markets-advance-weeks-recovery-wall-street-138524025"
+    },
+    {
+      "texto": "Futuros em alta na manhã de segunda (30/11): NQ em 27.041,75 (+1,03%) e ES em 7.346,5 (+0,52%) às 07h31 de Brasília; VIX em 23,56",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)",
       "url": "https://finance.yahoo.com/quote/NQ=F"
     },
     {
-      "texto": "BTC em 59.840 às 20h41 (+0,87% em 24 h) após novembro com saídas recorde de US$ 5,78 bi dos ETFs à vista; índice de medo e ganância em 11",
+      "texto": "BTC em 59.580 às 07h41 de Brasília (+2,12% em 24 h), ainda abaixo de 60.000; DVOL cai 5,4% em 24 h, a 52,88",
       "categoria": "cripto",
-      "fonte": "crypto.news; precos.json (Yahoo/Deribit)",
-      "url": "https://crypto.news/bitcoin-price-etf-outflows-market-bottom/"
-    },
-    {
-      "texto": "Rial iraniano cai à mínima recorde de 3 milhões por dólar; presidente do Irã diz que o país está em guerra econômica",
-      "categoria": "geopolitica",
-      "fonte": "Khaleej Times",
-      "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-29-2026"
+      "fonte": "precos.json (Yahoo/Deribit)",
+      "url": "https://www.deribit.com/futures/BTC-PERPETUAL"
     }
   ],
   "pontos_sugeridos": [
@@ -80,7 +74,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta em 09/12 segue esperada e a ata viu novas altas; payroll (04/12) é o último dado antes do silêncio terminar",
+      "porque": "Alta em 09/12 com 95,8% de chance no FedWatch e dólar forte; payroll (04/12) é o último dado de peso antes da decisão",
       "revisao": "2026-12-09"
     },
     {
@@ -88,35 +82,35 @@
       "tema": "Repique de risco na Ásia e em Wall Street",
       "vies": "bull",
       "peso": 2,
-      "porque": "Semana passada com Nasdaq +6,68%; futuros reabrem em alta (NQ +0,62%, ES +0,44%)"
+      "porque": "KOSPI +6,21% com sidecar de compra, chips coreanos +7% a +11% e futuros em alta (NQ +1,03%)"
     },
     {
       "chave": "selloff-semis-ia",
       "tema": "Sell-off de semis e dúvidas sobre IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "SOX fez mínima de 3 meses em 25/11; Huang depõe no Congresso em 01/12 e 03/12 sobre exportações"
+      "porque": "Tema perde força com a alta dos chips na Ásia, mas SOX segue perto da mínima de 3 meses e Huang depõe no Congresso em 01/12 e 03/12"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Irã alega petroleiros atingidos por minas em Hormuz e houthis atacam Jidá; OPEP+ não alivia oferta"
+      "porque": "Irã alega terceiro petroleiro minado e EUA destroem drone que lançaria minas; Brent sobe 1,5% e conversas sem avanço"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC abaixo de 60.000",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC segue perto de 59.800, com saídas recorde dos ETFs em novembro e 17 dias de medo extremo"
+      "porque": "BTC repica 2% mas segue abaixo de 60.000 após saídas recorde dos ETFs; Strategy sai dos índices MSCI hoje"
     },
     {
       "chave": "payroll-04-12",
       "tema": "Payroll de novembro em 04/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Consenso de +92 mil; dado acima reforça a alta do Fed → bear, dado fraco → bull",
+      "porque": "Consenso perto de +90 mil; dado forte reforça a alta do Fed → bear, dado fraco → bull",
       "revisao": "2026-12-04"
     }
   ],
