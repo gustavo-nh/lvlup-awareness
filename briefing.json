@@ -1,80 +1,68 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-01T10:43:10Z",
+  "gerado_em": "2026-12-01T23:42:56Z",
   "data": "2026-12-01",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Alta de 0,25 p.p. do Fed em 09/12 está totalmente precificada, segundo a Saxo, com o mercado posicionado para mais três altas no ciclo",
+      "texto": "Dados fortes nos EUA: ISM industrial de novembro em 55,4 (consenso 55,2) e JOLTS de outubro em 7,7 mi, acima do esperado; GDPNow do 4º tri sobe para 3,1% (de 1,9%)",
+      "categoria": "macro",
+      "fonte": "ISM / StockTitan / N Globe",
+      "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+    },
+    {
+      "texto": "Bancos tomaram cerca de US$ 65 bi na facilidade de recompra (SRF) do Fed em dois dias (US$ 42 bi na segunda e mais de US$ 23 bi na sexta)",
       "categoria": "bc",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+      "fonte": "N Globe",
+      "url": "https://nglobenews.com/en/article/us-stocks-december-rally-jolts-ism-pmi-treasury-five-percent-2026-12-01"
     },
     {
-      "texto": "Swaps de juros no Japão indicam cerca de 80% de chance de alta do BoJ em dezembro",
-      "categoria": "bc",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
-    },
-    {
-      "texto": "Guarda Revolucionária diz que dois petroleiros bateram em minas perto da costa de Omã nesta terça (01/12); relato sem confirmação independente",
-      "categoria": "geopolitica",
-      "fonte": "DPA (via Yahoo)",
-      "url": "https://www.yahoo.com/news/world/articles/iran-says-two-oil-tankers-093334065.html"
-    },
-    {
-      "texto": "Ataques a navios em Hormuz estão em nível recorde desde o início da guerra: mais de 35 incidentes em outubro e ao menos 22 em novembro; conversas EUA-Irã seguem travadas",
-      "categoria": "geopolitica",
-      "fonte": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886"
-    },
-    {
-      "texto": "Hoje (01/12) às 12h de Brasília (10h em Nova York): ISM industrial de novembro (consenso 55,2; anterior 55,5) e JOLTS de outubro (consenso 7,49 mi; anterior 7,52 mi)",
-      "categoria": "agenda",
-      "fonte": "Gotrade",
-      "url": "https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/"
-    },
-    {
-      "texto": "Jensen Huang tem sessão a portas fechadas com comitês da Câmara hoje às 11h de Brasília; Marvell (guidance de receita US$ 3,15 bi) e Okta divulgam balanço após o fechamento",
+      "texto": "Marvell supera estimativas no 3º tri (receita US$ 3,155 bi; LPA US$ 1,11) e projeta US$ 3,9 bi no 4º tri (consenso 3,73 bi), mas a ação cai no after-hours",
       "categoria": "semis",
-      "fonte": "Saxo / Gotrade",
-      "url": "https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/"
+      "fonte": "TipRanks",
+      "url": "https://www.tipranks.com/news/marvell-stock-slips-after-topping-q3-estimates-and-guidance"
     },
     {
-      "texto": "ETFs de BTC à vista nos EUA tiveram saída de US$ 5,8 bi em novembro, segundo a Saxo",
-      "categoria": "cripto",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+      "texto": "Jensen Huang, ex-CEO da Nvidia, depõe em audiência pública no Comitê Bancário do Senado na quinta (03/12), após sessão a portas fechadas na Câmara hoje",
+      "categoria": "agenda",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
+    },
+    {
+      "texto": "Berkshire Hathaway anuncia a morte de Warren Buffett, aos 96 anos",
+      "categoria": "mercados",
+      "fonte": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Ásia sobe com chips: KOSPI +1,21% (5.284,6), com SK Hynix e Samsung em alta, e Nikkei +0,47% (60.355,9); Hang Seng recua 0,8%",
-      "categoria": "mercados",
-      "fonte": "Saxo / precos.json (Yahoo/Deribit)",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+      "texto": "Chips têm o melhor início de dezembro em quase 30 anos: SOX +4,71% na sessão de 01/12, com Nvidia +2,7%, AMD e Micron +6% a +8%",
+      "categoria": "semis",
+      "fonte": "Yahoo Finance / precos.json (Yahoo/Deribit)",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html"
     },
     {
-      "texto": "Futuros em alta às 07h30 de Brasília: NQ em 27.206,8 (+0,39%) e ES em 7.373,8 (+0,31%); VIX recua para 21,18 (−3,55%)",
+      "texto": "Wall Street sobe pelo 3º dia: Nasdaq +1,3%, S&P 500 +0,8% e Dow +0,2%; VIX cai para 19,26 (−12,3%)",
       "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit)",
-      "url": "https://finance.yahoo.com/quote/NQ%3DF"
+      "fonte": "N Globe / precos.json (Yahoo/Deribit)",
+      "url": "https://nglobenews.com/en/article/us-stocks-december-rally-jolts-ism-pmi-treasury-five-percent-2026-12-01"
     },
     {
-      "texto": "Treasuries em queda: yield de 2 anos sobe 7 bps, a 4,775%, e o de 10 anos sobe 5 bps, para logo abaixo de 5%",
+      "texto": "Treasuries caem com os dados fortes: yield de 10 anos sobe 13 bps e volta acima de 5%; o de 2 anos sobe 10 bps",
       "categoria": "mercados",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+      "fonte": "N Globe",
+      "url": "https://nglobenews.com/en/article/us-stocks-december-rally-jolts-ism-pmi-treasury-five-percent-2026-12-01"
     },
     {
-      "texto": "Petróleo sobe com tensão em Hormuz: Brent +2,5% (US$ 92,50) e WTI +2,4% (US$ 84,40)",
-      "categoria": "mercados",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+      "texto": "Petróleo dispara após Irã dizer que três petroleiros bateram em minas ao sair de Hormuz: Brent fecha a US$ 94,79 (+4,8%) e WTI a US$ 86,41 (+4,9%)",
+      "categoria": "geopolitica",
+      "fonte": "US News America",
+      "url": "https://usnewsamerica.com/brent-settles-at-94-79-and-wti-at-86-41-as-hormuz-tanker-attacks-lift-oil-nearly-5/"
     },
     {
-      "texto": "BTC volta acima de 60.000 e está em 61.206 às 07h41 de Brasília (+2,73% em 24 h); DVOL cai para 47,42 (−10%)",
+      "texto": "BTC volta abaixo de 60.000: 59.553 às 20h41 de Brasília (−0,18% em 24 h); DVOL em 49,77",
       "categoria": "cripto",
       "fonte": "precos.json (Yahoo/Deribit)",
       "url": "https://www.deribit.com/futures/BTC-PERPETUAL"
@@ -86,37 +74,37 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta de 0,25 p.p. em 09/12 totalmente precificada e Treasury de 10 anos encostando em 5%; ISM, JOLTS e payroll desta semana são os últimos dados",
+      "porque": "ISM e JOLTS acima do esperado e Treasury de 10 anos de volta acima de 5% reforçam a alta precificada para a reunião de 08–09/12",
       "revisao": "2026-12-09"
     },
     {
       "chave": "repique-risco-asia",
-      "tema": "Repique de risco na Ásia e em Wall Street",
+      "tema": "Repique de risco puxado por chips",
       "vies": "bull",
       "peso": 2,
-      "porque": "KOSPI estende a alta puxado por chips e futuros de NQ e ES sobem antes da abertura; VIX abaixo de 22"
-    },
-    {
-      "chave": "selloff-semis-ia",
-      "tema": "Sell-off de semis e dúvidas sobre IA",
-      "vies": "bear",
-      "peso": 1,
-      "porque": "Tema perde força com o repique dos chips, mas SOX segue longe da máxima; Huang na Câmara e balanço da Marvell hoje",
-      "revisao": "2026-12-03"
+      "porque": "SOX +4,7%, Nasdaq +1,3% e terceiro dia de alta do S&P 500; VIX abaixo de 20"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Ataques em Hormuz em nível recorde, Irã relata dois petroleiros atingidos por minas e Brent sobe 2,5%; conversas travadas"
+      "porque": "Irã relata três petroleiros atingidos por minas na saída de Hormuz e Brent sobe 4,8%, para perto de US$ 95"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC abaixo das máximas e com saída de ETFs",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC recupera 61.000, mas ETFs perderam US$ 5,8 bi em novembro e o ativo segue longe da máxima de 3 meses (87.504)"
+      "porque": "BTC não sustenta 60.000 mesmo com o repique das ações e segue longe da máxima de 3 meses (87.504)"
+    },
+    {
+      "chave": "huang-senado-03-12",
+      "tema": "Huang no Senado em 03/12",
+      "vies": "neutro",
+      "peso": 1,
+      "porque": "Audiência pública após o repique dos chips; risco regulatório ou de exportação → bear, sessão sem novidades → bull",
+      "revisao": "2026-12-03"
     },
     {
       "chave": "payroll-04-12",
