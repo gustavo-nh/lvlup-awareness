@@ -1,71 +1,83 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-30T23:44:12Z",
-  "data": "2026-11-30",
-  "janela": "noite",
+  "gerado_em": "2026-12-01T10:43:10Z",
+  "data": "2026-12-01",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "ISM industrial de novembro sai amanhã (01/12) às 12h de Brasília (10h em Nova York), consenso 55,0 (anterior 55,5); JOLTS de outubro no mesmo horário",
-      "categoria": "agenda",
-      "fonte": "ZeroHedge",
-      "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+      "texto": "Alta de 0,25 p.p. do Fed em 09/12 está totalmente precificada, segundo a Saxo, com o mercado posicionado para mais três altas no ciclo",
+      "categoria": "bc",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
     },
     {
-      "texto": "Jensen Huang depõe a portas fechadas em comitês da Câmara dos EUA amanhã (01/12) e em audiência pública no Comitê Bancário do Senado na quinta (03/12)",
-      "categoria": "semis",
-      "fonte": "ZeroHedge",
-      "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+      "texto": "Swaps de juros no Japão indicam cerca de 80% de chance de alta do BoJ em dezembro",
+      "categoria": "bc",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
     },
     {
-      "texto": "Marvell divulga o balanço do 3º tri fiscal amanhã (01/12), com teleconferência às 18h30 de Brasília (13h30 na Califórnia)",
-      "categoria": "semis",
-      "fonte": "Marvell (RI)",
-      "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
-    },
-    {
-      "texto": "Houthis dizem ter atacado o porto de Jidá e duas instalações de gás sauditas no domingo (29/11), sem confirmação de Riad; coalizão saudita diz ter destruído alvos no porto de Ras Isa",
+      "texto": "Guarda Revolucionária diz que dois petroleiros bateram em minas perto da costa de Omã nesta terça (01/12); relato sem confirmação independente",
       "categoria": "geopolitica",
-      "fonte": "Reuters (via Business Recorder)",
-      "url": "https://www.brecorder.com/news/40451269/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port"
+      "fonte": "DPA (via Yahoo)",
+      "url": "https://www.yahoo.com/news/world/articles/iran-says-two-oil-tankers-093334065.html"
     },
     {
-      "texto": "OPEP+ deixa a próxima decisão de produção para 06/06/2027 (ou antes, se o mercado permitir); Brent caminha para queda de cerca de 18% em novembro",
-      "categoria": "mercados",
-      "fonte": "Energy News Beat",
-      "url": "https://energynewsbeat.co/crude-oil/both-escape-routes-under-fire-hormuz-mines-and-houthi-threats-to-saudi-red-sea-ports/"
+      "texto": "Ataques a navios em Hormuz estão em nível recorde desde o início da guerra: mais de 35 incidentes em outubro e ao menos 22 em novembro; conversas EUA-Irã seguem travadas",
+      "categoria": "geopolitica",
+      "fonte": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886"
     },
     {
-      "texto": "Strategy comprou 1.195 BTC (US$ 71,5 mi, preço médio de 59.842) entre 23 e 29/11 e chega a 852.500 BTC, no dia em que sai dos índices MSCI",
+      "texto": "Hoje (01/12) às 12h de Brasília (10h em Nova York): ISM industrial de novembro (consenso 55,2; anterior 55,5) e JOLTS de outubro (consenso 7,49 mi; anterior 7,52 mi)",
+      "categoria": "agenda",
+      "fonte": "Gotrade",
+      "url": "https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/"
+    },
+    {
+      "texto": "Jensen Huang tem sessão a portas fechadas com comitês da Câmara hoje às 11h de Brasília; Marvell (guidance de receita US$ 3,15 bi) e Okta divulgam balanço após o fechamento",
+      "categoria": "semis",
+      "fonte": "Saxo / Gotrade",
+      "url": "https://www.heygotrade.com/en/news/jensen-huang-testimony-and-marvell-earnings-tonight/"
+    },
+    {
+      "texto": "ETFs de BTC à vista nos EUA tiveram saída de US$ 5,8 bi em novembro, segundo a Saxo",
       "categoria": "cripto",
-      "fonte": "CryptoTicker",
-      "url": "https://cryptoticker.io/en/bitcoin-price-below-59000-strategy-msci-index-exit/"
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street fecha novembro em alta: Nasdaq +1,45% (24.479,21), S&P 500 +0,65% (7.344,73) e Dow +0,10%; S&P ainda recua cerca de 2,5% no mês",
+      "texto": "Ásia sobe com chips: KOSPI +1,21% (5.284,6), com SK Hynix e Samsung em alta, e Nikkei +0,47% (60.355,9); Hang Seng recua 0,8%",
       "categoria": "mercados",
-      "fonte": "Fox Business",
-      "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+      "fonte": "Saxo / precos.json (Yahoo/Deribit)",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
     },
     {
-      "texto": "SOX sobe 2,74% (9.438,7) com Micron, Broadcom, Seagate e Western Digital à frente; Marvell +7% antes do balanço e Nvidia perto da estabilidade",
-      "categoria": "semis",
-      "fonte": "Vista Partners",
-      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
-    },
-    {
-      "texto": "VIX cai 7,8% no dia, a 21,96; futuros à noite com NQ em 27.160,5 (+0,22%) e ES em 7.365,25 (+0,19%) às 20h30 de Brasília",
+      "texto": "Futuros em alta às 07h30 de Brasília: NQ em 27.206,8 (+0,39%) e ES em 7.373,8 (+0,31%); VIX recua para 21,18 (−3,55%)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)",
-      "url": "https://finance.yahoo.com/quote/%5EVIX"
+      "url": "https://finance.yahoo.com/quote/NQ%3DF"
     },
     {
-      "texto": "BTC perde 59.000 durante o dia (58.873 às 12h49 de Brasília) e está em 59.687 às 20h41 (−0,34% em 24 h); DVOL em 52,24",
+      "texto": "Treasuries em queda: yield de 2 anos sobe 7 bps, a 4,775%, e o de 10 anos sobe 5 bps, para logo abaixo de 5%",
+      "categoria": "mercados",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+    },
+    {
+      "texto": "Petróleo sobe com tensão em Hormuz: Brent +2,5% (US$ 92,50) e WTI +2,4% (US$ 84,40)",
+      "categoria": "mercados",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"
+    },
+    {
+      "texto": "BTC volta acima de 60.000 e está em 61.206 às 07h41 de Brasília (+2,73% em 24 h); DVOL cai para 47,42 (−10%)",
       "categoria": "cripto",
-      "fonte": "CryptoTicker / precos.json (Yahoo/Deribit)",
-      "url": "https://cryptoticker.io/en/bitcoin-price-below-59000-strategy-msci-index-exit/"
+      "fonte": "precos.json (Yahoo/Deribit)",
+      "url": "https://www.deribit.com/futures/BTC-PERPETUAL"
     }
   ],
   "pontos_sugeridos": [
@@ -74,7 +86,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Mercado precifica alta de 0,25 p.p. em 09/12; Fed em período de silêncio e ISM, JOLTS e payroll desta semana são os últimos dados antes da decisão",
+      "porque": "Alta de 0,25 p.p. em 09/12 totalmente precificada e Treasury de 10 anos encostando em 5%; ISM, JOLTS e payroll desta semana são os últimos dados",
       "revisao": "2026-12-09"
     },
     {
@@ -82,35 +94,36 @@
       "tema": "Repique de risco na Ásia e em Wall Street",
       "vies": "bull",
       "peso": 2,
-      "porque": "Depois da Ásia, Nasdaq sobe 1,45% e SOX 2,74% no fechamento do mês; VIX recua para perto de 22"
+      "porque": "KOSPI estende a alta puxado por chips e futuros de NQ e ES sobem antes da abertura; VIX abaixo de 22"
     },
     {
       "chave": "selloff-semis-ia",
       "tema": "Sell-off de semis e dúvidas sobre IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "Tema perde força com a alta dos chips, mas SOX segue longe da máxima e Huang depõe no Congresso em 01/12 e 03/12; Marvell divulga balanço em 01/12"
+      "porque": "Tema perde força com o repique dos chips, mas SOX segue longe da máxima; Huang na Câmara e balanço da Marvell hoje",
+      "revisao": "2026-12-03"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Minas em Hormuz sem avanço nas conversas EUA-Irã e Houthis alegam ataques a Jidá e a instalações de gás sauditas"
+      "porque": "Ataques em Hormuz em nível recorde, Irã relata dois petroleiros atingidos por minas e Brent sobe 2,5%; conversas travadas"
     },
     {
       "chave": "fraqueza-btc",
-      "tema": "BTC abaixo de 60.000",
+      "tema": "BTC abaixo das máximas e com saída de ETFs",
       "vies": "bear",
-      "peso": 2,
-      "porque": "BTC não acompanha o repique das bolsas, chega a perder 59.000 e segue abaixo de 60.000 no dia da saída da Strategy dos índices MSCI"
+      "peso": 1,
+      "porque": "BTC recupera 61.000, mas ETFs perderam US$ 5,8 bi em novembro e o ativo segue longe da máxima de 3 meses (87.504)"
     },
     {
       "chave": "payroll-04-12",
       "tema": "Payroll de novembro em 04/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Consenso de +90 mil (anterior +165 mil), sai às 10h30 de Brasília; dado forte reforça a alta do Fed → bear, dado fraco → bull",
+      "porque": "Sai às 10h30 de Brasília; dado forte reforça a alta do Fed → bear, dado fraco → bull",
       "revisao": "2026-12-04"
     }
   ],
