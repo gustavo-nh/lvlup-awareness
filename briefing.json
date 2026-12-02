@@ -1,77 +1,71 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-02T10:43:45Z",
+  "gerado_em": "2026-12-02T23:44:14Z",
   "data": "2026-12-02",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Huang sob escrutínio: deputados o acusam de \"cegueira deliberada\" sobre riscos de segurança; ele nega saber de ligação de executiva da Megaspeed com a inteligência chinesa",
+      "texto": "Jensen Huang depõe amanhã (03/12) às 12h de Brasília (10h em Washington) no Comitê Bancário do Senado, em audiência sobre controles de exportação de chips",
       "categoria": "semis",
-      "fonte": "Stocktwits / Saxo",
-      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3"
+      "fonte": "Senate Banking Committee",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
     },
     {
-      "texto": "Mercado precifica alta de juros na reunião do Fed de 09/12, com cerca de 12% de chance de alta de 0,50 p.p.",
+      "texto": "Mercado precifica quase integralmente alta de 0,25 p.p. na decisão do Fed de 09/12 (16h de Brasília), segundo o CME FedWatch",
       "categoria": "bc",
-      "fonte": "Kotak Neo",
-      "url": "https://www.kotakneo.com/news/global-markets/asian-stock-market-today-nikkei-kospi-hang-seng/"
+      "fonte": "Reuters / Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
     },
     {
-      "texto": "Inflação preliminar da zona do euro desacelera para 3,7% em novembro (de 4,0%), com núcleo em 2,4%",
+      "texto": "ADP: setor privado cria 76 mil vagas em novembro (consenso 75 mil); outubro revisado para 67 mil (de 86 mil)",
       "categoria": "macro",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"
+      "fonte": "TipRanks",
+      "url": "https://www.tipranks.com/news/u-s-stocks-are-mixed-on-chip-stock-weakness-wall-street-mourns-warren-buffett"
     },
     {
-      "texto": "Exportações da Coreia do Sul sobem 100,2% em novembro, para o recorde de US$ 121,6 bi",
-      "categoria": "macro",
-      "fonte": "Kotak Neo",
-      "url": "https://www.kotakneo.com/news/global-markets/asian-stock-market-today-nikkei-kospi-hang-seng/"
+      "texto": "ETFs de BTC à vista têm 10º dia seguido de saídas (−US$ 314,4 mi em 01/12); novembro fechou com saída recorde de cerca de US$ 6,2 bi",
+      "categoria": "cripto",
+      "fonte": "Admirals",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows"
     },
     {
-      "texto": "Agenda de hoje (02/12): ADP de novembro às 10h15 de Brasília, estoques de petróleo (EIA) às 12h30 e balanços de Salesforce e Snowflake após o fechamento",
+      "texto": "Agenda: payroll de novembro na sexta (04/12) às 10h30 de Brasília; Rocket Companies entra no S&P 500 antes da abertura de sexta",
       "categoria": "agenda",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"
+      "fonte": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros de Nasdaq devolvem parte da alta: NQ a 27.288 (−1,0%) e ES −0,22% às 07h31 de Brasília, com chips em queda no pré-mercado",
+      "texto": "Wall Street dividida: Dow +0,63% (51.257,3), 7º dia de alta; S&P 500 −0,04% e Nasdaq −0,45%; NQ a 27.278,5 (−0,5%) às 20h31 de Brasília",
       "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit) / MarketScreener",
-      "url": "https://www.marketscreener.com/news/nasdaq-futures-weaken-as-investors-parse-nvidia-ceo-s-testimony-ce7851dcda88f12d"
+      "fonte": "precos.json (Yahoo/Deribit) / N Globe",
+      "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
     },
     {
-      "texto": "Marvell cai cerca de 8% no pré-mercado após projeção de vendas mais fraca; Nvidia −2%, AMD −3,5% e Micron −3% após a alta de ontem",
+      "texto": "Chips devolvem a alta de ontem: SOX −2,59% (9.626,8) e Nvidia −3,2% antes do depoimento de Huang; Analog Devices −4,7% e Lam Research −3,9%",
       "categoria": "semis",
-      "fonte": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3"
+      "fonte": "precos.json (Yahoo/Deribit) / StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
     },
     {
-      "texto": "Ásia sobe com chips: KOSPI +1,22% (5.348,9), 5º pregão seguido de alta, e Nikkei +0,46%; Hang Seng cai 0,8%",
+      "texto": "Treasury de 10 anos fecha em 5,08%, segundo pregão seguido acima de 5%; VIX cai 4,57%, para 18,38",
       "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit) / Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"
+      "fonte": "N Globe",
+      "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
     },
     {
-      "texto": "Petróleo segue em alta após os ataques a petroleiros em Hormuz: Brent +1,2%, a US$ 95,88, e WTI +1%, a US$ 87,22",
+      "texto": "Petróleo devolve a maior parte da alta do início do dia, apesar das ameaças contínuas à navegação em Hormuz; estoques de petróleo dos EUA sobem 3,3 mi de barris",
       "categoria": "geopolitica",
-      "fonte": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-turn-mixed-as-ai-stocks-retreat-mu-mrvl-nvda-amd-in-focus/cN5TWXmR9p3"
+      "fonte": "TipRanks",
+      "url": "https://www.tipranks.com/news/u-s-stocks-are-mixed-on-chip-stock-weakness-wall-street-mourns-warren-buffett"
     },
     {
-      "texto": "Dólar no maior nível em 20 meses e iene acima de 160 por dólar; Treasury de 10 anos em 5,07% após subir 11 bps ontem",
-      "categoria": "mercados",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"
-    },
-    {
-      "texto": "BTC segue abaixo de 60.000: 59.593 às 07h41 de Brasília (−2,64% em 24 h), com saídas contínuas dos ETFs à vista",
+      "texto": "BTC segue abaixo de 60.000: 58.983,5 às 20h41 de Brasília (−0,95% em 24 h), com índice de medo e ganância em 12 (medo extremo)",
       "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit) / LDN Global Markets",
-      "url": "https://ldnglobalmarkets.com/blog/bitcoin-drops-below-60000-as-december-recovery-stalls/"
+      "fonte": "precos.json (Yahoo/Deribit) / Admirals",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows"
     }
   ],
   "pontos_sugeridos": [
@@ -80,7 +74,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta precificada para 09/12, com chance de 0,50 p.p.; Treasury de 10 anos acima de 5% e dólar no maior nível em 20 meses",
+      "porque": "Alta de 0,25 p.p. quase toda precificada para 09/12 e Treasury de 10 anos acima de 5% pelo 2º dia",
       "revisao": "2026-12-09"
     },
     {
@@ -88,29 +82,22 @@
       "tema": "Pressão sobre chips e IA",
       "vies": "bear",
       "peso": 2,
-      "porque": "Guidance fraco da Marvell e escrutínio de Huang no Congresso derrubam chips no pré-mercado; audiência no Senado em 03/12",
+      "porque": "SOX cai 2,6% e Nvidia 3,2% antes do depoimento de Huang no Senado amanhã (03/12) às 12h de Brasília",
       "revisao": "2026-12-03"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
-      "peso": 2,
-      "porque": "Brent segue subindo, perto de US$ 96, após os petroleiros atingidos por minas na saída de Hormuz"
-    },
-    {
-      "chave": "repique-risco-asia",
-      "tema": "Repique de risco puxado por chips",
-      "vies": "bull",
       "peso": 1,
-      "porque": "KOSPI no 5º dia de alta e Nikkei positivo, mas o repique perde força nos futuros dos EUA"
+      "porque": "Ameaças à navegação em Hormuz seguem, mas o petróleo devolveu a maior parte da alta do dia"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC abaixo das máximas e com saída de ETFs",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC cai 2,6% em 24 h e segue abaixo de 60.000, com saídas contínuas dos ETFs"
+      "porque": "BTC abaixo de 60.000, 10 dias seguidos de saída dos ETFs e sentimento em medo extremo"
     },
     {
       "chave": "payroll-04-12",
