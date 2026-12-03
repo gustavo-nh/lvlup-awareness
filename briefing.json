@@ -1,71 +1,82 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-02T23:44:14Z",
-  "data": "2026-12-02",
-  "janela": "noite",
+  "gerado_em": "2026-12-03T10:43:37Z",
+  "data": "2026-12-03",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Jensen Huang depõe amanhã (03/12) às 12h de Brasília (10h em Washington) no Comitê Bancário do Senado, em audiência sobre controles de exportação de chips",
-      "categoria": "semis",
-      "fonte": "Senate Banking Committee",
-      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-    },
-    {
-      "texto": "Mercado precifica quase integralmente alta de 0,25 p.p. na decisão do Fed de 09/12 (16h de Brasília), segundo o CME FedWatch",
+      "texto": "Mercados monetários ampliam apostas em pelo menos três altas de juros do Fed até meados de 2027; decisão do Fed é na próxima semana (09/12)",
       "categoria": "bc",
-      "fonte": "Reuters / Kitco",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
+      "fonte": "Bloomberg (via swissinfo)",
+      "url": "https://www.swissinfo.ch/eng/us-stocks-slip-before-huangs-return-to-congress:-markets-wrap/92478783"
     },
     {
-      "texto": "ADP: setor privado cria 76 mil vagas em novembro (consenso 75 mil); outubro revisado para 67 mil (de 86 mil)",
-      "categoria": "macro",
-      "fonte": "TipRanks",
-      "url": "https://www.tipranks.com/news/u-s-stocks-are-mixed-on-chip-stock-weakness-wall-street-mourns-warren-buffett"
+      "texto": "Huang depõe hoje (03/12) às 12h de Brasília no Senado; Nvidia admitiu na terça desvio de chips de IA para a China e deputados dizem que o conselheiro-geral Tim Teter contradisse parte do relato",
+      "categoria": "semis",
+      "fonte": "Bloomberg (via swissinfo)",
+      "url": "https://www.swissinfo.ch/eng/us-stocks-slip-before-huangs-return-to-congress:-markets-wrap/92478783"
     },
     {
-      "texto": "ETFs de BTC à vista têm 10º dia seguido de saídas (−US$ 314,4 mi em 01/12); novembro fechou com saída recorde de cerca de US$ 6,2 bi",
+      "texto": "NSA disse em 02/12 que empresas de IA revelaram falhas em criptografia em uso e pediu migração acelerada para criptografia pós-quântica; agências negam ameaça imediata e generalizada",
       "categoria": "cripto",
-      "fonte": "Admirals",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows"
+      "fonte": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/bitcoin-slides-nsa-quantum-warning/"
     },
     {
-      "texto": "Agenda: payroll de novembro na sexta (04/12) às 10h30 de Brasília; Rocket Companies entra no S&P 500 antes da abertura de sexta",
+      "texto": "Oito grandes empresas de tecnologia, entre elas Amazon, Google e Microsoft, endossaram adoção mais rápida dos padrões pós-quânticos do NIST; quatro carteiras antigas moveram 200 BTC",
+      "categoria": "cripto",
+      "fonte": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/bitcoin-slides-nsa-quantum-warning/"
+    },
+    {
+      "texto": "Irã retomou ataques no Estreito de Hormuz, segundo o Yahoo Finance",
+      "categoria": "geopolitica",
+      "fonte": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+    },
+    {
+      "texto": "Agenda de hoje (03/12) nos EUA: cortes de vagas da Challenger, pedidos de seguro-desemprego, ISM de serviços e encomendas à indústria; payroll na sexta (04/12) às 10h30 de Brasília",
       "categoria": "agenda",
-      "fonte": "StockTitan",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+      "fonte": "Yahoo Finance",
+      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street dividida: Dow +0,63% (51.257,3), 7º dia de alta; S&P 500 −0,04% e Nasdaq −0,45%; NQ a 27.278,5 (−0,5%) às 20h31 de Brasília",
-      "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit) / N Globe",
-      "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
-    },
-    {
-      "texto": "Chips devolvem a alta de ontem: SOX −2,59% (9.626,8) e Nvidia −3,2% antes do depoimento de Huang; Analog Devices −4,7% e Lam Research −3,9%",
-      "categoria": "semis",
-      "fonte": "precos.json (Yahoo/Deribit) / StockTitan",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
-    },
-    {
-      "texto": "Treasury de 10 anos fecha em 5,08%, segundo pregão seguido acima de 5%; VIX cai 4,57%, para 18,38",
-      "categoria": "mercados",
-      "fonte": "N Globe",
-      "url": "https://nglobenews.com/en/article/us-stocks-close-dec2-dow-nasdaq-split-2026-12-02"
-    },
-    {
-      "texto": "Petróleo devolve a maior parte da alta do início do dia, apesar das ameaças contínuas à navegação em Hormuz; estoques de petróleo dos EUA sobem 3,3 mi de barris",
-      "categoria": "geopolitica",
-      "fonte": "TipRanks",
-      "url": "https://www.tipranks.com/news/u-s-stocks-are-mixed-on-chip-stock-weakness-wall-street-mourns-warren-buffett"
-    },
-    {
-      "texto": "BTC segue abaixo de 60.000: 58.983,5 às 20h41 de Brasília (−0,95% em 24 h), com índice de medo e ganância em 12 (medo extremo)",
+      "texto": "BTC despenca com o temor quântico: 53.001,5 às 07h41 de Brasília (−11,04% em 24 h); chegou a US$ 52.100, menor nível desde agosto de 2024",
       "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit) / Admirals",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows"
+      "fonte": "precos.json (Yahoo/Deribit) / Finwire",
+      "url": "https://finwire.io/news/crypto-news/960m-liquidated-in-an-hour-as-bitcoin-btc-plummets-to-52k"
+    },
+    {
+      "texto": "Liquidações em cripto somam cerca de US$ 1,8 bi em 24 h (US$ 1,61 bi em compradas), com mais de US$ 960 mi em uma única hora, segundo a CoinGlass",
+      "categoria": "cripto",
+      "fonte": "Finwire",
+      "url": "https://finwire.io/news/crypto-news/960m-liquidated-in-an-hour-as-bitcoin-btc-plummets-to-52k"
+    },
+    {
+      "texto": "BTC na mínima de 3 meses (50.679) em 03/12; DVOL a 69,42 (+46,83% em 24 h), perto de 70",
+      "categoria": "marco_preco",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "KOSPI sobe 3,17% (5.518,27), 6º dia de alta, com SK hynix +3,56% e Samsung +2,81%; Nikkei +1,61% (61.609,9), com SoftBank +8,74%",
+      "categoria": "mercados",
+      "fonte": "Seoul Economic Daily / TradingKey",
+      "url": "https://en.sedaily.com/market/2026/12/03/kospi-rises-for-6th-day-to-reclaim-5500-line"
+    },
+    {
+      "texto": "Futuros dos EUA recuam antes do depoimento de Huang: NQ a 27.310,75 (−0,38%) e ES a 7.375,5 (−0,53%) às 07h31 de Brasília; VIX 19,92 (+8,38%)",
+      "categoria": "mercados",
+      "fonte": "precos.json (Yahoo/Deribit) / Bloomberg (via swissinfo)",
+      "url": "https://www.swissinfo.ch/eng/us-stocks-slip-before-huangs-return-to-congress:-markets-wrap/92478783"
+    },
+    {
+      "texto": "Treasury de 10 anos recua 1 bp, para 5,05%; Brent cai 0,8%, para US$ 94,59",
+      "categoria": "mercados",
+      "fonte": "Bloomberg (via swissinfo)",
+      "url": "https://www.swissinfo.ch/eng/us-stocks-slip-before-huangs-return-to-congress:-markets-wrap/92478783"
     }
   ],
   "pontos_sugeridos": [
@@ -74,15 +85,22 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta de 0,25 p.p. quase toda precificada para 09/12 e Treasury de 10 anos acima de 5% pelo 2º dia",
+      "porque": "Mercado amplia apostas em três altas até meados de 2027 e Treasury de 10 anos segue acima de 5%",
       "revisao": "2026-12-09"
+    },
+    {
+      "chave": "fraqueza-btc",
+      "tema": "BTC em queda forte com temor quântico",
+      "vies": "bear",
+      "peso": 2,
+      "porque": "BTC −11% em 24 h, mínima de 3 meses, US$ 1,8 bi em liquidações e DVOL perto de 70 após alerta da NSA"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão sobre chips e IA",
       "vies": "bear",
       "peso": 2,
-      "porque": "SOX cai 2,6% e Nvidia 3,2% antes do depoimento de Huang no Senado amanhã (03/12) às 12h de Brasília",
+      "porque": "Depoimento de Huang hoje às 12h de Brasília após Nvidia admitir desvio de chips para a China",
       "revisao": "2026-12-03"
     },
     {
@@ -90,14 +108,14 @@
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ameaças à navegação em Hormuz seguem, mas o petróleo devolveu a maior parte da alta do dia"
+      "porque": "Irã retomou ataques em Hormuz, mas o Brent recua para perto de US$ 95"
     },
     {
-      "chave": "fraqueza-btc",
-      "tema": "BTC abaixo das máximas e com saída de ETFs",
-      "vies": "bear",
+      "chave": "recuperacao-asia",
+      "tema": "Recuperação de chips na Ásia",
+      "vies": "bull",
       "peso": 1,
-      "porque": "BTC abaixo de 60.000, 10 dias seguidos de saída dos ETFs e sentimento em medo extremo"
+      "porque": "KOSPI sobe 6 dias seguidos (+17,5% desde 25/11) com compra estrangeira em SK hynix e Samsung"
     },
     {
       "chave": "payroll-04-12",
