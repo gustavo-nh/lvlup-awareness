@@ -1,82 +1,70 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-03T10:43:37Z",
+  "gerado_em": "2026-12-03T23:48:36Z",
   "data": "2026-12-03",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Mercados monetários ampliam apostas em pelo menos três altas de juros do Fed até meados de 2027; decisão do Fed é na próxima semana (09/12)",
-      "categoria": "bc",
-      "fonte": "Bloomberg (via swissinfo)",
-      "url": "https://www.swissinfo.ch/eng/us-stocks-slip-before-huangs-return-to-congress:-markets-wrap/92478783"
-    },
-    {
-      "texto": "Huang depõe hoje (03/12) às 12h de Brasília no Senado; Nvidia admitiu na terça desvio de chips de IA para a China e deputados dizem que o conselheiro-geral Tim Teter contradisse parte do relato",
+      "texto": "Huang admitiu no Senado que computadores com chips da Nvidia estão sendo contrabandeados; Lutnick aceitou depor em audiência em 17/12, com intimação aprovada caso falte",
       "categoria": "semis",
-      "fonte": "Bloomberg (via swissinfo)",
-      "url": "https://www.swissinfo.ch/eng/us-stocks-slip-before-huangs-return-to-congress:-markets-wrap/92478783"
+      "fonte": "Fox News",
+      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
     },
     {
-      "texto": "NSA disse em 02/12 que empresas de IA revelaram falhas em criptografia em uso e pediu migração acelerada para criptografia pós-quântica; agências negam ameaça imediata e generalizada",
-      "categoria": "cripto",
-      "fonte": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/bitcoin-slides-nsa-quantum-warning/"
+      "texto": "Nvidia diz que Huang respondeu a 15 h de perguntas do Congresso nesta semana e anunciou a tecnologia Fleet Intelligence para verificar identidade e localização dos chips",
+      "categoria": "semis",
+      "fonte": "Fox News",
+      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
     },
     {
-      "texto": "Oito grandes empresas de tecnologia, entre elas Amazon, Google e Microsoft, endossaram adoção mais rápida dos padrões pós-quânticos do NIST; quatro carteiras antigas moveram 200 BTC",
-      "categoria": "cripto",
-      "fonte": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/bitcoin-slides-nsa-quantum-warning/"
+      "texto": "Pedidos iniciais de seguro-desemprego caem a 181 mil na semana até 28/11, menor nível desde maio de 1969, reforçando o mercado de trabalho antes da decisão do Fed",
+      "categoria": "macro",
+      "fonte": "Chip Dispatch (dados CNBC)",
+      "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
     },
     {
-      "texto": "Irã retomou ataques no Estreito de Hormuz, segundo o Yahoo Finance",
-      "categoria": "geopolitica",
-      "fonte": "Yahoo Finance",
-      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
-    },
-    {
-      "texto": "Agenda de hoje (03/12) nos EUA: cortes de vagas da Challenger, pedidos de seguro-desemprego, ISM de serviços e encomendas à indústria; payroll na sexta (04/12) às 10h30 de Brasília",
+      "texto": "Payroll de novembro sai amanhã (04/12) às 10h30 de Brasília; decisão do Fed na próxima semana (09/12), com alta de juros quase toda precificada",
       "categoria": "agenda",
-      "fonte": "Yahoo Finance",
-      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC despenca com o temor quântico: 53.001,5 às 07h41 de Brasília (−11,04% em 24 h); chegou a US$ 52.100, menor nível desde agosto de 2024",
-      "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit) / Finwire",
-      "url": "https://finwire.io/news/crypto-news/960m-liquidated-in-an-hour-as-bitcoin-btc-plummets-to-52k"
+      "texto": "Alerta de agências dos EUA sobre criptografia pós-quântica derruba bancos e meios de pagamento (BofA −1,8%, Worldline −5,45%) e impulsiona Micron e AMD (~+7%) e cibersegurança",
+      "categoria": "semis",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
     },
     {
-      "texto": "Liquidações em cripto somam cerca de US$ 1,8 bi em 24 h (US$ 1,61 bi em compradas), com mais de US$ 960 mi em uma única hora, segundo a CoinGlass",
-      "categoria": "cripto",
-      "fonte": "Finwire",
-      "url": "https://finwire.io/news/crypto-news/960m-liquidated-in-an-hour-as-bitcoin-btc-plummets-to-52k"
+      "texto": "SOX sobe 3,9% (10.002,3) em 03/12; Nvidia fecha em queda de cerca de 1% no dia do depoimento de Huang",
+      "categoria": "semis",
+      "fonte": "precos.json (Yahoo/Deribit) / Fox News",
+      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
     },
     {
-      "texto": "BTC na mínima de 3 meses (50.679) em 03/12; DVOL a 69,42 (+46,83% em 24 h), perto de 70",
+      "texto": "Wall Street fecha mista em 03/12: S&P 500 +0,06% (7.405,98), Nasdaq +0,34% (24.773,02), Dow −0,2%; NQ a 27.610,5 (−0,17%) e ES a 7.404,75 (−0,14%) às 20h31 de Brasília",
+      "categoria": "mercados",
+      "fonte": "Fox News / precos.json (Yahoo/Deribit)",
+      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
+    },
+    {
+      "texto": "BTC perde US$ 52 mil, com mínima intradiária de US$ 50.713, e liquidações de US$ 2,67 bi (US$ 2,2 bi em compradas); a 52.906 às 20h41 de Brasília (−10,26% em 24 h)",
+      "categoria": "cripto",
+      "fonte": "TokenPost / precos.json (Yahoo/Deribit)",
+      "url": "https://www.tokenpost.com/news/investing/67782"
+    },
+    {
+      "texto": "Ações ligadas a cripto caem com o BTC: Strategy −12,4% e Coinbase −7,8%",
+      "categoria": "cripto",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
+    },
+    {
+      "texto": "BTC na mínima de 3 meses (50.652,5) em 03/12; DVOL a 74,6 (+45,79% em 24 h), acima de 70",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "KOSPI sobe 3,17% (5.518,27), 6º dia de alta, com SK hynix +3,56% e Samsung +2,81%; Nikkei +1,61% (61.609,9), com SoftBank +8,74%",
-      "categoria": "mercados",
-      "fonte": "Seoul Economic Daily / TradingKey",
-      "url": "https://en.sedaily.com/market/2026/12/03/kospi-rises-for-6th-day-to-reclaim-5500-line"
-    },
-    {
-      "texto": "Futuros dos EUA recuam antes do depoimento de Huang: NQ a 27.310,75 (−0,38%) e ES a 7.375,5 (−0,53%) às 07h31 de Brasília; VIX 19,92 (+8,38%)",
-      "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit) / Bloomberg (via swissinfo)",
-      "url": "https://www.swissinfo.ch/eng/us-stocks-slip-before-huangs-return-to-congress:-markets-wrap/92478783"
-    },
-    {
-      "texto": "Treasury de 10 anos recua 1 bp, para 5,05%; Brent cai 0,8%, para US$ 94,59",
-      "categoria": "mercados",
-      "fonte": "Bloomberg (via swissinfo)",
-      "url": "https://www.swissinfo.ch/eng/us-stocks-slip-before-huangs-return-to-congress:-markets-wrap/92478783"
     }
   ],
   "pontos_sugeridos": [
@@ -85,7 +73,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Mercado amplia apostas em três altas até meados de 2027 e Treasury de 10 anos segue acima de 5%",
+      "porque": "Alta quase precificada para 09/12, Treasuries acima de 5% e seguro-desemprego na mínima desde 1969",
       "revisao": "2026-12-09"
     },
     {
@@ -93,29 +81,29 @@
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC −11% em 24 h, mínima de 3 meses, US$ 1,8 bi em liquidações e DVOL perto de 70 após alerta da NSA"
+      "porque": "BTC −10% em 24 h, mínima de 3 meses, US$ 2,67 bi em liquidações e DVOL acima de 70"
+    },
+    {
+      "chave": "rali-chips-pos-quantico",
+      "tema": "Chips e cibersegurança sobem com tema pós-quântico",
+      "vies": "bull",
+      "peso": 2,
+      "porque": "SOX +3,9% com Micron e AMD ~+7% após alerta sobre criptografia, mesmo com bancos em queda"
     },
     {
       "chave": "pressao-chips-ia",
-      "tema": "Pressão sobre chips e IA",
+      "tema": "Pressão regulatória sobre Nvidia e chips para a China",
       "vies": "bear",
-      "peso": 2,
-      "porque": "Depoimento de Huang hoje às 12h de Brasília após Nvidia admitir desvio de chips para a China",
-      "revisao": "2026-12-03"
+      "peso": 1,
+      "porque": "Huang admitiu contrabando de chips e Nvidia caiu ~1%; Congresso segue com Lutnick em 17/12",
+      "revisao": "2026-12-17"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 1,
-      "porque": "Irã retomou ataques em Hormuz, mas o Brent recua para perto de US$ 95"
-    },
-    {
-      "chave": "recuperacao-asia",
-      "tema": "Recuperação de chips na Ásia",
-      "vies": "bull",
-      "peso": 1,
-      "porque": "KOSPI sobe 6 dias seguidos (+17,5% desde 25/11) com compra estrangeira em SK hynix e Samsung"
+      "porque": "Ataques em Hormuz seguem como risco para o petróleo, sem desdobramento novo hoje"
     },
     {
       "chave": "payroll-04-12",
@@ -126,6 +114,6 @@
       "revisao": "2026-12-04"
     }
   ],
-  "nota_sugerida": -3,
+  "nota_sugerida": -2,
   "escala_nota": 7
 }
