@@ -1,11 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "SOX|variacao_dia_pct|queda|2026-11-24": {
-      "em": "2026-11-24T17:27:01Z",
-      "status": "enviado",
-      "texto": "🔴 SOX −7,8% no dia (gatilho: queda > 4,0%) · 8.842,64"
-    },
     "KOSPI|variacao_dia_pct|queda|2026-11-25": {
       "em": "2026-11-25T02:12:14Z",
       "status": "enviado",
@@ -95,6 +90,11 @@
       "em": "2026-12-04T16:50:36Z",
       "status": "enviado",
       "texto": "🔴 SOX −5,3% no dia (gatilho: queda > 4,0%) · 9.469,34"
+    },
+    "NQ|variacao_dia_pct|queda|2026-12-04": {
+      "em": "2026-12-04T23:41:08Z",
+      "status": "enviado",
+      "texto": "🔴 NQ −2,6% no dia (gatilho: queda > 2,5%) · 26.925,00"
     }
   },
   "ultima_config_valida": {
