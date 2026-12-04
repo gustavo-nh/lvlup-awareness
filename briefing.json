@@ -1,70 +1,70 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-03T23:48:36Z",
-  "data": "2026-12-03",
-  "janela": "noite",
+  "gerado_em": "2026-12-04T10:43:09Z",
+  "data": "2026-12-04",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Huang admitiu no Senado que computadores com chips da Nvidia estão sendo contrabandeados; Lutnick aceitou depor em audiência em 17/12, com intimação aprovada caso falte",
+      "texto": "WSJ: OpenAI fechou novembro com receita anualizada de cerca de US$ 50 bi, quase estável em dois meses e ~20% abaixo da meta interna do 4º tri, em parte pela recepção fraca ao GPT-6.2",
       "categoria": "semis",
-      "fonte": "Fox News",
-      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
+      "fonte": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/asian-stocks-slide-as-openai-revenue-shortfall-rekindles-ai-spending-fears-5066099"
     },
     {
-      "texto": "Nvidia diz que Huang respondeu a 15 h de perguntas do Congresso nesta semana e anunciou a tecnologia Fleet Intelligence para verificar identidade e localização dos chips",
-      "categoria": "semis",
-      "fonte": "Fox News",
-      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
-    },
-    {
-      "texto": "Pedidos iniciais de seguro-desemprego caem a 181 mil na semana até 28/11, menor nível desde maio de 1969, reforçando o mercado de trabalho antes da decisão do Fed",
-      "categoria": "macro",
-      "fonte": "Chip Dispatch (dados CNBC)",
-      "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
-    },
-    {
-      "texto": "Payroll de novembro sai amanhã (04/12) às 10h30 de Brasília; decisão do Fed na próxima semana (09/12), com alta de juros quase toda precificada",
+      "texto": "Payroll de novembro sai hoje (04/12) às 10h30 de Brasília; consenso Reuters de 86 mil vagas e desemprego em 4,1%",
       "categoria": "agenda",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
+      "fonte": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
+    },
+    {
+      "texto": "CME FedWatch precifica 92% de chance de alta de 0,25 p.p. na decisão do Fed de 09/12",
+      "categoria": "bc",
+      "fonte": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Alerta de agências dos EUA sobre criptografia pós-quântica derruba bancos e meios de pagamento (BofA −1,8%, Worldline −5,45%) e impulsiona Micron e AMD (~+7%) e cibersegurança",
-      "categoria": "semis",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
-    },
-    {
-      "texto": "SOX sobe 3,9% (10.002,3) em 03/12; Nvidia fecha em queda de cerca de 1% no dia do depoimento de Huang",
-      "categoria": "semis",
-      "fonte": "precos.json (Yahoo/Deribit) / Fox News",
-      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
-    },
-    {
-      "texto": "Wall Street fecha mista em 03/12: S&P 500 +0,06% (7.405,98), Nasdaq +0,34% (24.773,02), Dow −0,2%; NQ a 27.610,5 (−0,17%) e ES a 7.404,75 (−0,14%) às 20h31 de Brasília",
+      "texto": "KOSPI cai 5,01% (5.241,55) após relatório sobre a OpenAI, com Samsung −6,07% e SK hynix −6,28%; estrangeiros vendem 957,9 bi de wons",
       "categoria": "mercados",
-      "fonte": "Fox News / precos.json (Yahoo/Deribit)",
-      "url": "https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3"
+      "fonte": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
     },
     {
-      "texto": "BTC perde US$ 52 mil, com mínima intradiária de US$ 50.713, e liquidações de US$ 2,67 bi (US$ 2,2 bi em compradas); a 52.906 às 20h41 de Brasília (−10,26% em 24 h)",
+      "texto": "Sidecar de venda acionado no KOSDAQ e no KOSPI (este às 02h43 de Brasília de 04/12, 14h43 em Seul), suspendendo ordens de programa por 5 minutos; KOSDAQ −6,02%",
+      "categoria": "mercados",
+      "fonte": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008878032"
+    },
+    {
+      "texto": "Nikkei fecha em −2,70% (59.944,7) e Hang Seng −1,17% com a venda de ações ligadas a IA",
+      "categoria": "mercados",
+      "fonte": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
+    },
+    {
+      "texto": "Futuros em queda antes do payroll: NQ a 27.168,3 (−1,77%) e ES a 7.361,8 (−0,72%) às 07h31 de Brasília; Nvidia, AMD e Micron caem mais de 3% no pré-mercado",
+      "categoria": "mercados",
+      "fonte": "Yahoo Finance / precos.json (Yahoo/Deribit)",
+      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+    },
+    {
+      "texto": "BTC volta a testar US$ 50 mil e dominância cai a 55,55% (de 59%); a 51.380,5 às 07h41 de Brasília (−2,94% em 24 h)",
       "categoria": "cripto",
       "fonte": "TokenPost / precos.json (Yahoo/Deribit)",
-      "url": "https://www.tokenpost.com/news/investing/67782"
+      "url": "https://www.tokenpost.com/news/investing/68297"
     },
     {
-      "texto": "Ações ligadas a cripto caem com o BTC: Strategy −12,4% e Coinbase −7,8%",
-      "categoria": "cripto",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks"
-    },
-    {
-      "texto": "BTC na mínima de 3 meses (50.652,5) em 03/12; DVOL a 74,6 (+45,79% em 24 h), acima de 70",
+      "texto": "BTC na mínima de 3 meses (49.929) em 04/12; DVOL a 79,93 (+10,98% em 24 h), acima de 70; VIX a 20,61 (+11,65%)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "Petróleo recua com alta de estoques nos EUA: Brent −2,19% (US$ 90,93) e WTI −1,99% (US$ 82,71)",
+      "categoria": "mercados",
+      "fonte": "TipRanks",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
     }
   ],
   "pontos_sugeridos": [
@@ -73,29 +73,29 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta quase precificada para 09/12, Treasuries acima de 5% e seguro-desemprego na mínima desde 1969",
+      "porque": "FedWatch em 92% para alta de 0,25 p.p. em 09/12; payroll de hoje pode reforçar ou aliviar",
       "revisao": "2026-12-09"
+    },
+    {
+      "chave": "duvida-receita-ia",
+      "tema": "Dúvida sobre receita de IA (OpenAI)",
+      "vies": "bear",
+      "peso": 3,
+      "porque": "Receita da OpenAI estagnada derruba KOSPI 5% com sidecar, Nikkei 2,7% e NQ 1,8%; chips caem no pré-mercado"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC −10% em 24 h, mínima de 3 meses, US$ 2,67 bi em liquidações e DVOL acima de 70"
-    },
-    {
-      "chave": "rali-chips-pos-quantico",
-      "tema": "Chips e cibersegurança sobem com tema pós-quântico",
-      "vies": "bull",
-      "peso": 2,
-      "porque": "SOX +3,9% com Micron e AMD ~+7% após alerta sobre criptografia, mesmo com bancos em queda"
+      "porque": "Nova mínima de 3 meses (49.929), teste de US$ 50 mil e DVOL perto de 80"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão regulatória sobre Nvidia e chips para a China",
       "vies": "bear",
       "peso": 1,
-      "porque": "Huang admitiu contrabando de chips e Nvidia caiu ~1%; Congresso segue com Lutnick em 17/12",
+      "porque": "Congresso segue com o tema do contrabando de chips; Lutnick depõe em 17/12",
       "revisao": "2026-12-17"
     },
     {
@@ -103,17 +103,17 @@
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques em Hormuz seguem como risco para o petróleo, sem desdobramento novo hoje"
+      "porque": "Risco em Hormuz segue no radar, mas sem desdobramento novo e com petróleo em queda"
     },
     {
       "chave": "payroll-04-12",
       "tema": "Payroll de novembro em 04/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Sai às 10h30 de Brasília; dado forte reforça a alta do Fed → bear, dado fraco → bull",
+      "porque": "Sai às 10h30 de Brasília (consenso 86 mil); dado forte reforça a alta do Fed → bear, dado fraco → bull",
       "revisao": "2026-12-04"
     }
   ],
-  "nota_sugerida": -2,
+  "nota_sugerida": -3,
   "escala_nota": 7
 }
