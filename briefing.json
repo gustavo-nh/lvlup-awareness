@@ -1,70 +1,70 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-04T10:43:09Z",
+  "gerado_em": "2026-12-04T23:44:02Z",
   "data": "2026-12-04",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "WSJ: OpenAI fechou novembro com receita anualizada de cerca de US$ 50 bi, quase estável em dois meses e ~20% abaixo da meta interna do 4º tri, em parte pela recepção fraca ao GPT-6.2",
-      "categoria": "semis",
-      "fonte": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/asian-stocks-slide-as-openai-revenue-shortfall-rekindles-ai-spending-fears-5066099"
-    },
-    {
-      "texto": "Payroll de novembro sai hoje (04/12) às 10h30 de Brasília; consenso Reuters de 86 mil vagas e desemprego em 4,1%",
-      "categoria": "agenda",
-      "fonte": "TipRanks",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
-    },
-    {
-      "texto": "CME FedWatch precifica 92% de chance de alta de 0,25 p.p. na decisão do Fed de 09/12",
+      "texto": "CME FedWatch precifica 94,6% de chance de alta de 0,25 p.p. em 09/12 (92,5% na quinta) mesmo após o payroll negativo; faixa iria a 4,00%–4,25%",
       "categoria": "bc",
-      "fonte": "TipRanks",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
+      "fonte": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision"
+    },
+    {
+      "texto": "Decisão do Fed na quarta (09/12) às 16h de Brasília (14h em Washington), com Broadcom e Adobe divulgando resultados no mesmo dia",
+      "categoria": "agenda",
+      "fonte": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    },
+    {
+      "texto": "CPI de novembro sai na quinta (10/12) às 10h30 de Brasília; na sexta (11/12) vence o prazo de financiamento do governo dos EUA",
+      "categoria": "agenda",
+      "fonte": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    },
+    {
+      "texto": "Guarda Revolucionária do Irã diz que três petroleiros atingiram minas em Hormuz desde quinta à noite, com incêndios e explosões; sem confirmação independente",
+      "categoria": "geopolitica",
+      "fonte": "AP",
+      "url": "https://www.clickorlando.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+    },
+    {
+      "texto": "CEO da Coinbase, Brian Armstrong, declarou 'Code Red' na quinta para a segurança pós-quântica da plataforma",
+      "categoria": "cripto",
+      "fonte": "BeInCrypto / Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-jobs-shock-wont-stop-163419704.html"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "KOSPI cai 5,01% (5.241,55) após relatório sobre a OpenAI, com Samsung −6,07% e SK hynix −6,28%; estrangeiros vendem 957,9 bi de wons",
-      "categoria": "mercados",
-      "fonte": "Korea JoongAng Daily",
-      "url": "https://www.koreajoongangdaily.com/business/kospi-tumbles-5-to-end-6day-winning-streak/13007200"
+      "texto": "Payroll de novembro: −6 mil vagas vs. consenso de +90 mil; desemprego cai a 4,0% (de 4,1%), set/out revisados em −78 mil e salários +0,2% no mês",
+      "categoria": "macro",
+      "fonte": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision"
     },
     {
-      "texto": "Sidecar de venda acionado no KOSDAQ e no KOSPI (este às 02h43 de Brasília de 04/12, 14h43 em Seul), suspendendo ordens de programa por 5 minutos; KOSDAQ −6,02%",
-      "categoria": "mercados",
-      "fonte": "SBS News",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008878032"
+      "texto": "Nvidia fecha em −7,81% com relato de novo atraso no 10-Q e a dúvida sobre a receita da OpenAI; AMD −8,01% e Broadcom −7,82%",
+      "categoria": "semis",
+      "fonte": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
     },
     {
-      "texto": "Nikkei fecha em −2,70% (59.944,7) e Hang Seng −1,17% com a venda de ações ligadas a IA",
+      "texto": "Sessão de 04/12: SOX −6,40% (9.362,5), NQ −2,64% (26.925) e ES −1,55% (7.300,25); Nasdaq −2,37% e S&P 500 −1,49%; VIX a 21,67 (+17,39%)",
       "categoria": "mercados",
-      "fonte": "TipRanks",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
+      "fonte": "Motley Fool / precos.json (Yahoo/Deribit)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
     },
     {
-      "texto": "Futuros em queda antes do payroll: NQ a 27.168,3 (−1,77%) e ES a 7.361,8 (−0,72%) às 07h31 de Brasília; Nvidia, AMD e Micron caem mais de 3% no pré-mercado",
-      "categoria": "mercados",
-      "fonte": "Yahoo Finance / precos.json (Yahoo/Deribit)",
-      "url": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
-    },
-    {
-      "texto": "BTC volta a testar US$ 50 mil e dominância cai a 55,55% (de 59%); a 51.380,5 às 07h41 de Brasília (−2,94% em 24 h)",
+      "texto": "BTC rompe US$ 45 mil após alerta de NSA e CISA para acelerar a migração pós-quântica; liquidações acima de US$ 1 bi e saída de US$ 715,6 mi dos ETFs à vista",
       "categoria": "cripto",
-      "fonte": "TokenPost / precos.json (Yahoo/Deribit)",
-      "url": "https://www.tokenpost.com/news/investing/68297"
+      "fonte": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/bitcoin-below-45000-ethereum-below-1400/"
     },
     {
-      "texto": "BTC na mínima de 3 meses (49.929) em 04/12; DVOL a 79,93 (+10,98% em 24 h), acima de 70; VIX a 20,61 (+11,65%)",
+      "texto": "BTC na mínima de 3 meses (40.958) em 04/12; a 45.422 às 20h41 de Brasília (−14,1% em 24 h); DVOL a 136,85 (+84,7% em 24 h), muito acima de 70",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "Petróleo recua com alta de estoques nos EUA: Brent −2,19% (US$ 90,93) e WTI −1,99% (US$ 82,71)",
-      "categoria": "mercados",
-      "fonte": "TipRanks",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
     }
   ],
   "pontos_sugeridos": [
@@ -73,7 +73,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "FedWatch em 92% para alta de 0,25 p.p. em 09/12; payroll de hoje pode reforçar ou aliviar",
+      "porque": "FedWatch em 94,6% para alta de 0,25 p.p. em 09/12 mesmo com payroll negativo",
       "revisao": "2026-12-09"
     },
     {
@@ -81,21 +81,21 @@
       "tema": "Dúvida sobre receita de IA (OpenAI)",
       "vies": "bear",
       "peso": 3,
-      "porque": "Receita da OpenAI estagnada derruba KOSPI 5% com sidecar, Nikkei 2,7% e NQ 1,8%; chips caem no pré-mercado"
+      "porque": "Receita da OpenAI e atraso no 10-Q da Nvidia levam SOX a −6,4% e Nasdaq a −2,4%"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
-      "peso": 2,
-      "porque": "Nova mínima de 3 meses (49.929), teste de US$ 50 mil e DVOL perto de 80"
+      "peso": 3,
+      "porque": "−14% em 24 h, mínima de 40.958, DVOL perto de 137 e saída de ETFs após alerta de NSA/CISA"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão regulatória sobre Nvidia e chips para a China",
       "vies": "bear",
       "peso": 1,
-      "porque": "Congresso segue com o tema do contrabando de chips; Lutnick depõe em 17/12",
+      "porque": "Tema do contrabando de chips segue no Congresso; Lutnick depõe em 17/12",
       "revisao": "2026-12-17"
     },
     {
@@ -103,15 +103,15 @@
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 1,
-      "porque": "Risco em Hormuz segue no radar, mas sem desdobramento novo e com petróleo em queda"
+      "porque": "Irã alega três petroleiros atingidos por minas em Hormuz; sem confirmação e fluxo segue sob escolta dos EUA"
     },
     {
-      "chave": "payroll-04-12",
-      "tema": "Payroll de novembro em 04/12",
+      "chave": "cpi-novembro-10-12",
+      "tema": "CPI de novembro em 10/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Sai às 10h30 de Brasília (consenso 86 mil); dado forte reforça a alta do Fed → bear, dado fraco → bull",
-      "revisao": "2026-12-04"
+      "porque": "Sai um dia após o Fed; inflação acima do esperado → bear, abaixo → bull",
+      "revisao": "2026-12-10"
     }
   ],
   "nota_sugerida": -3,
