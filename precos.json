@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-04T07:43:46Z",
-  "gerado_em_brt": "2026-12-04 04:43",
+  "gerado_em": "2026-12-04T10:41:09Z",
+  "gerado_em_brt": "2026-12-04 07:41",
   "marcos_meses": 3,
   "ativos": {
     "NQ": {
       "fonte": "yahoo",
       "simbolo": "NQ=F",
-      "ultimo": 27030.5,
-      "hora_ultimo": "2026-12-04T07:33:43Z",
+      "ultimo": 27168.25,
+      "hora_ultimo": "2026-12-04T10:31:06Z",
       "sessao": "2026-12-04",
       "fechamento_anterior": 27656.5,
-      "variacao_dia_pct": -2.26,
+      "variacao_dia_pct": -1.77,
       "max_3m": 31616.5,
       "min_3m": 24976.5,
       "ath": 31616.5,
@@ -23,11 +23,11 @@
     "ES": {
       "fonte": "yahoo",
       "simbolo": "ES=F",
-      "ultimo": 7339.75,
-      "hora_ultimo": "2026-12-04T07:33:40Z",
+      "ultimo": 7361.75,
+      "hora_ultimo": "2026-12-04T10:31:05Z",
       "sessao": "2026-12-04",
       "fechamento_anterior": 7415.5,
-      "variacao_dia_pct": -1.02,
+      "variacao_dia_pct": -0.72,
       "max_3m": 7897.5,
       "min_3m": 6898.0,
       "ath": 7897.5,
@@ -55,11 +55,11 @@
     "VIX": {
       "fonte": "yahoo",
       "simbolo": "^VIX",
-      "ultimo": 18.46,
-      "hora_ultimo": "2026-12-03T21:15:01Z",
-      "sessao": "2026-12-03",
-      "fechamento_anterior": 18.38,
-      "variacao_dia_pct": 0.44,
+      "ultimo": 20.61,
+      "hora_ultimo": "2026-12-04T10:26:01Z",
+      "sessao": "2026-12-04",
+      "fechamento_anterior": 18.46,
+      "variacao_dia_pct": 11.65,
       "max_3m": 40.029998779296875,
       "min_3m": 13.800000190734863,
       "ath": 89.52999877929688,
@@ -100,19 +100,24 @@
     "BTC": {
       "fonte": "deribit",
       "simbolo": "BTC-PERPETUAL",
-      "ultimo": 50982.0,
-      "hora_ultimo": "2026-12-04T07:43:47Z",
+      "ultimo": 51380.5,
+      "hora_ultimo": "2026-12-04T10:41:10Z",
       "sessao": "2026-12-04",
-      "variacao_24h_pct": -9.47,
+      "variacao_24h_pct": -2.94,
       "max_3m": 87504.5,
-      "min_3m": 50652.5,
+      "min_3m": 49929.0,
       "ath": 126307.0,
       "ath_data": "2025-10-06",
       "marcos_recentes": [
         {
           "data": "2026-12-03",
           "tipo": "min_3m",
-          "valor": 50652.5
+          "valor": 50005.0
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": "min_3m",
+          "valor": 49929.0
         }
       ],
       "desatualizado": false,
@@ -121,10 +126,10 @@
     "DVOL": {
       "fonte": "deribit",
       "simbolo": "BTC-DVOL",
-      "ultimo": 86.71,
-      "hora_ultimo": "2026-12-04T07:00:00Z",
+      "ultimo": 79.93,
+      "hora_ultimo": "2026-12-04T10:00:00Z",
       "sessao": "2026-12-04",
-      "variacao_24h_pct": 44.95,
+      "variacao_24h_pct": 10.98,
       "desatualizado": false,
       "erro": null
     }
