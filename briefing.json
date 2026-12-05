@@ -1,50 +1,56 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-05T10:44:35Z",
+  "gerado_em": "2026-12-05T23:43:08Z",
   "data": "2026-12-05",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "CENTCOM resgatou na sexta (04/12) o piloto de um F-16 que se ejetou perto da costa de Omã; causa sob investigação, e a mídia iraniana diz que o caça foi abatido (sem confirmação)",
+      "texto": "Guarda Revolucionária do Irã diz que cinco petroleiros pegaram fogo após explosões no leste de Hormuz neste sábado; sem confirmação independente (UKMTO confirma um navio atingido)",
       "categoria": "geopolitica",
-      "fonte": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+      "fonte": "Oman Observer (AFP)",
+      "url": "https://www.omanobserver.om/article/1200710/world/asia/5-tankers-catch-fire-in-hormuz-iran"
     },
     {
-      "texto": "UKMTO relata projétil que atingiu petroleiro a 18 milhas náuticas de Fujairah (Emirados) neste sábado, após outro ataque perto do mesmo porto na sexta; tripulação a salvo",
+      "texto": "Queda do F-16 perto de Omã: Irã atribui a fogo amigo, autoridades dos EUA sob anonimato suspeitam de míssil iraniano; CENTCOM diz que a causa segue sob investigação",
       "categoria": "geopolitica",
-      "fonte": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+      "fonte": "HNGN",
+      "url": "https://www.hngn.com/articles/274049/20261205/us-f-16-goes-down-over-hormuz-officials-suspect-iranian-missile.htm"
     },
     {
-      "texto": "Trump diz que os EUA voltarão a atacar o Irã se não houver acordo duradouro; Paquistão convidou EUA e Irã para negociar em Islamabad",
-      "categoria": "geopolitica",
-      "fonte": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+      "texto": "Standard Chartered corta a meta do BTC para fim de 2026 a US$ 60 mil (de 100 mil) e para 2027 a US$ 100 mil (de 200 mil), citando o alerta da NSA sobre criptografia e IA",
+      "categoria": "cripto",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html"
     },
     {
-      "texto": "Nvidia adia o relatório trimestral (10-Q) à SEC em meio ao escândalo envolvendo Jensen Huang; empresa tem até 14/12 para responder aos senadores Warren e Wyden sobre contabilidade e exportações",
-      "categoria": "semis",
-      "fonte": "Bloomberg / Forbes",
-      "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/04/jensen-huang-loses-more-than-11-billion-as-nvidia-shares-fall-over-sec-reported-filing-delay/"
+      "texto": "Agenda: decisão do Fed na quarta (09/12) às 16h de Brasília, com alta de 0,25 p.p. precificada entre 92% e 97%; Broadcom e Adobe divulgam balanço após o fechamento do mesmo dia",
+      "categoria": "agenda",
+      "fonte": "Regards of Wall Street",
+      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+    },
+    {
+      "texto": "Agenda: CPI de novembro na quinta (10/12) às 10h30 de Brasília; financiamento do governo dos EUA expira no fim de sexta (11/12)",
+      "categoria": "agenda",
+      "fonte": "Regards of Wall Street",
+      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC chegou a US$ 41.689,5 nas últimas 24 h (CoinGlass) e opera perto de US$ 44,7 mil na manhã de sábado; US$ 2,2 bi liquidados em 24 h, cerca de 83% posições compradas",
+      "texto": "BTC caiu até US$ 40.906,74 no sábado, menor nível desde janeiro de 2024 e cerca de 50% abaixo de um mês atrás, com temor sobre criptografia e IA; ETH −7,5% no dia",
       "categoria": "cripto",
-      "fonte": "crypto.news",
-      "url": "https://crypto.news/bitcoin-breaks-42000-rebound-levels/"
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html"
     },
     {
-      "texto": "ETFs à vista de BTC nos EUA têm saída de US$ 535,7 mi na sexta (04/12), após −US$ 715,6 mi na quinta; IBIT respondeu por −US$ 528,4 mi na sexta (Farside)",
+      "texto": "Liquidações cripto chegam a US$ 4,34 bi em 24 h (CoinGlass, 10h13 de Brasília), 85,5% em posições compradas; BTC responde por US$ 2,48 bi",
       "categoria": "cripto",
-      "fonte": "crypto.news",
-      "url": "https://crypto.news/bitcoin-breaks-42000-rebound-levels/"
+      "fonte": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion"
     },
     {
-      "texto": "BTC a 44.445 às 07h41 de Brasília (−13,6% em 24 h); DVOL a 98,39, ainda acima de 70 (+22,5% em 24 h)",
+      "texto": "BTC renovou a mínima de 3 meses em 05/12 (40.500) e estava a 42.741,5 às 20h40 de Brasília (−7,08% em 24 h); DVOL a 101,69, acima de 70",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -55,7 +61,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Mercado precifica alta de 0,25 p.p. em 09/12 mesmo com payroll negativo",
+      "porque": "Alta de 0,25 p.p. em 09/12 precificada entre 92% e 97% mesmo com payroll negativo",
       "revisao": "2026-12-09"
     },
     {
@@ -63,14 +69,21 @@
       "tema": "Dúvida sobre receita de IA (OpenAI)",
       "vies": "bear",
       "peso": 3,
-      "porque": "SOX −6,4% na sexta; adiamento do 10-Q da Nvidia mantém a dúvida aberta até a reabertura"
+      "porque": "SOX −6,4% na sexta; adiamento do 10-Q da Nvidia e balanço da Broadcom em 09/12 mantêm o tema aberto"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
       "peso": 3,
-      "porque": "BTC perto de 44 mil (−13,6% em 24 h), US$ 2,2 bi liquidados e saída de US$ 1,25 bi dos ETFs em duas sessões"
+      "porque": "BTC abaixo de 41 mil no sábado, US$ 4,34 bi liquidados em 24 h e DVOL acima de 100"
+    },
+    {
+      "chave": "escalada-ira-golfo",
+      "tema": "Nova escalada do Irã no Golfo",
+      "vies": "bear",
+      "peso": 2,
+      "porque": "Mais petroleiros atingidos perto de Fujairah e suspeita de F-16 abatido; efeito aparece na reabertura de domingo"
     },
     {
       "chave": "pressao-chips-ia",
@@ -81,18 +94,11 @@
       "revisao": "2026-12-14"
     },
     {
-      "chave": "escalada-ira-golfo",
-      "tema": "Nova escalada do Irã no Golfo",
-      "vies": "bear",
-      "peso": 1,
-      "porque": "F-16 perdido perto de Omã e petroleiros atingidos em Fujairah; efeito aparece na reabertura de domingo"
-    },
-    {
       "chave": "cpi-novembro-10-12",
       "tema": "CPI de novembro em 10/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Sai um dia após o Fed; inflação acima do esperado → bear, abaixo → bull",
+      "porque": "Sai às 10h30 de Brasília, um dia após o Fed; inflação acima do esperado → bear, abaixo → bull",
       "revisao": "2026-12-10"
     }
   ],
