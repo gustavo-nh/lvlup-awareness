@@ -1,68 +1,50 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-04T23:44:02Z",
-  "data": "2026-12-04",
-  "janela": "noite",
-  "modo": "util",
+  "gerado_em": "2026-12-05T10:44:35Z",
+  "data": "2026-12-05",
+  "janela": "manha",
+  "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "CME FedWatch precifica 94,6% de chance de alta de 0,25 p.p. em 09/12 (92,5% na quinta) mesmo após o payroll negativo; faixa iria a 4,00%–4,25%",
-      "categoria": "bc",
-      "fonte": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision"
-    },
-    {
-      "texto": "Decisão do Fed na quarta (09/12) às 16h de Brasília (14h em Washington), com Broadcom e Adobe divulgando resultados no mesmo dia",
-      "categoria": "agenda",
-      "fonte": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
-    },
-    {
-      "texto": "CPI de novembro sai na quinta (10/12) às 10h30 de Brasília; na sexta (11/12) vence o prazo de financiamento do governo dos EUA",
-      "categoria": "agenda",
-      "fonte": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
-    },
-    {
-      "texto": "Guarda Revolucionária do Irã diz que três petroleiros atingiram minas em Hormuz desde quinta à noite, com incêndios e explosões; sem confirmação independente",
+      "texto": "CENTCOM resgatou na sexta (04/12) o piloto de um F-16 que se ejetou perto da costa de Omã; causa sob investigação, e a mídia iraniana diz que o caça foi abatido (sem confirmação)",
       "categoria": "geopolitica",
-      "fonte": "AP",
-      "url": "https://www.clickorlando.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+      "fonte": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612052272"
     },
     {
-      "texto": "CEO da Coinbase, Brian Armstrong, declarou 'Code Red' na quinta para a segurança pós-quântica da plataforma",
-      "categoria": "cripto",
-      "fonte": "BeInCrypto / Yahoo Finance",
-      "url": "https://finance.yahoo.com/economy/policy/articles/us-jobs-shock-wont-stop-163419704.html"
+      "texto": "UKMTO relata projétil que atingiu petroleiro a 18 milhas náuticas de Fujairah (Emirados) neste sábado, após outro ataque perto do mesmo porto na sexta; tripulação a salvo",
+      "categoria": "geopolitica",
+      "fonte": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+    },
+    {
+      "texto": "Trump diz que os EUA voltarão a atacar o Irã se não houver acordo duradouro; Paquistão convidou EUA e Irã para negociar em Islamabad",
+      "categoria": "geopolitica",
+      "fonte": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+    },
+    {
+      "texto": "Nvidia adia o relatório trimestral (10-Q) à SEC em meio ao escândalo envolvendo Jensen Huang; empresa tem até 14/12 para responder aos senadores Warren e Wyden sobre contabilidade e exportações",
+      "categoria": "semis",
+      "fonte": "Bloomberg / Forbes",
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/04/jensen-huang-loses-more-than-11-billion-as-nvidia-shares-fall-over-sec-reported-filing-delay/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Payroll de novembro: −6 mil vagas vs. consenso de +90 mil; desemprego cai a 4,0% (de 4,1%), set/out revisados em −78 mil e salários +0,2% no mês",
-      "categoria": "macro",
-      "fonte": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision"
-    },
-    {
-      "texto": "Nvidia fecha em −7,81% com relato de novo atraso no 10-Q e a dúvida sobre a receita da OpenAI; AMD −8,01% e Broadcom −7,82%",
-      "categoria": "semis",
-      "fonte": "Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
-    },
-    {
-      "texto": "Sessão de 04/12: SOX −6,40% (9.362,5), NQ −2,64% (26.925) e ES −1,55% (7.300,25); Nasdaq −2,37% e S&P 500 −1,49%; VIX a 21,67 (+17,39%)",
-      "categoria": "mercados",
-      "fonte": "Motley Fool / precos.json (Yahoo/Deribit)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
-    },
-    {
-      "texto": "BTC rompe US$ 45 mil após alerta de NSA e CISA para acelerar a migração pós-quântica; liquidações acima de US$ 1 bi e saída de US$ 715,6 mi dos ETFs à vista",
+      "texto": "BTC chegou a US$ 41.689,5 nas últimas 24 h (CoinGlass) e opera perto de US$ 44,7 mil na manhã de sábado; US$ 2,2 bi liquidados em 24 h, cerca de 83% posições compradas",
       "categoria": "cripto",
-      "fonte": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/bitcoin-below-45000-ethereum-below-1400/"
+      "fonte": "crypto.news",
+      "url": "https://crypto.news/bitcoin-breaks-42000-rebound-levels/"
     },
     {
-      "texto": "BTC na mínima de 3 meses (40.958) em 04/12; a 45.422 às 20h41 de Brasília (−14,1% em 24 h); DVOL a 136,85 (+84,7% em 24 h), muito acima de 70",
+      "texto": "ETFs à vista de BTC nos EUA têm saída de US$ 535,7 mi na sexta (04/12), após −US$ 715,6 mi na quinta; IBIT respondeu por −US$ 528,4 mi na sexta (Farside)",
+      "categoria": "cripto",
+      "fonte": "crypto.news",
+      "url": "https://crypto.news/bitcoin-breaks-42000-rebound-levels/"
+    },
+    {
+      "texto": "BTC a 44.445 às 07h41 de Brasília (−13,6% em 24 h); DVOL a 98,39, ainda acima de 70 (+22,5% em 24 h)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -73,7 +55,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "FedWatch em 94,6% para alta de 0,25 p.p. em 09/12 mesmo com payroll negativo",
+      "porque": "Mercado precifica alta de 0,25 p.p. em 09/12 mesmo com payroll negativo",
       "revisao": "2026-12-09"
     },
     {
@@ -81,29 +63,29 @@
       "tema": "Dúvida sobre receita de IA (OpenAI)",
       "vies": "bear",
       "peso": 3,
-      "porque": "Receita da OpenAI e atraso no 10-Q da Nvidia levam SOX a −6,4% e Nasdaq a −2,4%"
+      "porque": "SOX −6,4% na sexta; adiamento do 10-Q da Nvidia mantém a dúvida aberta até a reabertura"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
       "peso": 3,
-      "porque": "−14% em 24 h, mínima de 40.958, DVOL perto de 137 e saída de ETFs após alerta de NSA/CISA"
+      "porque": "BTC perto de 44 mil (−13,6% em 24 h), US$ 2,2 bi liquidados e saída de US$ 1,25 bi dos ETFs em duas sessões"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão regulatória sobre Nvidia e chips para a China",
       "vies": "bear",
       "peso": 1,
-      "porque": "Tema do contrabando de chips segue no Congresso; Lutnick depõe em 17/12",
-      "revisao": "2026-12-17"
+      "porque": "Prazo de 14/12 para responder a Warren e Wyden; Lutnick depõe em 17/12",
+      "revisao": "2026-12-14"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 1,
-      "porque": "Irã alega três petroleiros atingidos por minas em Hormuz; sem confirmação e fluxo segue sob escolta dos EUA"
+      "porque": "F-16 perdido perto de Omã e petroleiros atingidos em Fujairah; efeito aparece na reabertura de domingo"
     },
     {
       "chave": "cpi-novembro-10-12",
