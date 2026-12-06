@@ -1,56 +1,50 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-05T23:43:08Z",
-  "data": "2026-12-05",
-  "janela": "noite",
+  "gerado_em": "2026-12-06T10:43:47Z",
+  "data": "2026-12-06",
+  "janela": "manha",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "Guarda Revolucionária do Irã diz que cinco petroleiros pegaram fogo após explosões no leste de Hormuz neste sábado; sem confirmação independente (UKMTO confirma um navio atingido)",
-      "categoria": "geopolitica",
-      "fonte": "Oman Observer (AFP)",
-      "url": "https://www.omanobserver.om/article/1200710/world/asia/5-tankers-catch-fire-in-hormuz-iran"
-    },
-    {
-      "texto": "Queda do F-16 perto de Omã: Irã atribui a fogo amigo, autoridades dos EUA sob anonimato suspeitam de míssil iraniano; CENTCOM diz que a causa segue sob investigação",
-      "categoria": "geopolitica",
-      "fonte": "HNGN",
-      "url": "https://www.hngn.com/articles/274049/20261205/us-f-16-goes-down-over-hormuz-officials-suspect-iranian-missile.htm"
-    },
-    {
-      "texto": "Standard Chartered corta a meta do BTC para fim de 2026 a US$ 60 mil (de 100 mil) e para 2027 a US$ 100 mil (de 200 mil), citando o alerta da NSA sobre criptografia e IA",
+      "texto": "Anthropic e OpenAI disseram no sábado que modelos não lançados acharam fraquezas matemáticas em sistemas criptográficos, mas nenhuma afirmou que os algoritmos do Bitcoin estejam comprometidos",
       "categoria": "cripto",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html"
+      "fonte": "Yahoo Finance (Investing.com)",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html"
     },
     {
-      "texto": "Agenda: decisão do Fed na quarta (09/12) às 16h de Brasília, com alta de 0,25 p.p. precificada entre 92% e 97%; Broadcom e Adobe divulgam balanço após o fechamento do mesmo dia",
-      "categoria": "agenda",
-      "fonte": "Regards of Wall Street",
-      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+      "texto": "Strategy (MSTR) acumula perda não realizada estimada em US$ 26,8 bi em 852.500 BTC; a ação fechou sexta a US$ 64,40, menor nível em 34 meses",
+      "categoria": "cripto",
+      "fonte": "Yahoo Finance (Investing.com)",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html"
     },
     {
-      "texto": "Agenda: CPI de novembro na quinta (10/12) às 10h30 de Brasília; financiamento do governo dos EUA expira no fim de sexta (11/12)",
-      "categoria": "agenda",
-      "fonte": "Regards of Wall Street",
-      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+      "texto": "Embaixador dos EUA na ONU, Mike Waltz, diz que a China está pressionando o Irã a parar os ataques a navios; dados militares britânicos apontam 20 embarcações atacadas na região em novembro",
+      "categoria": "geopolitica",
+      "fonte": "JFeed",
+      "url": "https://jfeed.com/news-world/mike-waltz-china-pressing-iran-stop-attacking"
+    },
+    {
+      "texto": "Chanceleres de Arábia Saudita, Irã, Turquia, Catar, Egito e Paquistão pedem mais diplomacia no Fórum de Doha; Araghchi diz que a falta de confiança é o obstáculo para encerrar o conflito com os EUA",
+      "categoria": "geopolitica",
+      "fonte": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+    },
+    {
+      "texto": "Coalizão saudita interceptou no sábado um drone houthi rumo à região de Riad, o segundo em poucas horas; diretor da CIA diz que o Irã perderá toda a receita de petróleo até o fim do ano",
+      "categoria": "geopolitica",
+      "fonte": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612052272"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC caiu até US$ 40.906,74 no sábado, menor nível desde janeiro de 2024 e cerca de 50% abaixo de um mês atrás, com temor sobre criptografia e IA; ETH −7,5% no dia",
+      "texto": "BTC opera perto de US$ 44 mil neste domingo depois de tocar US$ 40.782 no sábado; acumula queda de mais de 42% em um mês",
       "categoria": "cripto",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html"
+      "fonte": "Yahoo Finance (Investing.com)",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html"
     },
     {
-      "texto": "Liquidações cripto chegam a US$ 4,34 bi em 24 h (CoinGlass, 10h13 de Brasília), 85,5% em posições compradas; BTC responde por US$ 2,48 bi",
-      "categoria": "cripto",
-      "fonte": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion"
-    },
-    {
-      "texto": "BTC renovou a mínima de 3 meses em 05/12 (40.500) e estava a 42.741,5 às 20h40 de Brasília (−7,08% em 24 h); DVOL a 101,69, acima de 70",
+      "texto": "BTC segue perto da mínima de 3 meses de 05/12 (40.500) e estava a 44.703 às 07h41 de Brasília (+0,44% em 24 h); DVOL a 90,34 (−11,85% em 24 h), ainda acima de 70",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -61,7 +55,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta de 0,25 p.p. em 09/12 precificada entre 92% e 97% mesmo com payroll negativo",
+      "porque": "Alta de 0,25 p.p. na decisão de 09/12 segue amplamente precificada",
       "revisao": "2026-12-09"
     },
     {
@@ -75,15 +69,15 @@
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
-      "peso": 3,
-      "porque": "BTC abaixo de 41 mil no sábado, US$ 4,34 bi liquidados em 24 h e DVOL acima de 100"
+      "peso": 2,
+      "porque": "BTC estabilizou perto de 44 mil e DVOL recuou, mas segue −42% em um mês e com MSTR sob pressão"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Mais petroleiros atingidos perto de Fujairah e suspeita de F-16 abatido; efeito aparece na reabertura de domingo"
+      "porque": "Ataques a navios e drones houthis seguem; sinais de pressão chinesa e diplomacia em Doha ainda sem efeito; reabertura domingo às 20h"
     },
     {
       "chave": "pressao-chips-ia",
