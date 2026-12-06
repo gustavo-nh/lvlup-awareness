@@ -1,50 +1,73 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-06T10:43:47Z",
+  "gerado_em": "2026-12-06T23:48:15Z",
   "data": "2026-12-06",
-  "janela": "manha",
-  "modo": "fim_de_semana",
+  "janela": "noite",
+  "modo": "domingo_noite",
   "fatos_relevantes": [
     {
-      "texto": "Anthropic e OpenAI disseram no sábado que modelos não lançados acharam fraquezas matemáticas em sistemas criptográficos, mas nenhuma afirmou que os algoritmos do Bitcoin estejam comprometidos",
+      "texto": "Agenda: Fed decide na quarta (09/12) às 16h de Brasília, com projeções e coletiva de Warsh às 16h30; mercado dá mais de 95% de chance de alta de juros",
+      "categoria": "agenda",
+      "fonte": "Yahoo Finance (NBC News)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-giant-fed-rate-180929416.html"
+    },
+    {
+      "texto": "Agenda: CPI de novembro na quinta (10/12) às 10h30 de Brasília; economistas esperam 3,7% em 12 meses",
+      "categoria": "agenda",
+      "fonte": "Yahoo Finance (NBC News)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-giant-fed-rate-180929416.html"
+    },
+    {
+      "texto": "Agenda: Broadcom divulga balanço na quarta (09/12) após o fechamento, com teleconferência às 19h de Brasília; guidance de receita é de cerca de US$ 34,8 bi, com US$ 21,7 bi em chips de IA",
+      "categoria": "agenda",
+      "fonte": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001"
+    },
+    {
+      "texto": "Agenda: Jensen Huang depõe na quinta (10/12) em sessão sigilosa da Comissão de Inteligência da Câmara; a Nvidia diz que entregará o 10-Q dentro da prorrogação de 5 dias",
+      "categoria": "agenda",
+      "fonte": "Business Standard (Reuters)",
+      "url": "https://www.business-standard.com/world-news/nvidia-delays-10-q-admits-management-failings-amid-mounting-scrutiny-126120600120_1.html"
+    },
+    {
+      "texto": "Agenda: na sexta (11/12) falam Barkin, Goolsbee, Waller e Cook, no fim do período de silêncio do Fed; antes, BC da Austrália na terça e os do Canadá e da Nova Zelândia na quarta",
+      "categoria": "agenda",
+      "fonte": "Yardeni QuickTakes",
+      "url": "https://www.yardeniquicktakes.com/economic-week-ahead-december-7-11/"
+    },
+    {
+      "texto": "Trump pediu neste domingo um corte “gigante” de juros e disse que não há inflação real, três dias antes de uma alta esperada do Fed",
+      "categoria": "bc",
+      "fonte": "Yahoo Finance (NBC News)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-giant-fed-rate-180929416.html"
+    },
+    {
+      "texto": "Drone houthi atingiu a torre Faisaliah, em Riad, na noite de domingo (hora local), com danos limitados e sem feridos; é o quinto ataque a torres de escritórios da cidade desde novembro",
+      "categoria": "geopolitica",
+      "fonte": "Investing.com (Reuters)",
+      "url": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681"
+    },
+    {
+      "texto": "Saylor diz que a criptografia do Bitcoin segue segura, recua do apoio a congelar moedas e sinaliza nova compra da Strategy",
       "categoria": "cripto",
-      "fonte": "Yahoo Finance (Investing.com)",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html"
-    },
-    {
-      "texto": "Strategy (MSTR) acumula perda não realizada estimada em US$ 26,8 bi em 852.500 BTC; a ação fechou sexta a US$ 64,40, menor nível em 34 meses",
-      "categoria": "cripto",
-      "fonte": "Yahoo Finance (Investing.com)",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html"
-    },
-    {
-      "texto": "Embaixador dos EUA na ONU, Mike Waltz, diz que a China está pressionando o Irã a parar os ataques a navios; dados militares britânicos apontam 20 embarcações atacadas na região em novembro",
-      "categoria": "geopolitica",
-      "fonte": "JFeed",
-      "url": "https://jfeed.com/news-world/mike-waltz-china-pressing-iran-stop-attacking"
-    },
-    {
-      "texto": "Chanceleres de Arábia Saudita, Irã, Turquia, Catar, Egito e Paquistão pedem mais diplomacia no Fórum de Doha; Araghchi diz que a falta de confiança é o obstáculo para encerrar o conflito com os EUA",
-      "categoria": "geopolitica",
-      "fonte": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
-    },
-    {
-      "texto": "Coalizão saudita interceptou no sábado um drone houthi rumo à região de Riad, o segundo em poucas horas; diretor da CIA diz que o Irã perderá toda a receita de petróleo até o fim do ano",
-      "categoria": "geopolitica",
-      "fonte": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612052272"
+      "fonte": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC opera perto de US$ 44 mil neste domingo depois de tocar US$ 40.782 no sábado; acumula queda de mais de 42% em um mês",
+      "texto": "BTC se recupera após cair abaixo de US$ 41 mil no fim de semana, com temor quântico e saída de US$ 1,8 bi dos ETFs à vista entre 30/11 e 04/12 (46.220 às 20h41 de Brasília; +8,13% em 24 h)",
       "categoria": "cripto",
-      "fonte": "Yahoo Finance (Investing.com)",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html"
+      "fonte": "crypto.news",
+      "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch"
     },
     {
-      "texto": "BTC segue perto da mínima de 3 meses de 05/12 (40.500) e estava a 44.703 às 07h41 de Brasília (+0,44% em 24 h); DVOL a 90,34 (−11,85% em 24 h), ainda acima de 70",
+      "texto": "Futuros reabrem em leve alta depois da queda de sexta: NQ +0,41% (27.049) e ES +0,19% (7.319) às 20h31 de Brasília",
+      "categoria": "mercados",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "DVOL segue acima de 70, a 93,25 (−8,9% em 24 h); a mínima de 3 meses do BTC continua a de 05/12 (40.500)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -55,7 +78,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta de 0,25 p.p. na decisão de 09/12 segue amplamente precificada",
+      "porque": "Alta de juros em 09/12 tem mais de 95% de chance no mercado; novas projeções podem indicar mais altas, apesar da pressão de Trump por corte",
       "revisao": "2026-12-09"
     },
     {
@@ -63,36 +86,37 @@
       "tema": "Dúvida sobre receita de IA (OpenAI)",
       "vies": "bear",
       "peso": 3,
-      "porque": "SOX −6,4% na sexta; adiamento do 10-Q da Nvidia e balanço da Broadcom em 09/12 mantêm o tema aberto"
+      "porque": "SOX −6,4% na sexta; balanço da Broadcom em 09/12 é o próximo teste do tema",
+      "revisao": "2026-12-09"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC estabilizou perto de 44 mil e DVOL recuou, mas segue −42% em um mês e com MSTR sob pressão"
+      "porque": "BTC reagiu a 46 mil (+8% em 24 h), mas DVOL segue em 93 e os ETFs perderam US$ 1,8 bi na semana"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 2,
-      "porque": "Ataques a navios e drones houthis seguem; sinais de pressão chinesa e diplomacia em Doha ainda sem efeito; reabertura domingo às 20h"
+      "porque": "Drone houthi atingiu torre em Riad neste domingo e seguem os relatos de ataques a petroleiros"
     },
     {
       "chave": "pressao-chips-ia",
-      "tema": "Pressão regulatória sobre Nvidia e chips para a China",
+      "tema": "Nvidia: controles internos e chips para a China",
       "vies": "bear",
-      "peso": 1,
-      "porque": "Prazo de 14/12 para responder a Warren e Wyden; Lutnick depõe em 17/12",
-      "revisao": "2026-12-14"
+      "peso": 2,
+      "porque": "10-Q atrasado com falhas de controle admitidas; Huang depõe em 10/12 e prazo de Warren e Wyden vence em 14/12",
+      "revisao": "2026-12-10"
     },
     {
       "chave": "cpi-novembro-10-12",
       "tema": "CPI de novembro em 10/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Sai às 10h30 de Brasília, um dia após o Fed; inflação acima do esperado → bear, abaixo → bull",
+      "porque": "Sai às 10h30 de Brasília, um dia após o Fed; esperado 3,7% em 12 meses: acima → bear, abaixo → bull",
       "revisao": "2026-12-10"
     }
   ],
