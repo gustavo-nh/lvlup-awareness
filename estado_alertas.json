@@ -90,6 +90,11 @@
       "em": "2026-12-05T07:22:07Z",
       "status": "enviado",
       "texto": "⚠️ DVOL em 99,88 (gatilho: acima de 70,0)"
+    },
+    "DVOL|acima|acima|2026-12-06": {
+      "em": "2026-12-06T03:47:48Z",
+      "status": "enviado",
+      "texto": "⚠️ DVOL em 94,71 (gatilho: acima de 70,0)"
     }
   },
   "ultima_config_valida": {
