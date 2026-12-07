@@ -1,73 +1,79 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-06T23:48:15Z",
-  "data": "2026-12-06",
-  "janela": "noite",
-  "modo": "domingo_noite",
+  "gerado_em": "2026-12-07T10:43:36Z",
+  "data": "2026-12-07",
+  "janela": "manha",
+  "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Agenda: Fed decide na quarta (09/12) às 16h de Brasília, com projeções e coletiva de Warsh às 16h30; mercado dá mais de 95% de chance de alta de juros",
-      "categoria": "agenda",
-      "fonte": "Yahoo Finance (NBC News)",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-giant-fed-rate-180929416.html"
-    },
-    {
-      "texto": "Agenda: CPI de novembro na quinta (10/12) às 10h30 de Brasília; economistas esperam 3,7% em 12 meses",
-      "categoria": "agenda",
-      "fonte": "Yahoo Finance (NBC News)",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-giant-fed-rate-180929416.html"
-    },
-    {
-      "texto": "Agenda: Broadcom divulga balanço na quarta (09/12) após o fechamento, com teleconferência às 19h de Brasília; guidance de receita é de cerca de US$ 34,8 bi, com US$ 21,7 bi em chips de IA",
-      "categoria": "agenda",
-      "fonte": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001"
-    },
-    {
-      "texto": "Agenda: Jensen Huang depõe na quinta (10/12) em sessão sigilosa da Comissão de Inteligência da Câmara; a Nvidia diz que entregará o 10-Q dentro da prorrogação de 5 dias",
-      "categoria": "agenda",
-      "fonte": "Business Standard (Reuters)",
-      "url": "https://www.business-standard.com/world-news/nvidia-delays-10-q-admits-management-failings-amid-mounting-scrutiny-126120600120_1.html"
-    },
-    {
-      "texto": "Agenda: na sexta (11/12) falam Barkin, Goolsbee, Waller e Cook, no fim do período de silêncio do Fed; antes, BC da Austrália na terça e os do Canadá e da Nova Zelândia na quarta",
-      "categoria": "agenda",
-      "fonte": "Yardeni QuickTakes",
-      "url": "https://www.yardeniquicktakes.com/economic-week-ahead-december-7-11/"
-    },
-    {
-      "texto": "Trump pediu neste domingo um corte “gigante” de juros e disse que não há inflação real, três dias antes de uma alta esperada do Fed",
+      "texto": "Mercado precifica alta de 25 bps do Fed na quarta (09/12, 16h de Brasília) com 94,7% de chance; os outros 5,3% são de alta de 50 bps",
       "categoria": "bc",
-      "fonte": "Yahoo Finance (NBC News)",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-giant-fed-rate-180929416.html"
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-7-2026-07122026"
     },
     {
-      "texto": "Drone houthi atingiu a torre Faisaliah, em Riad, na noite de domingo (hora local), com danos limitados e sem feridos; é o quinto ataque a torres de escritórios da cidade desde novembro",
+      "texto": "Precificação também aponta alta de 25 bps em dezembro no BCE (96,3%, dia 17) e no BoJ (88%, dia 18); o dólar está em 160,80 ienes",
+      "categoria": "bc",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-7-2026-07122026"
+    },
+    {
+      "texto": "Secretário de Justiça, Todd Blanche, disse no domingo não haver evidência de crime da Nvidia ou de Huang no desvio de chips para a China; a investigação do conselho continua",
+      "categoria": "semis",
+      "fonte": "TradingView",
+      "url": "https://www.tradingview.com/news/tradingview:8a8d12cf8094b:0-nvda-nvidia-stock-extends-selloff-after-8-plunge-on-delayed-sec-filing/"
+    },
+    {
+      "texto": "LG Energy Solution, fornecedora de Tesla e GM, suspendeu a produção global após ciberataque no fim de semana e prepara retomada em fases",
+      "categoria": "mercados",
+      "fonte": "Stocktwits (TradingView)",
+      "url": "https://www.tradingview.com/news/stocktwits:f74ec1499094b:0-nvda-slips-after-south-korean-cloud-hack-linked-to-gpu-flaw-ceo-jensen-huang-faces-another-congressional-hearing/"
+    },
+    {
+      "texto": "EUA inutilizaram no domingo um petroleiro que tentava furar o bloqueio aos portos do Irã, no Golfo de Omã; são sete navios desde julho",
       "categoria": "geopolitica",
-      "fonte": "Investing.com (Reuters)",
-      "url": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681"
+      "fonte": "Business Standard (AP)",
+      "url": "https://www.business-standard.com/world-news/us-military-strikes-tanker-trying-to-evade-its-blockade-of-iranian-ports-126120700030_1.html"
     },
     {
-      "texto": "Saylor diz que a criptografia do Bitcoin segue segura, recua do apoio a congelar moedas e sinaliza nova compra da Strategy",
-      "categoria": "cripto",
-      "fonte": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"
+      "texto": "Agenda: pesquisa do Fed de Nova York com expectativas de inflação hoje (07/12) às 13h de Brasília",
+      "categoria": "agenda",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+    },
+    {
+      "texto": "Agenda: prazo estendido da Nvidia para entregar o 10-Q vence na quarta (09/12), mesmo dia da decisão do Fed e do balanço da Broadcom",
+      "categoria": "agenda",
+      "fonte": "TradingView",
+      "url": "https://www.tradingview.com/news/tradingview:8a8d12cf8094b:0-nvda-nvidia-stock-extends-selloff-after-8-plunge-on-delayed-sec-filing/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC se recupera após cair abaixo de US$ 41 mil no fim de semana, com temor quântico e saída de US$ 1,8 bi dos ETFs à vista entre 30/11 e 04/12 (46.220 às 20h41 de Brasília; +8,13% em 24 h)",
-      "categoria": "cripto",
-      "fonte": "crypto.news",
-      "url": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch"
+      "texto": "Nvidia cai cerca de 2% no pré-mercado após recuar 7,8% na sexta, com o atraso do 10-Q e a nota em revisão pela S&P; futuros do NQ −0,43% (26.822) e ES −0,05% (7.301) às 7h31 de Brasília",
+      "categoria": "semis",
+      "fonte": "TradingView",
+      "url": "https://www.tradingview.com/news/tradingview:8a8d12cf8094b:0-nvda-nvidia-stock-extends-selloff-after-8-plunge-on-delayed-sec-filing/"
     },
     {
-      "texto": "Futuros reabrem em leve alta depois da queda de sexta: NQ +0,41% (27.049) e ES +0,19% (7.319) às 20h31 de Brasília",
+      "texto": "BTC amplia a recuperação com alívio do temor quântico, após falas de Saylor e Musk (47.671; +6,61% em 24 h às 7h41 de Brasília)",
+      "categoria": "cripto",
+      "fonte": "Blockonomi",
+      "url": "https://blockonomi.com/bitcoin-btc-price-jumps-8-6-as-saylor-and-musk-dismiss-quantum-threat-fears/"
+    },
+    {
+      "texto": "Brent sobe 1,4%, a cerca de US$ 93 na manhã desta segunda",
+      "categoria": "mercados",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+    },
+    {
+      "texto": "Ásia fecha em leve queda: Nikkei −0,54% (59.623) e KOSPI −0,34% (5.224)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "DVOL segue acima de 70, a 93,25 (−8,9% em 24 h); a mínima de 3 meses do BTC continua a de 05/12 (40.500)",
+      "texto": "DVOL recua, mas segue acima de 70, a 80,17 (−10,47% em 24 h)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -78,7 +84,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta de juros em 09/12 tem mais de 95% de chance no mercado; novas projeções podem indicar mais altas, apesar da pressão de Trump por corte",
+      "porque": "Alta em 09/12 dada como certa e até 75 bps até junho de 2027 no preço, mesmo com payroll de −6 mil; projeções podem indicar mais altas",
       "revisao": "2026-12-09"
     },
     {
@@ -86,30 +92,30 @@
       "tema": "Dúvida sobre receita de IA (OpenAI)",
       "vies": "bear",
       "peso": 3,
-      "porque": "SOX −6,4% na sexta; balanço da Broadcom em 09/12 é o próximo teste do tema",
+      "porque": "SOX −6,4% na sexta e sem recuperação nos futuros; balanço da Broadcom em 09/12 é o próximo teste",
       "revisao": "2026-12-09"
-    },
-    {
-      "chave": "fraqueza-btc",
-      "tema": "BTC em queda forte com temor quântico",
-      "vies": "bear",
-      "peso": 2,
-      "porque": "BTC reagiu a 46 mil (+8% em 24 h), mas DVOL segue em 93 e os ETFs perderam US$ 1,8 bi na semana"
-    },
-    {
-      "chave": "escalada-ira-golfo",
-      "tema": "Nova escalada do Irã no Golfo",
-      "vies": "bear",
-      "peso": 2,
-      "porque": "Drone houthi atingiu torre em Riad neste domingo e seguem os relatos de ataques a petroleiros"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Nvidia: controles internos e chips para a China",
       "vies": "bear",
       "peso": 2,
-      "porque": "10-Q atrasado com falhas de controle admitidas; Huang depõe em 10/12 e prazo de Warren e Wyden vence em 14/12",
-      "revisao": "2026-12-10"
+      "porque": "Ação cai mais 2% no pré-mercado; prazo do 10-Q em 09/12 e depoimento de Huang em 10/12",
+      "revisao": "2026-12-09"
+    },
+    {
+      "chave": "escalada-ira-golfo",
+      "tema": "Nova escalada do Irã no Golfo",
+      "vies": "bear",
+      "peso": 2,
+      "porque": "Petroleiros e torre em Riad atingidos no fim de semana; Brent em torno de US$ 93"
+    },
+    {
+      "chave": "fraqueza-btc",
+      "tema": "BTC em queda forte com temor quântico",
+      "vies": "bear",
+      "peso": 1,
+      "porque": "BTC voltou a 47,7 mil e o DVOL caiu a 80, mas os ETFs perderam US$ 1,8 bi na semana; peso reduzido"
     },
     {
       "chave": "cpi-novembro-10-12",
