@@ -1,11 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "SOX|variacao_dia_pct|alta|2026-11-27": {
-      "em": "2026-11-27T18:03:27Z",
-      "status": "enviado",
-      "texto": "🟢 SOX +4,7% no dia (gatilho: alta > 4,0%) · 9.186,71"
-    },
     "noticia|2026-10-29-hack-binance": {
       "em": "2026-11-29T23:41:36Z",
       "status": "expirado",
