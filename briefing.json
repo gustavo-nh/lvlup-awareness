@@ -1,80 +1,91 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-08T10:43:40Z",
+  "gerado_em": "2026-12-08T23:45:00Z",
   "data": "2026-12-08",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Fed inicia hoje a reunião: alta de 25 bps está toda no preço e há cerca de 5% de chance de 50 bps; decisão amanhã (09/12) às 16h de Brasília, com coletiva de Warsh às 16h30",
+      "texto": "Projeções do Fed de amanhã dividem bancos: Goldman espera mais uma alta indicada para 2027, e o BofA vê chance de a mediana mostrar duas",
       "categoria": "bc",
-      "fonte": "XTB",
-      "url": "https://xtb.com/int/market-analysis/news-and-research/economic-calendar-what-will-tuesday-bring-ahead-of-the-fed-decision-08-12-2026"
+      "fonte": "FinancialJuice",
+      "url": "https://features.financialjuice.com/2026/12/08/us-interest-rate-prep-december-9th/"
     },
     {
-      "texto": "Parte do conselho da Nvidia prefere adiar de novo o 10-Q, que vence amanhã (09/12), segundo a Semafor; perder o prazo pode limitar recompras de ações",
-      "categoria": "semis",
-      "fonte": "Stocktwits (Semafor)",
-      "url": "https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/"
-    },
-    {
-      "texto": "Fundo de estabilização de Taiwan já usou cerca de TWD 200 bi (40% do disponível) desde novembro, TWD 160 bi deles em TSMC, e se aproxima do limite de empréstimos",
-      "categoria": "semis",
-      "fonte": "Newsquawk (StockNow)",
-      "url": "https://stocknow.ai/en/breaking-news/x4jrhhlojbnhkr81m7o352kb/newsquawk-daily-european-equity-opening-news-8th-december-2026"
-    },
-    {
-      "texto": "BoJ deve subir juros na próxima semana, segundo fontes; a Austrália manteve a taxa em 4,85%, como esperado",
-      "categoria": "bc",
-      "fonte": "Newsquawk (StockNow)",
-      "url": "https://stocknow.ai/en/breaking-news/lm42fk72kv5aweuowpyoi0as/newsquawk-daily-european-opening-news-8th-december-2026"
-    },
-    {
-      "texto": "Irã diz que quatro petroleiros pegaram fogo ao bater em minas em Hormuz na segunda; a Reuters não conseguiu verificar",
+      "texto": "Míssil atinge o centro de Riad após ameaça dos Houthis ao Kingdom Centre; a AFP diz que a torre foi atingida, e a Reuters não confirmou danos nem vítimas",
       "categoria": "geopolitica",
-      "fonte": "Reuters (AsiaOne)",
-      "url": "https://www.asiaone.com/asia/iran-says-four-oil-tankers-hit-mines-caught-fire-strait-hormuz"
+      "fonte": "investingLive (AFP/Reuters)",
+      "url": "https://investinglive.com/commodities/riyadh-tower-hit-in-reported-houthi-strike-as-2-more-tankers-burn-in-hormuz-oil-on-alert/"
     },
     {
-      "texto": "ETFs de BTC à vista captaram US$ 214 mi na segunda, após saídas de US$ 1,8 bi na semana passada",
-      "categoria": "cripto",
-      "fonte": "GNcrypto (Farside)",
-      "url": "https://www.gncrypto.news/news/bitcoin-etfs-end-outflow-streak-with-214m-inflow/"
+      "texto": "Irã diz que mais dois petroleiros pegaram fogo ao bater em minas em Hormuz; sem confirmação independente",
+      "categoria": "geopolitica",
+      "fonte": "investingLive",
+      "url": "https://investinglive.com/commodities/riyadh-tower-hit-in-reported-houthi-strike-as-2-more-tankers-burn-in-hormuz-oil-on-alert/"
     },
     {
-      "texto": "Quatro empresas listadas venderam ou entregaram mais de 1.100 BTC para quitar empréstimos após a queda do preço",
-      "categoria": "cripto",
-      "fonte": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
+      "texto": "Bessent diz que o colapso econômico do Irã está acelerando; Tesouro sanciona rede de transporte de petróleo iraniano",
+      "categoria": "geopolitica",
+      "fonte": "Reuters (Al-Monitor)",
+      "url": "https://www.al-monitor.com/originals/2026/12/bessent-says-irans-economy-collapsing-more-sanctions-target-oil-transport"
     },
     {
-      "texto": "Agenda de hoje (Brasília): balança comercial dos EUA às 10h30, Bessent sobre a pressão econômica ao Irã às 11h30, leilão de Treasuries de 10 anos às 15h e CPI da China às 22h30",
+      "texto": "EUA acusam executivo ligado à Megaspeed de desviar servidores com chips da Nvidia para a China; ele não está sob custódia",
+      "categoria": "semis",
+      "fonte": "PBS (AP)",
+      "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+    },
+    {
+      "texto": "Déficit comercial dos EUA sobe a US$ 120,3 bi em outubro (esperado: US$ 119,4 bi), com importação forte de chips e tecnologia de IA",
+      "categoria": "macro",
+      "fonte": "FXBrokerTrust",
+      "url": "https://www.fxbrokertrust.com/insights/us-october-trade-deficit-widens-to-1203bn-stocks-rise-yields-up"
+    },
+    {
+      "texto": "Leilão de Treasuries de 10 anos sai a 4,977%, com demanda em linha com a média (cobertura de 2,64)",
+      "categoria": "macro",
+      "fonte": "Helious",
+      "url": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line"
+    },
+    {
+      "texto": "Amanhã (09/12), em Brasília: Fed às 16h e coletiva às 16h30; balanço da Broadcom após o fechamento, com call às 19h; prazo do 10-Q da Nvidia. CPI na quinta (10/12)",
       "categoria": "agenda",
-      "fonte": "Newsquawk / TradingView (calendário econômico)",
-      "url": "https://stocknow.ai/en/breaking-news/lm42fk72kv5aweuowpyoi0as/newsquawk-daily-european-opening-news-8th-december-2026"
+      "fonte": "Broadcom RI",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros de Nova York se recuperam com compras em tech após dois dias de queda: NQ +0,48% (26.617) e ES +0,28% (7.252); VIX recua para 22,30",
+      "texto": "Nova York fecha em alta com software e cibersegurança antes do Fed: S&P 500 +0,48%, Nasdaq +0,84% e Dow +0,63%; VIX −6,15%, a 21,83",
       "categoria": "mercados",
-      "fonte": "Seeking Alpha / precos.json",
-      "url": "https://www.tradingview.com/news/seekingalpha:7cc0e1d3c094b:0-futures-rebound-as-two-day-fed-meeting-begins/"
+      "fonte": "Vista Partners / precos.json",
+      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
     },
     {
-      "texto": "KOSPI vira a queda da abertura e fecha em +2,00% (5.328), puxado por setores fora de chips; SK hynix +2,92% e Samsung +0,81%, com estrangeiros ainda vendendo",
-      "categoria": "mercados",
-      "fonte": "MoneyToday",
-      "url": "https://www.mt.co.kr/en/stock/2026/12/08/2026120815252393399"
+      "texto": "Chips perdem força e ficam fora da alta: SOX −0,65% (8.934); Nvidia −0,8%",
+      "categoria": "semis",
+      "fonte": "FXBrokerTrust / precos.json",
+      "url": "https://www.fxbrokertrust.com/insights/us-october-trade-deficit-widens-to-1203bn-stocks-rise-yields-up"
     },
     {
-      "texto": "Juros dos Treasuries sobem na véspera do Fed: 2 anos a 4,82%, 10 anos a 5,02% e 30 anos a 5,38%",
+      "texto": "Na reabertura da noite, futuros devolvem parte da alta: NQ −0,37% (26.613) e ES −0,30% (7.240)",
       "categoria": "mercados",
-      "fonte": "Seeking Alpha",
-      "url": "https://www.tradingview.com/news/seekingalpha:7cc0e1d3c094b:0-futures-rebound-as-two-day-fed-meeting-begins/"
+      "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "DVOL segue acima de 70, a 76,09 (−5,29% em 24 h), com o BTC estável em 47.500 (−0,26% em 24 h)",
+      "texto": "Petróleo interrompe a sequência de quedas: Brent +1,0% (US$ 90,75) e WTI +0,9% (US$ 82,29), após drone Houthi atingir instalação de gás saudita",
+      "categoria": "geopolitica",
+      "fonte": "Reuters (AOL)",
+      "url": "https://www.aol.com/articles/oil-extends-decline-surplus-concern-014924000.html"
+    },
+    {
+      "texto": "BTC sobe cerca de US$ 1.000 desde a mínima do dia após a Anthropic proibir o uso do Claude para quebrar criptografia; agora a 47.441 (−0,57% em 24 h)",
+      "categoria": "cripto",
+      "fonte": "CoinDesk / precos.json",
+      "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated"
+    },
+    {
+      "texto": "DVOL segue acima de 70, a 75,59 (−3,93% em 24 h)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -85,15 +96,15 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Alta de 25 bps amanhã está toda no preço; as projeções podem indicar mais altas, e o juro de 10 anos está em 5,02%",
+      "porque": "Alta de 25 bps amanhã é amplamente esperada; as projeções podem indicar mais altas em 2027, e o juro de 10 anos está em 5,02%",
       "revisao": "2026-12-09"
     },
     {
       "chave": "duvida-receita-ia",
       "tema": "Dúvida sobre receita de IA (OpenAI)",
       "vies": "bear",
-      "peso": 3,
-      "porque": "Futuros recuperam só parte da queda de sexta e segunda; balanço da Broadcom amanhã é o próximo teste",
+      "peso": 2,
+      "porque": "Nasdaq recuperou parte da queda, mas via software; chips ficaram para trás e a Broadcom divulga balanço amanhã",
       "revisao": "2026-12-09"
     },
     {
@@ -101,22 +112,22 @@
       "tema": "Nvidia: controles internos e chips para a China",
       "vies": "bear",
       "peso": 3,
-      "porque": "Parte do conselho quer adiar de novo o 10-Q, que vence amanhã; depoimento de Huang em 10/12",
+      "porque": "Prazo do 10-Q vence amanhã, nova acusação de desvio de chips para a China e depoimento de Huang em 10/12",
       "revisao": "2026-12-09"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
-      "peso": 1,
-      "porque": "Irã diz que quatro petroleiros bateram em minas em Hormuz, mas o petróleo segue sem disparar"
+      "peso": 2,
+      "porque": "Míssil em Riad e novos relatos de petroleiros em chamas em Hormuz; o petróleo voltou a subir"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC estável perto de 47,5 mil e ETFs voltaram a captar, mas há vendas para quitar dívidas e DVOL acima de 70"
+      "porque": "BTC estável perto de 47,4 mil, com algum alívio no temor sobre a criptografia, mas DVOL ainda acima de 70"
     },
     {
       "chave": "cpi-novembro-10-12",
