@@ -90,6 +90,11 @@
       "em": "2026-12-07T14:59:19Z",
       "status": "enviado",
       "texto": "🔴 SOX −4,8% no dia (gatilho: queda > 4,0%) · 8.910,79"
+    },
+    "DVOL|acima|acima|2026-12-08": {
+      "em": "2026-12-08T04:12:04Z",
+      "status": "enviado",
+      "texto": "⚠️ DVOL em 78,46 (gatilho: acima de 70,0)"
     }
   },
   "ultima_config_valida": {
