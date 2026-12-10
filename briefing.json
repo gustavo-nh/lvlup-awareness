@@ -1,68 +1,67 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-10T10:43:38Z",
+  "gerado_em": "2026-12-10T23:44:21Z",
   "data": "2026-12-10",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "CPI de novembro dos EUA sai hoje (10/12) às 10h30 de Brasília; consenso WSJ: cheio −0,1% no mês e 3,7% em 12 meses; núcleo +0,3% no mês e 2,9% em 12 meses (de 2,6%)",
-      "categoria": "agenda",
-      "fonte": "Dow Jones / Morningstar",
-      "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
+      "texto": "CPI de novembro em linha com o consenso: cheio −0,1% no mês e 3,7% em 12 meses; núcleo +0,2% no mês e 2,9% em 12 meses (de 2,6%)",
+      "categoria": "macro",
+      "fonte": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
     },
     {
-      "texto": "Jensen Huang depõe hoje (10/12) em sessão fechada e classificada do Comitê de Inteligência da Câmara dos EUA; o comitê não prevê transcrição nem resumo",
+      "texto": "Chance de nova alta do Fed em janeiro de 2027 sobe a 75,8% no CME FedWatch (de 74,1%); mediana do dot plot aponta juro de 4,6% no fim de 2027",
+      "categoria": "bc",
+      "fonte": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
+    },
+    {
+      "texto": "Jensen Huang depôs a portas fechadas no Comitê de Inteligência da Câmara; o 10-Q da Nvidia, entregue com atraso, lista a perda de Huang como CEO entre os fatores de risco",
       "categoria": "semis",
-      "fonte": "USA Today (Yahoo)",
-      "url": "https://www.yahoo.com/news/politics/articles/nvidias-jensen-huang-testify-behind-100718541.html"
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
     },
     {
-      "texto": "No 10-Q, Nvidia diz que multas em Taiwan são razoavelmente possíveis e podem ser materiais, sem estimar valor; investigação de exportação do DOJ segue em curso",
-      "categoria": "semis",
-      "fonte": "Unbiased Headlines",
-      "url": "https://unbiasedheadlines.com/article/huang-faces-classified-house-intelligence-hearing-today-and-nvidia-filing-says"
-    },
-    {
-      "texto": "Prazo de financiamento do governo dos EUA vence nesta sexta (11/12)",
+      "texto": "Prazo de financiamento do governo dos EUA vence nesta sexta (11/12): Câmara aprovou extensão até 19/03, mas o Senado não avançou sua própria versão em votação procedimental",
       "categoria": "agenda",
-      "fonte": "TradingView News",
-      "url": "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/"
+      "fonte": "Government Executive",
+      "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros caem na madrugada com o Fed sinalizando mais duas altas em 2027: NQ −1,0% (26.614,25) e ES −0,65% (7.216,75); VIX sobe a 21,36 (+3,04%)",
+      "texto": "Wall Street despenca na sessão de 10/12 com Fed hawkish e estresse no financiamento de IA: Dow −3,13% (49.148,59), S&P 500 −2,91% (7.046,57), Nasdaq −3,03% (23.334,34)",
       "categoria": "mercados",
-      "fonte": "TradingView News / precos.json",
-      "url": "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/"
+      "fonte": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
     },
     {
-      "texto": "Ásia fecha em alta puxada por chips de memória: KOSPI +1,71% (5.351,09), com SK Hynix +3,2% e Samsung +2,5%; Nikkei +0,77% (59.814), SoftBank +4,8%",
-      "categoria": "mercados",
-      "fonte": "AP (KSAT)",
-      "url": "https://www.ksat.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+      "texto": "SOX cai 4,69% (8.794,95): AMD −6,94%, Nvidia −5,46%, TSMC −4,73% e Micron −3,97%; Broadcom destoa com +1,99%",
+      "categoria": "semis",
+      "fonte": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
     },
     {
-      "texto": "Na sessão de 09/12, Microsoft cai cerca de 4% com escrutínio regulatório europeu sobre a nuvem; Adobe recua cerca de 6% com guidance fraco de receita para 2027",
+      "texto": "Pausa da Nscale num data center na Virgínia Ocidental reacende dúvida sobre financiamento de IA; Nebius cai 9,87%",
       "categoria": "mercados",
-      "fonte": "TradingView News",
-      "url": "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/"
+      "fonte": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
     },
     {
-      "texto": "Brent sobe 0,4% a US$ 90,07 na Ásia com temor de interrupção no Estreito de Hormuz, apesar de estoques maiores nos EUA",
-      "categoria": "mercados",
-      "fonte": "AP (KSAT) / TipRanks",
-      "url": "https://www.tipranks.com/news/markets-react-to-fed-rate-hike-as-investors-await-november-cpi"
-    },
-    {
-      "texto": "BTC volta abaixo de US$ 50 mil, a 47.819 (−1,77% em 24 h), sem recuperar a queda do último fim de semana",
+      "texto": "BTC cai 7,0% em 24 h, a 47.058, após o CPI e com temor quântico; ETFs IBIT −5,69% e FBTC −5,62% na sessão",
       "categoria": "cripto",
-      "fonte": "TradingView News / precos.json",
-      "url": "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/"
+      "fonte": "Motley Fool / precos.json",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/"
     },
     {
-      "texto": "DVOL volta acima de 70 (70,45)",
+      "texto": "VIX salta 26,5% e fecha acima de 25 (26,23)",
+      "categoria": "marco_preco",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "DVOL segue acima de 70 (72,98)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -72,47 +71,39 @@
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
-      "peso": 2,
-      "porque": "Mercado digere a alta e as duas altas projetadas para 2027: NQ cai 1,0% na madrugada"
+      "peso": 3,
+      "porque": "CPI em linha não aliviou: chance de alta em janeiro em 75,8% e índices caem cerca de 3% com VIX a 26"
     },
     {
       "chave": "pressao-chips-ia",
-      "tema": "Nvidia: controles internos e depoimento de Huang",
+      "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
-      "peso": 1,
-      "porque": "Huang depõe hoje a portas fechadas e o 10-Q aponta possíveis multas materiais em Taiwan",
-      "revisao": "2026-12-10"
+      "peso": 2,
+      "porque": "SOX −4,69% com Nvidia sob escrutínio no Congresso e pausa de data center da Nscale"
     },
     {
-      "chave": "duvida-receita-ia",
-      "tema": "Demanda de IA (Broadcom)",
-      "vies": "bull",
-      "peso": 1,
-      "porque": "Números fortes da Broadcom seguem de pé, mas não seguraram os futuros de Nasdaq na madrugada"
+      "chave": "fraqueza-btc",
+      "tema": "BTC em queda forte com temor quântico",
+      "vies": "bear",
+      "peso": 2,
+      "porque": "BTC −7% em 24 h, a 47 mil, e DVOL a 73"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 1,
-      "porque": "Sem ataque novo, mas Brent perto de US$ 90 com temor sobre Hormuz mantém o risco"
+      "porque": "Sem ataque novo, mas Brent segue perto de US$ 90 com temor sobre Hormuz"
     },
     {
-      "chave": "fraqueza-btc",
-      "tema": "BTC em queda forte com temor quântico",
-      "vies": "bear",
-      "peso": 1,
-      "porque": "BTC devolve o repique e volta abaixo de 50 mil; DVOL de novo acima de 70"
-    },
-    {
-      "chave": "cpi-novembro-10-12",
-      "tema": "CPI de novembro em 10/12",
+      "chave": "shutdown-11-12",
+      "tema": "Prazo do shutdown em 11/12",
       "vies": "neutro",
-      "peso": 3,
-      "porque": "Sai hoje às 10h30 de Brasília: núcleo acima de 0,3% no mês → bear; abaixo → bull",
-      "revisao": "2026-12-10"
+      "peso": 1,
+      "porque": "Câmara e Senado divergem; aprovação da extensão → alívio (bull), paralisação do governo → bear",
+      "revisao": "2026-12-11"
     }
   ],
-  "nota_sugerida": -2,
+  "nota_sugerida": -3,
   "escala_nota": 7
 }
