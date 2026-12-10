@@ -1,77 +1,70 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-09T23:48:37Z",
-  "data": "2026-12-09",
-  "janela": "noite",
+  "gerado_em": "2026-12-10T10:43:38Z",
+  "data": "2026-12-10",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Fed sobe juros em 25 bps para 4,00%–4,25%, por 12 a 0, segunda alta do ano; mediana do gráfico de pontos indica mais duas altas em 2027",
-      "categoria": "bc",
-      "fonte": "Fox Business / GSM Global News",
-      "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+      "texto": "CPI de novembro dos EUA sai hoje (10/12) às 10h30 de Brasília; consenso WSJ: cheio −0,1% no mês e 3,7% em 12 meses; núcleo +0,3% no mês e 2,9% em 12 meses (de 2,6%)",
+      "categoria": "agenda",
+      "fonte": "Dow Jones / Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
     },
     {
-      "texto": "Na coletiva, Warsh diz que o gráfico de pontos vai mudar no ano que vem e que o aperto ajuda a conter excesso de risco no sistema financeiro",
-      "categoria": "bc",
-      "fonte": "GSM Global News",
-      "url": "https://gsmglobalnews.com/article/d20261209-warshqa1.html"
-    },
-    {
-      "texto": "Banco do Canadá também sobe juros em 25 bps, para 2,75%",
-      "categoria": "bc",
-      "fonte": "Bank of Canada",
-      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
-    },
-    {
-      "texto": "Nvidia entrega o 10-Q no último dia do prazo estendido (09/12) e confirma fraquezas materiais nos controles internos, ligadas à conduta da alta gestão",
+      "texto": "Jensen Huang depõe hoje (10/12) em sessão fechada e classificada do Comitê de Inteligência da Câmara dos EUA; o comitê não prevê transcrição nem resumo",
       "categoria": "semis",
-      "fonte": "SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+      "fonte": "USA Today (Yahoo)",
+      "url": "https://www.yahoo.com/news/politics/articles/nvidias-jensen-huang-testify-behind-100718541.html"
     },
     {
-      "texto": "Amanhã (10/12): Jensen Huang depõe em audiência fechada do Comitê de Inteligência da Câmara dos EUA; o conteúdo pode não ser divulgado",
-      "categoria": "agenda",
-      "fonte": "FourWeekMBA (citando CNBC)",
-      "url": "https://fourweekmba.com/ai-nvidias-week-ahead-10-q-deadline-on-fed-day-then-congress/"
+      "texto": "No 10-Q, Nvidia diz que multas em Taiwan são razoavelmente possíveis e podem ser materiais, sem estimar valor; investigação de exportação do DOJ segue em curso",
+      "categoria": "semis",
+      "fonte": "Unbiased Headlines",
+      "url": "https://unbiasedheadlines.com/article/huang-faces-classified-house-intelligence-hearing-today-and-nvidia-filing-says"
     },
     {
-      "texto": "CPI de novembro dos EUA sai amanhã (10/12) às 10h30 de Brasília; expectativa de 3,7% em 12 meses",
+      "texto": "Prazo de financiamento do governo dos EUA vence nesta sexta (11/12)",
       "categoria": "agenda",
-      "fonte": "Vista Partners",
-      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+      "fonte": "TradingView News",
+      "url": "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street oscila com o Fed e fecha estável: S&P 500 +0,01% (7.258,07), Nasdaq +0,16%, Dow −0,01% após cair até 0,9%; futuros NQ +0,27% (26.956,75) e ES +0,27% (7.284)",
+      "texto": "Futuros caem na madrugada com o Fed sinalizando mais duas altas em 2027: NQ −1,0% (26.614,25) e ES −0,65% (7.216,75); VIX sobe a 21,36 (+3,04%)",
       "categoria": "mercados",
-      "fonte": "Vista Partners / precos.json",
-      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+      "fonte": "TradingView News / precos.json",
+      "url": "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/"
     },
     {
-      "texto": "Semis repicam: SOX +3,29% (9.228,1), com Micron +11,13% e Nvidia +2,28% na sessão de 09/12",
-      "categoria": "semis",
-      "fonte": "Vista Partners / precos.json",
-      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
-    },
-    {
-      "texto": "Broadcom supera estimativas: receita de US$ 35,4 bi (vs. 34,9 bi), chips de IA US$ 22,3 bi (+245%) e guidance de US$ 38,7 bi (vs. 36,98 bi); ação +2,85% no after-hours",
-      "categoria": "semis",
-      "fonte": "Yahoo Finance (Investing.com)",
-      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
-    },
-    {
-      "texto": "Juro de 10 anos cai a 4,937% (−6,7 bps) após a decisão; VIX recua a 20,73 (−5,04%)",
+      "texto": "Ásia fecha em alta puxada por chips de memória: KOSPI +1,71% (5.351,09), com SK Hynix +3,2% e Samsung +2,5%; Nikkei +0,77% (59.814), SoftBank +4,8%",
       "categoria": "mercados",
-      "fonte": "Vista Partners / precos.json",
-      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+      "fonte": "AP (KSAT)",
+      "url": "https://www.ksat.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
     },
     {
-      "texto": "BTC volta acima de US$ 50 mil, a 50.569 (+6,63% em 24 h); Coinbase sobe cerca de 9% e DVOL cai a 69,46 (−8,34%)",
+      "texto": "Na sessão de 09/12, Microsoft cai cerca de 4% com escrutínio regulatório europeu sobre a nuvem; Adobe recua cerca de 6% com guidance fraco de receita para 2027",
+      "categoria": "mercados",
+      "fonte": "TradingView News",
+      "url": "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/"
+    },
+    {
+      "texto": "Brent sobe 0,4% a US$ 90,07 na Ásia com temor de interrupção no Estreito de Hormuz, apesar de estoques maiores nos EUA",
+      "categoria": "mercados",
+      "fonte": "AP (KSAT) / TipRanks",
+      "url": "https://www.tipranks.com/news/markets-react-to-fed-rate-hike-as-investors-await-november-cpi"
+    },
+    {
+      "texto": "BTC volta abaixo de US$ 50 mil, a 47.819 (−1,77% em 24 h), sem recuperar a queda do último fim de semana",
       "categoria": "cripto",
-      "fonte": "Vista Partners / precos.json",
-      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+      "fonte": "TradingView News / precos.json",
+      "url": "https://www.tradingview.com/news/tradingview:5ccdb5d95094b:0-nq-nasdaq-futures-slide-1-as-traders-digest-fed-hike-two-more-penciled-in-for-2027/"
+    },
+    {
+      "texto": "DVOL volta acima de 70 (70,45)",
+      "categoria": "marco_preco",
+      "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
   "pontos_sugeridos": [
@@ -80,46 +73,46 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Alta de 25 bps entregue e duas altas projetadas para 2027; mercado absorveu, mas o ciclo de aperto segue"
+      "porque": "Mercado digere a alta e as duas altas projetadas para 2027: NQ cai 1,0% na madrugada"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Nvidia: controles internos e depoimento de Huang",
       "vies": "bear",
       "peso": 1,
-      "porque": "10-Q saiu com fraquezas materiais e Huang depõe amanhã a portas fechadas, mas chips repicaram forte hoje",
+      "porque": "Huang depõe hoje a portas fechadas e o 10-Q aponta possíveis multas materiais em Taiwan",
       "revisao": "2026-12-10"
     },
     {
       "chave": "duvida-receita-ia",
       "tema": "Demanda de IA (Broadcom)",
       "vies": "bull",
-      "peso": 2,
-      "porque": "Broadcom bateu receita e guidance com chips de IA +245%, aliviando a dúvida sobre a demanda de IA"
+      "peso": 1,
+      "porque": "Números fortes da Broadcom seguem de pé, mas não seguraram os futuros de Nasdaq na madrugada"
     },
     {
       "chave": "escalada-ira-golfo",
       "tema": "Nova escalada do Irã no Golfo",
       "vies": "bear",
       "peso": 1,
-      "porque": "Sem desdobramento novo hoje; petróleo estável, mas ataques recentes em Riad mantêm o risco"
+      "porque": "Sem ataque novo, mas Brent perto de US$ 90 com temor sobre Hormuz mantém o risco"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC repica acima de 50 mil e DVOL volta abaixo de 70, mas segue perto da mínima de 3 meses (40.500 em 05/12)"
+      "porque": "BTC devolve o repique e volta abaixo de 50 mil; DVOL de novo acima de 70"
     },
     {
       "chave": "cpi-novembro-10-12",
       "tema": "CPI de novembro em 10/12",
       "vies": "neutro",
       "peso": 3,
-      "porque": "Sai amanhã às 10h30 de Brasília, logo após a alta do Fed: acima de 3,7% → bear, abaixo → bull",
+      "porque": "Sai hoje às 10h30 de Brasília: núcleo acima de 0,3% no mês → bear; abaixo → bull",
       "revisao": "2026-12-10"
     }
   ],
-  "nota_sugerida": -1,
+  "nota_sugerida": -2,
   "escala_nota": 7
 }
