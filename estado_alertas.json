@@ -1,11 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "noticia|2026-10-29-hack-binance": {
-      "em": "2026-11-29T23:41:36Z",
-      "status": "expirado",
-      "texto": "Hack de cerca de US$ 6,3 bi na Binance"
-    },
     "KOSPI|variacao_dia_pct|alta|2026-11-30": {
       "em": "2026-11-30T07:50:02Z",
       "status": "enviado",
@@ -105,6 +100,16 @@
       "em": "2026-12-09T16:20:30Z",
       "status": "enviado",
       "texto": "🟢 BTC +9,2% em 24 h (gatilho: alta > 7,0%) · 50.666,00"
+    },
+    "DVOL|acima|acima|2026-12-10": {
+      "em": "2026-12-10T06:43:16Z",
+      "status": "enviado",
+      "texto": "⚠️ DVOL em 72,13 (gatilho: acima de 70,0)"
+    },
+    "noticia|2026-10-29-hack-binance": {
+      "em": "2026-12-10T06:43:19Z",
+      "status": "expirado",
+      "texto": "Hack de cerca de US$ 6,3 bi na Binance"
     }
   },
   "ultima_config_valida": {
