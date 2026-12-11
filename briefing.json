@@ -1,61 +1,79 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-11T10:42:51Z",
+  "gerado_em": "2026-12-11T23:43:11Z",
   "data": "2026-12-11",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Prazo de financiamento do governo dos EUA vence à 0h de 12/12 (02h de Brasília): Senado vota hoje a extensão da Câmara até 19/03, aprovada lá por 344 a 74",
-      "categoria": "agenda",
-      "fonte": "CBS News via NewsLantern",
-      "url": "https://newslantern.com/news/27529/2026-12-11/senate-set-to-vote-on-house-passed-spending-bill-to-avert-government"
-    },
-    {
-      "texto": "Impasse no Senado veio da exigência dos democratas de vetar verba do Pentágono para ações ofensivas na guerra com o Irã; Thune desistiu do pacote maior",
-      "categoria": "geopolitica",
-      "fonte": "The Bay Area Brief",
-      "url": "https://thebayareabrief.com/articles/senate-drops-omnibus-will-vote-house-stopgap-friday-shutdown-deadline-thune-march-19"
-    },
-    {
-      "texto": "Iene perto de 161,70 por dólar; autoridades japonesas dizem que o mercado exagera e que agirão se necessário; Goldman espera alta do BoJ a 1,5% na próxima semana",
+      "texto": "Goolsbee (Fed de Chicago) diz apoiar a alta de juros: inflação \"na melhor das hipóteses estagnou, talvez piorando\"; mercado já precifica nova alta em janeiro",
       "categoria": "bc",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+      "fonte": "ROIC.ai",
+      "url": "https://www.roic.ai/news/feds-goolsbee-backs-rate-hike-cites-stalled-inflation-12-11-2026"
+    },
+    {
+      "texto": "Senado aprovou por 85 a 14 o avanço da extensão do orçamento até 19/03; votação final ainda sem horário, com prazo à 0h01 de 12/12 em Washington (02h01 de Brasília)",
+      "categoria": "agenda",
+      "fonte": "ABC News",
+      "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    },
+    {
+      "texto": "Broadcom projeta receita de cerca de US$ 38,7 bi no trimestre até janeiro (consenso US$ 37,21 bi), com US$ 26 bi em chips de IA; no 4º tri fiscal, IA somou US$ 22,3 bi (+245%)",
+      "categoria": "semis",
+      "fonte": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+    },
+    {
+      "texto": "Dúvidas sobre a expansão de data centers de IA após a Nscale suspender um campus na Virgínia Ocidental, segundo a CNBC",
+      "categoria": "semis",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "KOSPI despenca 5,36% (5.064,32) na sessão de 11/12, com sidecar de venda às 9h07 de Seul (21h07 de 10/12 em Brasília); SK Hynix −8,12% e Samsung −5,89%",
-      "categoria": "mercados",
-      "fonte": "IBTimes",
-      "url": "https://ibtimes.com.au/south-korea-kospi-plunges-ai-funding-fears-1880275"
-    },
-    {
-      "texto": "Venda de chips se espalha pela Ásia em 11/12: Taiex −5,31% (36.814,39) com TSMC −4,74%; Nikkei −3,76% (57.564,61) com SoftBank −4,05%",
+      "texto": "SOX sobe 4,24% (9.167,8) na sessão de 11/12, com Broadcom +8,72% e Micron +6,62%, após o balanço da Broadcom",
       "categoria": "semis",
-      "fonte": "MLQ.ai",
-      "url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
     },
     {
-      "texto": "Brent cai mais de 2%, para perto de US$ 88, e WTI fica abaixo de US$ 80; ouro abaixo de US$ 3.660",
-      "categoria": "mercados",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
-    },
-    {
-      "texto": "Futuros dos EUA estáveis na manhã de 11/12 após a queda de quase 3% da véspera: NQ +0,05% (26.029) e ES −0,04% (7.050)",
+      "texto": "NQ fecha a sessão de 11/12 em alta de 1,28% (26.348,5) e ES sobe 0,42% (7.082,75)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "BTC segue em queda: −2,4% em 24 h, a 46.650",
-      "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit)"
+      "texto": "Dow cai 0,31% (48.993,9) em 11/12; Dow e S&P 500 perdem mais de 3% na semana, a segunda semana seguida de queda",
+      "categoria": "mercados",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
     },
     {
-      "texto": "VIX segue acima de 25 (25,79) e DVOL acima de 70 (72,46)",
+      "texto": "Neoclouds caem pelo segundo dia em 11/12: Iren −12,2%, CoreWeave −7,2% e Nebius −6,6%",
+      "categoria": "semis",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
+    },
+    {
+      "texto": "Petróleo despenca em 11/12: WTI −5,88% (US$ 77,09) e Brent −6,12% (US$ 84,66); energia é o pior setor do S&P e aéreas sobem até 10,8%",
+      "categoria": "mercados",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
+    },
+    {
+      "texto": "Treasury de 10 anos recua 3,4 pb, a 4,895%, e o índice do dólar cai 0,17% (105,49)",
+      "categoria": "mercados",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
+    },
+    {
+      "texto": "VIX cai 11,4% e volta para baixo de 25 (23,25); DVOL também recua para baixo de 70 (69,78)",
       "categoria": "marco_preco",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "BTC estável: −0,45% em 24 h, a 46.838",
+      "categoria": "cripto",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
@@ -64,39 +82,46 @@
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
-      "peso": 3,
-      "porque": "Fed subiu e sinalizou mais altas; aperto financeiro segue citado como motor da venda global, com VIX acima de 25"
+      "peso": 2,
+      "porque": "Goolsbee reforça apoio a altas e mercado precifica nova alta em janeiro; pressão aliviou com VIX abaixo de 25"
+    },
+    {
+      "chave": "repique-semis-broadcom",
+      "tema": "Repique de semis puxado pela Broadcom",
+      "vies": "bull",
+      "peso": 2,
+      "porque": "SOX +4,24% com guidance forte da Broadcom (IA US$ 26 bi no próximo trimestre) e Micron +6,6%"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
-      "peso": 3,
-      "porque": "Venda de semis chegou à Ásia: KOSPI −5,36% com sidecar, Taiex −5,31%, SK Hynix −8%"
+      "peso": 1,
+      "porque": "Neoclouds seguem caindo e há dúvidas sobre data centers de IA, mesmo com o repique do SOX"
     },
     {
       "chave": "fraqueza-btc",
-      "tema": "BTC em queda forte com temor quântico",
+      "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
-      "peso": 2,
-      "porque": "BTC cai mais 2,4% em 24 h, a 46,6 mil, com DVOL a 72"
+      "peso": 1,
+      "porque": "BTC parou de cair (−0,45% em 24 h), mas segue perto de 46,8 mil, longe da máxima de 3 meses"
     },
     {
       "chave": "shutdown-11-12",
       "tema": "Prazo do shutdown em 11/12",
       "vies": "neutro",
       "peso": 1,
-      "porque": "Senado vota hoje a extensão da Câmara; aprovação → alívio (bull), paralisação do governo → bear",
-      "revisao": "2026-12-11"
+      "porque": "Senado avançou a extensão por 85 a 14 e falta a votação final; aprovação → alívio (bull), paralisação → bear",
+      "revisao": "2026-12-12"
     },
     {
       "chave": "decisao-boj",
       "tema": "Decisão do BoJ na próxima semana",
       "vies": "neutro",
       "peso": 1,
-      "porque": "Iene perto de 161,70 e alta esperada a 1,5%; alta com tom duro → bear, cautela → bull"
+      "porque": "Alta de juros esperada com iene fraco; alta com tom duro → bear, cautela → bull"
     }
   ],
-  "nota_sugerida": -3,
+  "nota_sugerida": -1,
   "escala_nota": 7
 }
