@@ -1,67 +1,60 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-10T23:44:21Z",
-  "data": "2026-12-10",
-  "janela": "noite",
+  "gerado_em": "2026-12-11T10:42:51Z",
+  "data": "2026-12-11",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "CPI de novembro em linha com o consenso: cheio −0,1% no mês e 3,7% em 12 meses; núcleo +0,2% no mês e 2,9% em 12 meses (de 2,6%)",
-      "categoria": "macro",
-      "fonte": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
-    },
-    {
-      "texto": "Chance de nova alta do Fed em janeiro de 2027 sobe a 75,8% no CME FedWatch (de 74,1%); mediana do dot plot aponta juro de 4,6% no fim de 2027",
-      "categoria": "bc",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
-    },
-    {
-      "texto": "Jensen Huang depôs a portas fechadas no Comitê de Inteligência da Câmara; o 10-Q da Nvidia, entregue com atraso, lista a perda de Huang como CEO entre os fatores de risco",
-      "categoria": "semis",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
-    },
-    {
-      "texto": "Prazo de financiamento do governo dos EUA vence nesta sexta (11/12): Câmara aprovou extensão até 19/03, mas o Senado não avançou sua própria versão em votação procedimental",
+      "texto": "Prazo de financiamento do governo dos EUA vence à 0h de 12/12 (02h de Brasília): Senado vota hoje a extensão da Câmara até 19/03, aprovada lá por 344 a 74",
       "categoria": "agenda",
-      "fonte": "Government Executive",
-      "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
+      "fonte": "CBS News via NewsLantern",
+      "url": "https://newslantern.com/news/27529/2026-12-11/senate-set-to-vote-on-house-passed-spending-bill-to-avert-government"
+    },
+    {
+      "texto": "Impasse no Senado veio da exigência dos democratas de vetar verba do Pentágono para ações ofensivas na guerra com o Irã; Thune desistiu do pacote maior",
+      "categoria": "geopolitica",
+      "fonte": "The Bay Area Brief",
+      "url": "https://thebayareabrief.com/articles/senate-drops-omnibus-will-vote-house-stopgap-friday-shutdown-deadline-thune-march-19"
+    },
+    {
+      "texto": "Iene perto de 161,70 por dólar; autoridades japonesas dizem que o mercado exagera e que agirão se necessário; Goldman espera alta do BoJ a 1,5% na próxima semana",
+      "categoria": "bc",
+      "fonte": "investingLive",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street despenca na sessão de 10/12 com Fed hawkish e estresse no financiamento de IA: Dow −3,13% (49.148,59), S&P 500 −2,91% (7.046,57), Nasdaq −3,03% (23.334,34)",
+      "texto": "KOSPI despenca 5,36% (5.064,32) na sessão de 11/12, com sidecar de venda às 9h07 de Seul (21h07 de 10/12 em Brasília); SK Hynix −8,12% e Samsung −5,89%",
       "categoria": "mercados",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
+      "fonte": "IBTimes",
+      "url": "https://ibtimes.com.au/south-korea-kospi-plunges-ai-funding-fears-1880275"
     },
     {
-      "texto": "SOX cai 4,69% (8.794,95): AMD −6,94%, Nvidia −5,46%, TSMC −4,73% e Micron −3,97%; Broadcom destoa com +1,99%",
+      "texto": "Venda de chips se espalha pela Ásia em 11/12: Taiex −5,31% (36.814,39) com TSMC −4,74%; Nikkei −3,76% (57.564,61) com SoftBank −4,05%",
       "categoria": "semis",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
+      "fonte": "MLQ.ai",
+      "url": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
     },
     {
-      "texto": "Pausa da Nscale num data center na Virgínia Ocidental reacende dúvida sobre financiamento de IA; Nebius cai 9,87%",
+      "texto": "Brent cai mais de 2%, para perto de US$ 88, e WTI fica abaixo de US$ 80; ouro abaixo de US$ 3.660",
       "categoria": "mercados",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
+      "fonte": "investingLive",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
     },
     {
-      "texto": "BTC cai 7,0% em 24 h, a 47.058, após o CPI e com temor quântico; ETFs IBIT −5,69% e FBTC −5,62% na sessão",
-      "categoria": "cripto",
-      "fonte": "Motley Fool / precos.json",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/"
-    },
-    {
-      "texto": "VIX salta 26,5% e fecha acima de 25 (26,23)",
-      "categoria": "marco_preco",
+      "texto": "Futuros dos EUA estáveis na manhã de 11/12 após a queda de quase 3% da véspera: NQ +0,05% (26.029) e ES −0,04% (7.050)",
+      "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "DVOL segue acima de 70 (72,98)",
+      "texto": "BTC segue em queda: −2,4% em 24 h, a 46.650",
+      "categoria": "cripto",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "VIX segue acima de 25 (25,79) e DVOL acima de 70 (72,46)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -72,36 +65,36 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "CPI em linha não aliviou: chance de alta em janeiro em 75,8% e índices caem cerca de 3% com VIX a 26"
+      "porque": "Fed subiu e sinalizou mais altas; aperto financeiro segue citado como motor da venda global, com VIX acima de 25"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
-      "peso": 2,
-      "porque": "SOX −4,69% com Nvidia sob escrutínio no Congresso e pausa de data center da Nscale"
+      "peso": 3,
+      "porque": "Venda de semis chegou à Ásia: KOSPI −5,36% com sidecar, Taiex −5,31%, SK Hynix −8%"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC em queda forte com temor quântico",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC −7% em 24 h, a 47 mil, e DVOL a 73"
-    },
-    {
-      "chave": "escalada-ira-golfo",
-      "tema": "Nova escalada do Irã no Golfo",
-      "vies": "bear",
-      "peso": 1,
-      "porque": "Sem ataque novo, mas Brent segue perto de US$ 90 com temor sobre Hormuz"
+      "porque": "BTC cai mais 2,4% em 24 h, a 46,6 mil, com DVOL a 72"
     },
     {
       "chave": "shutdown-11-12",
       "tema": "Prazo do shutdown em 11/12",
       "vies": "neutro",
       "peso": 1,
-      "porque": "Câmara e Senado divergem; aprovação da extensão → alívio (bull), paralisação do governo → bear",
+      "porque": "Senado vota hoje a extensão da Câmara; aprovação → alívio (bull), paralisação do governo → bear",
       "revisao": "2026-12-11"
+    },
+    {
+      "chave": "decisao-boj",
+      "tema": "Decisão do BoJ na próxima semana",
+      "vies": "neutro",
+      "peso": 1,
+      "porque": "Iene perto de 161,70 e alta esperada a 1,5%; alta com tom duro → bear, cautela → bull"
     }
   ],
   "nota_sugerida": -3,
