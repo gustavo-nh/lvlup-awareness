@@ -1,79 +1,50 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-11T23:43:11Z",
-  "data": "2026-12-11",
-  "janela": "noite",
-  "modo": "util",
+  "gerado_em": "2026-12-12T10:43:57Z",
+  "data": "2026-12-12",
+  "janela": "manha",
+  "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "Goolsbee (Fed de Chicago) diz apoiar a alta de juros: inflação \"na melhor das hipóteses estagnou, talvez piorando\"; mercado já precifica nova alta em janeiro",
+      "texto": "Senado aprovou na noite de 11/12, por 82 a 14, a extensão do orçamento até 19/03, evitando o shutdown; texto segue para Trump, que sinalizou que vai sancionar",
+      "categoria": "geopolitica",
+      "fonte": "Raw Story",
+      "url": "https://www.rawstory.com/senate-cr/"
+    },
+    {
+      "texto": "Irã vai barrar em Hormuz, por até 24 meses, navios que escalarem portos de Israel a partir de 01/01/2027; um navio-tanque foi atingido no estreito na sexta (11/12)",
+      "categoria": "geopolitica",
+      "fonte": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    },
+    {
+      "texto": "Cúpula do G20 em Doral (Miami) na próxima semana, com encontro previsto entre Trump e Xi; trégua comercial EUA-China vence em 10/01 e Trump disse que vai estendê-la",
+      "categoria": "geopolitica",
+      "fonte": "Malay Mail (AFP)",
+      "url": "https://www.malaymail.com/news/world/2026/12/12/trade-energy-and-wars-five-flashpoints-ahead-of-trumps-g20-summit/246801"
+    },
+    {
+      "texto": "BoJ se reúne em 17 e 18/12 (Tóquio) e é amplamente esperado que suba os juros em 0,25 ponto, para 1,5%",
       "categoria": "bc",
-      "fonte": "ROIC.ai",
-      "url": "https://www.roic.ai/news/feds-goolsbee-backs-rate-hike-cites-stalled-inflation-12-11-2026"
-    },
-    {
-      "texto": "Senado aprovou por 85 a 14 o avanço da extensão do orçamento até 19/03; votação final ainda sem horário, com prazo à 0h01 de 12/12 em Washington (02h01 de Brasília)",
-      "categoria": "agenda",
-      "fonte": "ABC News",
-      "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-    },
-    {
-      "texto": "Broadcom projeta receita de cerca de US$ 38,7 bi no trimestre até janeiro (consenso US$ 37,21 bi), com US$ 26 bi em chips de IA; no 4º tri fiscal, IA somou US$ 22,3 bi (+245%)",
-      "categoria": "semis",
-      "fonte": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
-    },
-    {
-      "texto": "Dúvidas sobre a expansão de data centers de IA após a Nscale suspender um campus na Virgínia Ocidental, segundo a CNBC",
-      "categoria": "semis",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
+      "fonte": "Nation Thailand (Jiji Press)",
+      "url": "https://www.nationthailand.com/news/world/40074498"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "SOX sobe 4,24% (9.167,8) na sessão de 11/12, com Broadcom +8,72% e Micron +6,62%, após o balanço da Broadcom",
-      "categoria": "semis",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
-    },
-    {
-      "texto": "NQ fecha a sessão de 11/12 em alta de 1,28% (26.348,5) e ES sobe 0,42% (7.082,75)",
-      "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "Dow cai 0,31% (48.993,9) em 11/12; Dow e S&P 500 perdem mais de 3% na semana, a segunda semana seguida de queda",
-      "categoria": "mercados",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
-    },
-    {
-      "texto": "Neoclouds caem pelo segundo dia em 11/12: Iren −12,2%, CoreWeave −7,2% e Nebius −6,6%",
-      "categoria": "semis",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
-    },
-    {
-      "texto": "Petróleo despenca em 11/12: WTI −5,88% (US$ 77,09) e Brent −6,12% (US$ 84,66); energia é o pior setor do S&P e aéreas sobem até 10,8%",
-      "categoria": "mercados",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
-    },
-    {
-      "texto": "Treasury de 10 anos recua 3,4 pb, a 4,895%, e o índice do dólar cai 0,17% (105,49)",
-      "categoria": "mercados",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/phlx-semiconductor-index-jumps-4-24-while-dow-s-p-500-log-second-weekly-loss"
-    },
-    {
-      "texto": "VIX cai 11,4% e volta para baixo de 25 (23,25); DVOL também recua para baixo de 70 (69,78)",
-      "categoria": "marco_preco",
-      "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "BTC estável: −0,45% em 24 h, a 46.838",
+      "texto": "BTC sobe 2,08% em 24 h, a 47.621,5, e o DVOL recua 5,41%, a 68,38",
       "categoria": "cripto",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "Liquidações de US$ 381 mi em cripto em 24 h, 72,7% de posições compradas; índice de medo e ganância em 4–5 (medo extremo)",
+      "categoria": "cripto",
+      "fonte": "UkrMedia",
+      "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/"
+    },
+    {
+      "texto": "Ásia caiu forte na sessão de 11/12: KOSPI −5,36% (5.064,32) e Nikkei −3,76% (57.564,61)",
+      "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
@@ -83,43 +54,43 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Goolsbee reforça apoio a altas e mercado precifica nova alta em janeiro; pressão aliviou com VIX abaixo de 25"
+      "porque": "Sem fato novo no fim de semana; mercado segue precificando nova alta em janeiro"
     },
     {
       "chave": "repique-semis-broadcom",
       "tema": "Repique de semis puxado pela Broadcom",
       "vies": "bull",
       "peso": 2,
-      "porque": "SOX +4,24% com guidance forte da Broadcom (IA US$ 26 bi no próximo trimestre) e Micron +6,6%"
+      "porque": "SOX +4,24% na sexta com o guidance forte da Broadcom; teste na reabertura de domingo"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "Neoclouds seguem caindo e há dúvidas sobre data centers de IA, mesmo com o repique do SOX"
+      "porque": "KOSPI −5,4% e Nikkei −3,8% em 11/12 e dúvidas sobre data centers de IA seguem vivas"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC parou de cair (−0,45% em 24 h), mas segue perto de 46,8 mil, longe da máxima de 3 meses"
-    },
-    {
-      "chave": "shutdown-11-12",
-      "tema": "Prazo do shutdown em 11/12",
-      "vies": "neutro",
-      "peso": 1,
-      "porque": "Senado avançou a extensão por 85 a 14 e falta a votação final; aprovação → alívio (bull), paralisação → bear",
-      "revisao": "2026-12-12"
+      "porque": "BTC sobe 2% em 24 h, mas segue perto de 47,6 mil com medo extremo e liquidações de compradas"
     },
     {
       "chave": "decisao-boj",
-      "tema": "Decisão do BoJ na próxima semana",
+      "tema": "Decisão do BoJ em 18/12",
       "vies": "neutro",
       "peso": 1,
-      "porque": "Alta de juros esperada com iene fraco; alta com tom duro → bear, cautela → bull"
+      "porque": "Alta para 1,5% esperada; alta com tom duro → bear, cautela → bull",
+      "revisao": "2026-12-18"
+    },
+    {
+      "chave": "g20-trump-xi",
+      "tema": "G20 e encontro Trump-Xi",
+      "vies": "neutro",
+      "peso": 1,
+      "porque": "Trégua comercial vence em 10/01; extensão confirmada → bull, impasse ou novas tarifas → bear"
     }
   ],
   "nota_sugerida": -1,
