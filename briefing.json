@@ -1,26 +1,67 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-13T10:42:58Z",
+  "gerado_em": "2026-12-13T23:43:49Z",
   "data": "2026-12-13",
-  "janela": "manha",
-  "modo": "fim_de_semana",
+  "janela": "noite",
+  "modo": "domingo_noite",
   "fatos_relevantes": [
     {
-      "texto": "Autoridade dos EUA disse no sábado (12/12) que não há razão para não estender a trégua com a China (vence em 10/01); Casa Branca não espera anúncios no jantar Trump-Xi de terça (15/12)",
-      "categoria": "geopolitica",
-      "fonte": "Anadolu (via Yeni Şafak)",
-      "url": "https://en.yenisafak.com/world/trump-to-host-xi-for-g20-dinner-as-us-eyes-trade-truce-extension-3726638"
+      "texto": "Oracle divulga o balanço do 2º tri fiscal de 2027 na segunda (14/12) após o fechamento; teleconferência às 19h de Brasília (16h em Austin)",
+      "categoria": "agenda",
+      "fonte": "Oracle (RI)",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
     },
     {
-      "texto": "Petroleiro foi atingido por projétil no Estreito de Hormuz na sexta (11/12), segundo a UKMTO; no sábado a Guarda Revolucionária alegou outro petroleiro atingido por mina, sem confirmação independente",
+      "texto": "Cúpula do G20 em Miami em 14 e 15/12 com encontro Trump-Xi; Trump disse em 10/12 que vai estender a trégua comercial com a China, que vence em 10/01",
       "categoria": "geopolitica",
-      "fonte": "Critical Threats (ISW/CTP)",
-      "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026"
+      "fonte": "AFP (via VnExpress)",
+      "url": "https://e.vnexpress.net/news/world/trump-says-will-extend-china-trade-truce-5154998.html"
+    },
+    {
+      "texto": "Dados dos EUA na semana (datas preliminares): PPI e Empire State na terça (15/12); vendas no varejo, produção industrial e PMIs prévios na quarta (16/12)",
+      "categoria": "agenda",
+      "fonte": "Schaeffer's (via Finviz)",
+      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "texto": "BCE decide na quinta (17/12): todos os 73 economistas da pesquisa Reuters esperam alta de 0,25 p.p., com a taxa de depósito a 2,75%",
+      "categoria": "bc",
+      "fonte": "Reuters (via Global Banking & Finance)",
+      "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
+    },
+    {
+      "texto": "BoE também decide na quinta (17/12), com cerca de 86% de chance de alta de 0,25 p.p. no preço; BoJ deve subir para 1,5% na reunião de 17 e 18/12 (Tóquio)",
+      "categoria": "bc",
+      "fonte": "Reuters (via Global Banking & Finance)",
+      "url": "https://www.globalbankingandfinance.com/major-central-banks-keep-hiking-rates-next-year-see-cuts/"
+    },
+    {
+      "texto": "Micron apresenta o resultado do 1º tri fiscal de 2027 na quinta (17/12), com teleconferência às 18h30 de Brasília (14h30 em Boise)",
+      "categoria": "semis",
+      "fonte": "Micron (via Finviz)",
+      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+    },
+    {
+      "texto": "Lutnick depõe no Comitê Bancário do Senado sobre controles de exportação na quinta (17/12); Nike, General Mills e Lennar também divulgam balanço na semana",
+      "categoria": "semis",
+      "fonte": "Reuters (via Devdiscourse)",
+      "url": "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week"
+    },
+    {
+      "texto": "Sexta (18/12) tem o último vencimento triplo (triple witching) de 2026, além do sentimento final da Universidade de Michigan",
+      "categoria": "agenda",
+      "fonte": "Schaeffer's (via Finviz)",
+      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC estável em 24 h (+0,2%), a 47.702, e o DVOL em 67,97; fechamento semanal hoje às 21h de Brasília",
+      "texto": "Futuros reabrem em alta no domingo (13/12): NQ +0,40% (26.428) e ES +0,47% (7.101,75) contra o fechamento de sexta",
+      "categoria": "mercados",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "BTC estável em 24 h (+0,2%), a 47.692, e DVOL em 65,79 (−4,2%) antes do fechamento semanal às 21h de Brasília",
       "categoria": "cripto",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -31,28 +72,29 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Sem fato novo no fim de semana; BCE e BoE também devem subir juros na quinta (17/12)"
+      "porque": "Fed subiu para 4,00–4,25% em 9/12 e sinalizou mais altas em 2027; BCE, BoE e BoJ devem subir juros nesta semana"
     },
     {
       "chave": "repique-semis-broadcom",
       "tema": "Repique de semis puxado pela Broadcom",
       "vies": "bull",
       "peso": 2,
-      "porque": "SOX +4,24% na sexta com o guidance forte da Broadcom; teste na reabertura de domingo"
+      "porque": "SOX +4,24% na sexta; futuros reabrem em alta no domingo; Micron (17/12) testa o tema"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "KOSPI −5,36% e Nikkei −3,76% em 11/12; Oracle (14/12) e Micron (17/12) testam o tema na semana"
+      "porque": "KOSPI −5,36% e Nikkei −3,76% em 11/12; Oracle (14/12), Micron e depoimento de Lutnick sobre exportação (17/12) na semana",
+      "revisao": "2026-12-17"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC parado perto de 47,7 mil após nove semanas de queda; fechamento semanal hoje às 21h de Brasília"
+      "porque": "BTC parado perto de 47,7 mil após semanas seguidas de queda e saídas de ETFs; fechamento semanal hoje às 21h de Brasília"
     },
     {
       "chave": "decisao-boj",
@@ -67,7 +109,7 @@
       "tema": "G20 e encontro Trump-Xi",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Cúpula em 14 e 15/12 e jantar Trump-Xi na terça (15/12); extensão da trégua confirmada → bull, impasse ou novas tarifas → bear",
+      "porque": "Cúpula em 14 e 15/12; extensão da trégua confirmada → bull, impasse ou novas tarifas → bear",
       "revisao": "2026-12-15"
     }
   ],
