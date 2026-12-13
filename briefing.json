@@ -1,70 +1,28 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-12T23:43:07Z",
-  "data": "2026-12-12",
-  "janela": "noite",
+  "gerado_em": "2026-12-13T10:42:58Z",
+  "data": "2026-12-13",
+  "janela": "manha",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "ETFs de BTC à vista nos EUA tiveram saída líquida de US$ 197,2 mi na sexta (11/12), segundo dia seguido; dezembro acumula cerca de US$ 800 mi de saídas",
-      "categoria": "cripto",
-      "fonte": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+      "texto": "Autoridade dos EUA disse no sábado (12/12) que não há razão para não estender a trégua com a China (vence em 10/01); Casa Branca não espera anúncios no jantar Trump-Xi de terça (15/12)",
+      "categoria": "geopolitica",
+      "fonte": "Anadolu (via Yeni Şafak)",
+      "url": "https://en.yenisafak.com/world/trump-to-host-xi-for-g20-dinner-as-us-eyes-trade-truce-extension-3726638"
     },
     {
-      "texto": "G20 em Miami em 14 e 15/12 com encontro Trump-Xi previsto; EUA e México podem anunciar acordo comercial na cúpula na segunda (14/12), segundo o Politico",
-      "categoria": "agenda",
-      "fonte": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
-    },
-    {
-      "texto": "Oracle divulga o balanço na segunda (14/12) após o fechamento, com teleconferência às 19h de Brasília (16h em Austin)",
-      "categoria": "agenda",
-      "fonte": "Oracle (RI)",
-      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
-    },
-    {
-      "texto": "PPI dos EUA de novembro sai na terça (15/12), com consenso de −0,1% no cheio e +0,2% no núcleo; varejo de novembro na quarta (16/12), esperado estável",
-      "categoria": "agenda",
-      "fonte": "Trading Economics",
-      "url": "https://tradingeconomics.com/articles/12112026162654.htm"
-    },
-    {
-      "texto": "Na quinta (17/12), BCE deve subir os juros em 0,25 ponto (depósito a 2,75%) e o BoE está dividido entre alta para 4,25% e manutenção em 4,00%",
-      "categoria": "agenda",
-      "fonte": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
-    },
-    {
-      "texto": "Micron divulga o balanço na quinta (17/12), com teleconferência às 18h30 de Brasília (14h30 em Boise)",
-      "categoria": "agenda",
-      "fonte": "Micron (GlobeNewswire via Finviz)",
-      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
-    },
-    {
-      "texto": "Vencimento trimestral de opções e futuros (quad witching) na sexta (18/12), mesmo dia da decisão do BoJ",
-      "categoria": "agenda",
-      "fonte": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+      "texto": "Petroleiro foi atingido por projétil no Estreito de Hormuz na sexta (11/12), segundo a UKMTO; no sábado a Guarda Revolucionária alegou outro petroleiro atingido por mina, sem confirmação independente",
+      "categoria": "geopolitica",
+      "fonte": "Critical Threats (ISW/CTP)",
+      "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC sobe 1,58% em 24 h, a 47.589, e o DVOL está em 68,75",
+      "texto": "BTC estável em 24 h (+0,2%), a 47.702, e o DVOL em 67,97; fechamento semanal hoje às 21h de Brasília",
       "categoria": "cripto",
       "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "BTC fica acima de 46.492, nível que, se mantido no fechamento semanal (21h de domingo, 13/12), encerra a sequência de nove semanas de queda",
-      "categoria": "cripto",
-      "fonte": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
-    },
-    {
-      "texto": "Índice de medo e ganância do cripto em 7 no sábado (medo extremo), após 5 de quarta a sexta",
-      "categoria": "cripto",
-      "fonte": "CryptoTicker",
-      "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/"
     }
   ],
   "pontos_sugeridos": [
@@ -87,14 +45,14 @@
       "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "KOSPI −5,4% e Nikkei −3,8% em 11/12; Oracle (14/12) e Micron (17/12) testam o tema na semana"
+      "porque": "KOSPI −5,36% e Nikkei −3,76% em 11/12; Oracle (14/12) e Micron (17/12) testam o tema na semana"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC repica para 47,6 mil, mas com saídas de ETFs e medo extremo; fechamento semanal no domingo"
+      "porque": "BTC parado perto de 47,7 mil após nove semanas de queda; fechamento semanal hoje às 21h de Brasília"
     },
     {
       "chave": "decisao-boj",
@@ -109,7 +67,7 @@
       "tema": "G20 e encontro Trump-Xi",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Cúpula começa segunda (14/12); extensão da trégua confirmada → bull, impasse ou novas tarifas → bear",
+      "porque": "Cúpula em 14 e 15/12 e jantar Trump-Xi na terça (15/12); extensão da trégua confirmada → bull, impasse ou novas tarifas → bear",
       "revisao": "2026-12-15"
     }
   ],
