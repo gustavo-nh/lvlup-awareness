@@ -1,67 +1,73 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-13T23:43:49Z",
-  "data": "2026-12-13",
-  "janela": "noite",
-  "modo": "domingo_noite",
+  "gerado_em": "2026-12-14T10:43:22Z",
+  "data": "2026-12-14",
+  "janela": "manha",
+  "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Oracle divulga o balanço do 2º tri fiscal de 2027 na segunda (14/12) após o fechamento; teleconferência às 19h de Brasília (16h em Austin)",
+      "texto": "Guarda Revolucionária do Irã afirmou que cinco petroleiros bateram em minas em Hormuz no domingo (13/12); o CENTCOM chamou a alegação de falsa e diz que as rotas seguem livres",
+      "categoria": "geopolitica",
+      "fonte": "Al Arabiya",
+      "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz"
+    },
+    {
+      "texto": "Trump disse no domingo (13/12) que os EUA \"podem partir para a ofensiva\" contra o Irã e que pode vetar a lei de defesa se ela limitar ações militares",
+      "categoria": "geopolitica",
+      "fonte": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
+    },
+    {
+      "texto": "G20 em Miami: autoridades dos EUA minimizam chance de grande avanço com Xi, segundo a Bloomberg; jantar Trump-Xi previsto para terça (15/12) à noite",
+      "categoria": "geopolitica",
+      "fonte": "ADVFN (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
+    },
+    {
+      "texto": "Oracle divulga balanço hoje (14/12) após o fechamento, com teleconferência às 19h de Brasília; custo do seguro contra calote da dívida da empresa bateu recorde neste mês",
       "categoria": "agenda",
-      "fonte": "Oracle (RI)",
+      "fonte": "Oracle (RI) / ADVFN",
       "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
     },
     {
-      "texto": "Cúpula do G20 em Miami em 14 e 15/12 com encontro Trump-Xi; Trump disse em 10/12 que vai estender a trégua comercial com a China, que vence em 10/01",
-      "categoria": "geopolitica",
-      "fonte": "AFP (via VnExpress)",
-      "url": "https://e.vnexpress.net/news/world/trump-says-will-extend-china-trade-truce-5154998.html"
-    },
-    {
-      "texto": "Dados dos EUA na semana (datas preliminares): PPI e Empire State na terça (15/12); vendas no varejo, produção industrial e PMIs prévios na quarta (16/12)",
-      "categoria": "agenda",
-      "fonte": "Schaeffer's (via Finviz)",
-      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
-    },
-    {
-      "texto": "BCE decide na quinta (17/12): todos os 73 economistas da pesquisa Reuters esperam alta de 0,25 p.p., com a taxa de depósito a 2,75%",
-      "categoria": "bc",
-      "fonte": "Reuters (via Global Banking & Finance)",
-      "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/"
-    },
-    {
-      "texto": "BoE também decide na quinta (17/12), com cerca de 86% de chance de alta de 0,25 p.p. no preço; BoJ deve subir para 1,5% na reunião de 17 e 18/12 (Tóquio)",
-      "categoria": "bc",
-      "fonte": "Reuters (via Global Banking & Finance)",
-      "url": "https://www.globalbankingandfinance.com/major-central-banks-keep-hiking-rates-next-year-see-cuts/"
-    },
-    {
-      "texto": "Micron apresenta o resultado do 1º tri fiscal de 2027 na quinta (17/12), com teleconferência às 18h30 de Brasília (14h30 em Boise)",
+      "texto": "WSJ informou que a OpenAI ficou abaixo das metas de receita do 4º tri em quase todos os segmentos em novembro",
       "categoria": "semis",
-      "fonte": "Micron (via Finviz)",
-      "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+      "fonte": "ADVFN (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
     },
     {
-      "texto": "Lutnick depõe no Comitê Bancário do Senado sobre controles de exportação na quinta (17/12); Nike, General Mills e Lennar também divulgam balanço na semana",
-      "categoria": "semis",
-      "fonte": "Reuters (via Devdiscourse)",
-      "url": "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week"
+      "texto": "Cerca de 303 milhões de ações da Anthropic saem do lockup a partir de terça (15/12), cerca de US$ 35–37 bi a preços atuais; papel caiu no after-market",
+      "categoria": "mercados",
+      "fonte": "ADVFN (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
     },
     {
-      "texto": "Sexta (18/12) tem o último vencimento triplo (triple witching) de 2026, além do sentimento final da Universidade de Michigan",
-      "categoria": "agenda",
-      "fonte": "Schaeffer's (via Finviz)",
-      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+      "texto": "ETFs de bitcoin à vista nos EUA tiveram entradas líquidas de US$ 570,9 mi na semana passada, encerrando seis semanas seguidas de saídas (SoSoValue)",
+      "categoria": "cripto",
+      "fonte": "FXStreet",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-recovery-stalls-as-570-million-in-etf-inflows-meet-rising-iran-tensions-202612140703"
+    },
+    {
+      "texto": "Treasury de 10 anos em 4,90% e dólar a 161,45 ienes, perto da máxima de quatro meses, antes das decisões de BCE, BoE e BoJ nesta semana",
+      "categoria": "mercados",
+      "fonte": "Reuters (via Business Standard)",
+      "url": "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros reabrem em alta no domingo (13/12): NQ +0,40% (26.428) e ES +0,47% (7.101,75) contra o fechamento de sexta",
+      "texto": "Ásia repica com tecnologia nesta segunda (14/12): Nikkei +1,94% (58.683,56) e KOSPI +1,32% (5.131,24) após a semana de perdas",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "BTC estável em 24 h (+0,2%), a 47.692, e DVOL em 65,79 (−4,2%) antes do fechamento semanal às 21h de Brasília",
+      "texto": "Futuros dos EUA abriram a semana em alta na sessão asiática: S&P +0,5% e Nasdaq +0,3%; Brent +0,3% a US$ 85,01 após cair 7,5% na semana passada",
+      "categoria": "mercados",
+      "fonte": "Reuters (via Business Standard)",
+      "url": "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html"
+    },
+    {
+      "texto": "BTC recua 1,76% em 24 h, a 46.864,5, e DVOL sobe para 68,28",
       "categoria": "cripto",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -72,21 +78,21 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Fed subiu para 4,00–4,25% em 9/12 e sinalizou mais altas em 2027; BCE, BoE e BoJ devem subir juros nesta semana"
+      "porque": "Fed subiu em 9/12 e sinalizou mais altas em 2027; BCE, BoE (17/12) e BoJ (18/12) devem subir juros nesta semana"
     },
     {
       "chave": "repique-semis-broadcom",
       "tema": "Repique de semis puxado pela Broadcom",
       "vies": "bull",
       "peso": 2,
-      "porque": "SOX +4,24% na sexta; futuros reabrem em alta no domingo; Micron (17/12) testa o tema"
+      "porque": "SOX +4,24% na sexta; chips puxam alta de Nikkei e KOSPI nesta segunda; Micron (17/12) testa o tema"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
       "peso": 1,
-      "porque": "KOSPI −5,36% e Nikkei −3,76% em 11/12; Oracle (14/12), Micron e depoimento de Lutnick sobre exportação (17/12) na semana",
+      "porque": "Oracle hoje com CDS em recorde, OpenAI abaixo das metas, lockup da Anthropic; Micron e Lutnick em 17/12",
       "revisao": "2026-12-17"
     },
     {
@@ -94,22 +100,21 @@
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC parado perto de 47,7 mil após semanas seguidas de queda e saídas de ETFs; fechamento semanal hoje às 21h de Brasília"
+      "porque": "BTC −1,8% em 24 h, abaixo de 47 mil, apesar da volta de entradas nos ETFs na semana passada"
     },
     {
-      "chave": "decisao-boj",
-      "tema": "Decisão do BoJ em 18/12",
-      "vies": "neutro",
+      "chave": "tensao-ira-hormuz",
+      "tema": "Tensão EUA-Irã em Hormuz",
+      "vies": "bear",
       "peso": 1,
-      "porque": "Alta para 1,5% esperada; alta com tom duro → bear, cautela → bull",
-      "revisao": "2026-12-18"
+      "porque": "Irã alega minas atingindo petroleiros (EUA negam) e Trump fala em ofensiva; escalada pode pesar em risco e petróleo"
     },
     {
       "chave": "g20-trump-xi",
       "tema": "G20 e encontro Trump-Xi",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Cúpula em 14 e 15/12; extensão da trégua confirmada → bull, impasse ou novas tarifas → bear",
+      "porque": "Jantar Trump-Xi na terça (15/12); extensão da trégua confirmada → bull, impasse ou novas tarifas → bear",
       "revisao": "2026-12-15"
     }
   ],
