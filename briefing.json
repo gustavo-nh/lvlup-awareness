@@ -1,70 +1,87 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-14T23:43:40Z",
-  "data": "2026-12-14",
-  "janela": "noite",
+  "gerado_em": "2026-12-15T10:43:16Z",
+  "data": "2026-12-15",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Musalem (Fed de St. Louis) disse nesta segunda (14/12) que o Fed precisa continuar subindo os juros até a primavera para conter a inflação",
+      "texto": "PPI de novembro dos EUA sai hoje (15/12) às 10h30 de Brasília (08h30 em Nova York); consenso de −0,2% no mês no índice cheio (anterior +0,3%) e +0,2% no núcleo",
+      "categoria": "agenda",
+      "fonte": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/primer-november-us-ppi-due-tuesday-15th-december-at-1330gmt0830est"
+    },
+    {
+      "texto": "CME FedWatch aponta cerca de 80% de chance de nova alta de juros do Fed já em janeiro, após a alta de 9/12",
       "categoria": "bc",
-      "fonte": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
+      "fonte": "Investing.com (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html"
     },
     {
-      "texto": "PPI de novembro dos EUA sai amanhã (15/12) às 10h30 de Brasília (08h30 em Nova York); vendas no varejo de novembro também saem nesta semana",
-      "categoria": "agenda",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/stocks/u-s-stocks-fall-as-chip-shares-slide-nasdaq-100-leads-the-declines/"
-    },
-    {
-      "texto": "Jantar Trump-Xi em Miami na terça (15/12) à noite; Casa Branca diz não esperar anúncios, e a trégua comercial EUA-China vence em 10/01",
+      "texto": "Trump e Xi retomaram conversas no G20 na Flórida; jantar é hoje (15/12) à noite em Miami, sem resultado divulgado e com a trégua comercial vencendo em janeiro",
       "categoria": "geopolitica",
-      "fonte": "Reuters (via Internazionale)",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/trump-to-host-xi-for-dinner-at-end-of-g20-summit"
+      "fonte": "Investing.com (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html"
     },
     {
-      "texto": "Na quinta (17/12), Micron divulga balanço e Lutnick depõe no Congresso sobre controle de exportação de chips; sexta (18/12) tem vencimento trimestral de opções e futuros",
-      "categoria": "agenda",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
-    },
-    {
-      "texto": "Nscale pausou um data center na Virgínia Ocidental por falta de financiamento, alimentando o temor sobre como a expansão de IA está sendo financiada",
+      "texto": "Senadores vão pedir a Lutnick que endureça o controle das exportações de chips da Nvidia, segundo o Washington Post (14/12)",
       "categoria": "semis",
-      "fonte": "Reuters (via Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+      "fonte": "The Washington Post",
+      "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/"
     },
     {
-      "texto": "ETFs de bitcoin à vista tiveram saídas líquidas de US$ 197,2 mi na sexta (11/12), apesar da semana positiva (+US$ 571,3 mi, Farside)",
+      "texto": "Segundo o FT, a Nvidia deu à Amazon 364 dias e à Meta 90 dias para pagar GPUs; prazo médio de recebimento subiu de 51 para 64 dias entre janeiro e outubro",
+      "categoria": "semis",
+      "fonte": "Investing.com (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html"
+    },
+    {
+      "texto": "China: produção industrial de novembro +4,6% em 12 meses (consenso 5,0%) e vendas no varejo +0,5% (consenso 0,7%)",
+      "categoria": "macro",
+      "fonte": "MLQ.ai (citando CoinDesk)",
+      "url": "https://mlq.ai/news/bitcoin-falls-below-45000-as-the-dollar-climbs-and-etf-outflows-extend/"
+    },
+    {
+      "texto": "ETFs de bitcoin à vista tiveram saídas líquidas de US$ 289 mi na segunda (14/12), terceira sessão seguida (IBIT −153,9 mi; FBTC −115,4 mi, Farside)",
       "categoria": "cripto",
-      "fonte": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
+      "fonte": "Coinpaper",
+      "url": "https://coinpaper.com/40419/bitcoin-et-fs-bleed-289-million-as-btc-price-crashes-below-45-000"
+    },
+    {
+      "texto": "Vendas no varejo de novembro dos EUA saem amanhã (16/12) às 10h30 de Brasília (consenso 0,0%); Micron divulga balanço na quinta (17/12) após o fechamento",
+      "categoria": "agenda",
+      "fonte": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street fechou em queda puxada por chips nesta segunda (14/12): S&P 500 −1,15% (6.984,58) e Nasdaq 100 −1,37%; Intel −5,1%, Nvidia −3,1%, Meta −4,1%",
+      "texto": "Futuros sobem com o balanço da Oracle (LPA ajustado US$ 2,04 vs 1,89; receita US$ 22,09 bi; carteira de US$ 638 bi); NQ +0,47% e ES +0,46% na sessão de 15/12",
       "categoria": "mercados",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/stocks/u-s-stocks-fall-as-chip-shares-slide-nasdaq-100-leads-the-declines/"
+      "fonte": "TipRanks",
+      "url": "https://www.tipranks.com/news/oracle-earnings-lift-u-s-stock-futures-ahead-of-november-ppi-report"
     },
     {
-      "texto": "SOX cai 3,07% na sessão de 14/12 (8.886,08) e VIX sobe 5,85%, a 24,61",
-      "categoria": "semis",
+      "texto": "BTC cai 3,33% em 24 h, a 45.269,5, após perder US$ 45 mil e tocar perto de 43.700; liquidações de US$ 646 mi em 24 h, 89% em posições compradas",
+      "categoria": "cripto",
+      "fonte": "FinanceFeeds",
+      "url": "https://financefeeds.com/bitcoin-falls-below-45000-as-crypto-liquidations-reach-646-million/"
+    },
+    {
+      "texto": "Ásia em queda na sessão de 15/12: KOSPI −2,36% (5.010,04) e Nikkei −0,83% (58.198,21)",
+      "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "Oracle sobe cerca de 3% no after-market após balanço acima do esperado: LPA ajustado de US$ 2,04 (consenso 1,89) e receita de US$ 22,1 bi (consenso 21,32 bi)",
-      "categoria": "semis",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/stocks/u-s-stocks-fall-as-chip-shares-slide-nasdaq-100-leads-the-declines/"
+      "texto": "Índice do dólar (DXY) passa de 106 pela primeira vez desde março de 2025, pressionando o BTC",
+      "categoria": "mercados",
+      "fonte": "MLQ.ai (citando CoinDesk)",
+      "url": "https://mlq.ai/news/bitcoin-falls-below-45000-as-the-dollar-climbs-and-etf-outflows-extend/"
     },
     {
-      "texto": "BTC cai 4,32% em 24 h, a 45.644,5, após tocar US$ 45 mil, menor nível desde 6/12, com liquidação de posições compradas após o fechamento das bolsas",
-      "categoria": "cripto",
-      "fonte": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
+      "texto": "DVOL do BTC a 73,08, acima de 70 (+6,75% em 24 h)",
+      "categoria": "marco_preco",
+      "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
   "pontos_sugeridos": [
@@ -73,14 +90,14 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Musalem pede mais altas até a primavera após a alta de 9/12; PPI amanhã e BCE, BoE (17/12) e BoJ (18/12) nesta semana"
+      "porque": "Mercado vê ~80% de chance de alta em janeiro e o dólar passou de 106; PPI hoje, BCE (17/12) e BoJ (18/12) nesta semana"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
       "peso": 2,
-      "porque": "SOX −3,07% e Nasdaq 100 −1,37% hoje com dúvidas sobre financiamento de IA; Oracle acima do esperado alivia no after; Micron em 17/12",
+      "porque": "SOX −3,07% ontem e KOSPI −2,36% hoje; senadores pressionam exportações da Nvidia; Oracle alivia nos futuros; Micron em 17/12",
       "revisao": "2026-12-17"
     },
     {
@@ -88,29 +105,29 @@
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC −4,3% em 24 h, tocou US$ 45 mil (menor desde 6/12) com liquidações de compradas e saída nos ETFs na sexta"
+      "porque": "BTC abaixo de US$ 45 mil com US$ 646 mi em liquidações, três sessões de saída nos ETFs e DVOL acima de 70"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Sem desdobramento novo hoje, mas alegação iraniana de minas e fala de Trump sobre ofensiva seguem no radar"
+      "porque": "Ataques a petroleiros perto de Hormuz seguem pelo segundo mês, mas petróleo estável (WTI perto de US$ 78)"
     },
     {
       "chave": "g20-trump-xi",
       "tema": "G20 e encontro Trump-Xi",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Jantar na terça (15/12) sem anúncios previstos; extensão da trégua que vence em 10/01 → bull, impasse ou novas tarifas → bear",
-      "revisao": "2026-12-15"
+      "porque": "Jantar hoje à noite em Miami sem anúncios previstos; extensão da trégua que vence em janeiro → bull, impasse ou novas tarifas → bear",
+      "revisao": "2026-12-16"
     },
     {
       "chave": "ppi-novembro",
       "tema": "PPI de novembro nos EUA",
       "vies": "neutro",
       "peso": 1,
-      "porque": "Sai amanhã às 10h30 de Brasília com o Fed subindo juros; acima do consenso → bear, abaixo → bull",
+      "porque": "Sai hoje às 10h30 de Brasília com o Fed subindo juros; acima do consenso → bear, abaixo → bull",
       "revisao": "2026-12-15"
     }
   ],
