@@ -1,79 +1,68 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-16T10:43:51Z",
+  "gerado_em": "2026-12-16T23:42:57Z",
   "data": "2026-12-16",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Jantar Trump-Xi em Doral (15/12) termina sem extensão da trégua comercial, que vence em 10/01/2027, e sem acordo sobre IA; USTR Greer diz que ainda há tempo até 10/01",
-      "categoria": "geopolitica",
-      "fonte": "GSM Global News",
-      "url": "https://gsmglobalnews.com/article/d20261215-trumpwatch-xidinner1.html"
-    },
-    {
-      "texto": "Nvidia caiu 3,6% em 15/12 após suspender embarques de vários chips de IA para a China; ação está 50% abaixo da máxima recorde",
-      "categoria": "semis",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
-    },
-    {
-      "texto": "Mercado precifica cerca de 80% de chance de alta do Fed em janeiro",
+      "texto": "CME FedWatch mostra 82,7% de chance de alta de ao menos 0,25 pp em janeiro, ante 74,1% uma semana antes; Goldman antecipa para janeiro a última alta do ciclo após falas de John Williams (Fed de NY)",
       "categoria": "bc",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+      "fonte": "Finwire",
+      "url": "https://finwire.io/news/stock-markets-news/nasdaq-closes-14-higher-as-chipmakers-rally-micron-jumps-on-apple-deal"
     },
     {
-      "texto": "Vendas no varejo de novembro dos EUA saem hoje (16/12) às 10h30 de Brasília (08h30 em Nova York); consenso 0,0% no mês e −0,1% sem automóveis",
+      "texto": "Vendas no varejo dos EUA ficaram estáveis em novembro (0,0%), em linha com o consenso",
+      "categoria": "macro",
+      "fonte": "Finwire",
+      "url": "https://finwire.io/news/stock-markets-news/nasdaq-closes-14-higher-as-chipmakers-rally-micron-jumps-on-apple-deal"
+    },
+    {
+      "texto": "Micron divulga balanço amanhã (17/12) após o fechamento em Nova York; opções embutem movimento de cerca de 8,2%",
       "categoria": "agenda",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+      "fonte": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
     },
     {
-      "texto": "BoE (09h de Brasília) e BCE (10h15) decidem juros amanhã (17/12), com altas esperadas; BoJ decide na sexta (18/12, Tóquio), com alta esperada para 1,50%",
+      "texto": "BCE decide juros amanhã (17/12) às 10h15 de Brasília (13h15 UTC)",
       "categoria": "agenda",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+      "fonte": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
     },
     {
-      "texto": "Micron divulga balanço amanhã (17/12) após o fechamento em Nova York",
-      "categoria": "agenda",
-      "fonte": "FX Broker Trust",
-      "url": "https://www.fxbrokertrust.com/insights/economic-calendar-us-nov-ppi-boe-ecb-and-boj-rate-decisions"
-    },
-    {
-      "texto": "ETFs de bitcoin à vista têm saída líquida de US$ 250,8 mi em 15/12, quarto pregão seguido; de 10 a 15/12 as saídas somam US$ 777,8 mi",
+      "texto": "Índice de medo e ganância cripto em 6 (medo extremo); BTC oscilou entre US$ 43.360 e US$ 46.130 na Coinbase",
       "categoria": "cripto",
-      "fonte": "The Coin Republic",
-      "url": "https://www.thecoinrepublic.com/2026/12/16/bitcoin-price-risks-408k-as-spot-etfs-see-2508m-in-outflows/"
+      "fonte": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros dos EUA sobem após a queda de 15/12: NQ +0,86% (26.240,5) e ES +0,50% (6.994,25) na sessão de 16/12; Nvidia sobe no pré-mercado",
+      "texto": "Wall Street fecha em alta em 16/12: S&P 500 +1,17% (6.974,08), Nasdaq +1,48% (23.448,50), Dow +0,43%; SOX +5,99% (9.369,93); VIX −6,42% (23,77)",
       "categoria": "mercados",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+      "fonte": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
     },
     {
-      "texto": "KOSPI caiu até 2,95% e virou para fechar em +0,59% (5.039,69), com Samsung +1,34% e SK hynix +1,82%; Nikkei −0,28% (58.033,11), com SoftBank +7,23%",
+      "texto": "Chips sobem com relatos de que os EUA estão dispostos a ampliar exportações de chips para a China após o encontro Trump-Xi; AMD +9,30%",
+      "categoria": "semis",
+      "fonte": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+    },
+    {
+      "texto": "Micron sobe 7,88% (US$ 801,79) após acordo de US$ 8,5 bi com a Apple para memória feita na fábrica da Virgínia; Qualcomm +6%",
+      "categoria": "semis",
+      "fonte": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+    },
+    {
+      "texto": "Treasuries em queda: yield de 2 anos a 4,71% (+4 pb) e de 10 anos a 4,90% (+6 pb)",
       "categoria": "mercados",
-      "fonte": "HK MoneyClub",
-      "url": "https://www.hkmoneyclub.com/en/2026/12/16/japan-south-korea-stocks-close-mixed-kospi-reverses-losses-to-reclaim-5000-nikkei-225-drops-0-28-as-softbank-surges-over-7/"
+      "fonte": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
     },
     {
-      "texto": "Dólar perto das máximas do ciclo (USDJPY a 162,14 em 15/12) e spread de high yield dos EUA a 382 pb, o maior desde o início de 2025; Brent abaixo de US$ 83, mínima de 4 meses",
-      "categoria": "mercados",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
-    },
-    {
-      "texto": "ES fez mínima de 3 meses em 15/12 (6.896,75)",
-      "categoria": "marco_preco",
-      "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "BTC segue abaixo de US$ 44 mil: perpétuo a 43.680,5 (−3,54% em 24 h); DVOL a 75,59 (+4,09%), acima de 70; VIX recua a 24,53 (−3,43%)",
+      "texto": "BTC perpétuo a 43.906 (−0,66% em 24 h), ainda abaixo de US$ 44 mil; DVOL a 74,5, acima de 70",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -84,14 +73,14 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Cerca de 80% de chance de alta em janeiro, dólar na máxima do ciclo e spread de high yield no maior nível desde 2025"
+      "porque": "Chance de alta em janeiro sobe para 82,7%, Goldman antecipa alta e yields de 2 e 10 anos sobem"
     },
     {
       "chave": "pressao-chips-ia",
-      "tema": "Pressão sobre chips e financiamento de IA",
-      "vies": "bear",
+      "tema": "Chips e financiamento de IA",
+      "vies": "neutro",
       "peso": 2,
-      "porque": "Nvidia 50% abaixo do topo após suspender chips para a China; Ásia e futuros reagem hoje; Micron divulga em 17/12",
+      "porque": "SOX +5,99% com exportações à China e acordo Apple-Micron após semana de pressão; Micron em 17/12: guidance forte → bull, fraco → bear",
       "revisao": "2026-12-17"
     },
     {
@@ -99,7 +88,7 @@
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC abaixo de US$ 44 mil, quatro pregões seguidos de saídas de ETFs e DVOL acima de 75"
+      "porque": "BTC abaixo de US$ 44 mil sem acompanhar a alta das bolsas, DVOL acima de 70 e medo extremo"
     },
     {
       "chave": "decisoes-bcs-17-18-12",
@@ -112,9 +101,9 @@
     {
       "chave": "g20-trump-xi",
       "tema": "Trégua comercial EUA-China",
-      "vies": "neutro",
+      "vies": "bull",
       "peso": 1,
-      "porque": "Jantar sem extensão nem ruptura; trégua vence em 10/01: extensão → bull, fim da trégua ou novas tarifas → bear",
+      "porque": "Relatos de mais exportação de chips à China animam o mercado; extensão da trégua (vence em 10/01) ainda sem termos formais",
       "revisao": "2027-01-10"
     },
     {
@@ -122,9 +111,9 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Risco segue no radar, sem notícia nova e com o Brent na mínima de 4 meses"
+      "porque": "Risco segue no radar, sem desdobramento novo desde a manhã"
     }
   ],
-  "nota_sugerida": -3,
+  "nota_sugerida": -2,
   "escala_nota": 7
 }
