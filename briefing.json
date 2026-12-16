@@ -1,74 +1,79 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-15T23:42:56Z",
-  "data": "2026-12-15",
-  "janela": "noite",
+  "gerado_em": "2026-12-16T10:43:51Z",
+  "data": "2026-12-16",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "John Williams (Fed de NY) diz ser altamente provável que mais aperto monetário seja apropriado no ano que vem e que a inflação está persistentemente em nível excessivamente alto",
-      "categoria": "bc",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low"
-    },
-    {
-      "texto": "Trump e Xi jantam hoje (15/12) à noite no Trump National Doral, em Miami; Casa Branca não espera anúncio e a trégua comercial vence em 10/01/2027",
+      "texto": "Jantar Trump-Xi em Doral (15/12) termina sem extensão da trégua comercial, que vence em 10/01/2027, e sem acordo sobre IA; USTR Greer diz que ainda há tempo até 10/01",
       "categoria": "geopolitica",
-      "fonte": "Dimsum Daily",
-      "url": "https://www.dimsumdaily.hk/trump-and-xi-jinping-hold-talks-and-dinner-at-g20-miami-summit-as-trade-truce-nears-expiry/"
+      "fonte": "GSM Global News",
+      "url": "https://gsmglobalnews.com/article/d20261215-trumpwatch-xidinner1.html"
     },
     {
-      "texto": "ETFs de bitcoin à vista tiveram saídas líquidas de US$ 1,799 bi na semana passada; DXY chegou a passar de 106",
-      "categoria": "cripto",
-      "fonte": "KuCoin (BlockBeats)",
-      "url": "https://www.kucoin.com/news/flash/bitcoin-falls-below-44k-amid-dollar-strength-equity-market-pressure-and-leverage-liquidations"
+      "texto": "Nvidia caiu 3,6% em 15/12 após suspender embarques de vários chips de IA para a China; ação está 50% abaixo da máxima recorde",
+      "categoria": "semis",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
     },
     {
-      "texto": "ETFs de ether à vista somam 11 semanas seguidas de saídas, cerca de US$ 3,4 bi; saída de US$ 46,5 mi em 14/12",
+      "texto": "Mercado precifica cerca de 80% de chance de alta do Fed em janeiro",
+      "categoria": "bc",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+    },
+    {
+      "texto": "Vendas no varejo de novembro dos EUA saem hoje (16/12) às 10h30 de Brasília (08h30 em Nova York); consenso 0,0% no mês e −0,1% sem automóveis",
+      "categoria": "agenda",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+    },
+    {
+      "texto": "BoE (09h de Brasília) e BCE (10h15) decidem juros amanhã (17/12), com altas esperadas; BoJ decide na sexta (18/12, Tóquio), com alta esperada para 1,50%",
+      "categoria": "agenda",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+    },
+    {
+      "texto": "Micron divulga balanço amanhã (17/12) após o fechamento em Nova York",
+      "categoria": "agenda",
+      "fonte": "FX Broker Trust",
+      "url": "https://www.fxbrokertrust.com/insights/economic-calendar-us-nov-ppi-boe-ecb-and-boj-rate-decisions"
+    },
+    {
+      "texto": "ETFs de bitcoin à vista têm saída líquida de US$ 250,8 mi em 15/12, quarto pregão seguido; de 10 a 15/12 as saídas somam US$ 777,8 mi",
       "categoria": "cripto",
-      "fonte": "Tekedia",
-      "url": "https://www.tekedia.com/bitcoin-falls-below-44000-as-745-million-in-crypto-liquidations-intensify-market-turmoil"
+      "fonte": "The Coin Republic",
+      "url": "https://www.thecoinrepublic.com/2026/12/16/bitcoin-price-risks-408k-as-spot-etfs-see-2508m-in-outflows/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "PPI de novembro dos EUA: −0,1% no mês (em linha), mas núcleo +0,4% vs. consenso de +0,2%; em 12 meses, +5,7% (consenso 6,0%)",
-      "categoria": "macro",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low"
-    },
-    {
-      "texto": "Wall Street cai em 15/12 com o núcleo do PPI e o temor de alta do Fed em janeiro: Dow −1,62% (47.713,51, no negativo em 2026), S&P 500 −1,30% e Nasdaq −0,87%",
+      "texto": "Futuros dos EUA sobem após a queda de 15/12: NQ +0,86% (26.240,5) e ES +0,50% (6.994,25) na sessão de 16/12; Nvidia sobe no pré-mercado",
       "categoria": "mercados",
       "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
     },
     {
-      "texto": "Nvidia cai 3,56% a US$ 119,22, menor fechamento de 2026; SK hynix −5,38% e TSMC −1,79%, mas SOX só −0,52% (AMD +1,78%, Micron +0,49%)",
-      "categoria": "semis",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low"
-    },
-    {
-      "texto": "Oracle sobe 9,89% após o balanço e contratos de nuvem de US$ 42 bi com Google e Meta; não segurou os índices",
+      "texto": "KOSPI caiu até 2,95% e virou para fechar em +0,59% (5.039,69), com Samsung +1,34% e SK hynix +1,82%; Nikkei −0,28% (58.033,11), com SoftBank +7,23%",
       "categoria": "mercados",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low"
+      "fonte": "HK MoneyClub",
+      "url": "https://www.hkmoneyclub.com/en/2026/12/16/japan-south-korea-stocks-close-mixed-kospi-reverses-losses-to-reclaim-5000-nikkei-225-drops-0-28-as-softbank-surges-over-7/"
     },
     {
-      "texto": "BTC perde US$ 44 mil, mínima de nove dias, com cerca de US$ 745 mi em liquidações (mais de US$ 650 mi em compradas); perpétuo a 44.256 (−3,01% em 24 h)",
-      "categoria": "cripto",
-      "fonte": "Tekedia",
-      "url": "https://www.tekedia.com/bitcoin-falls-below-44000-as-745-million-in-crypto-liquidations-intensify-market-turmoil"
-    },
-    {
-      "texto": "Petróleo recua em 15/12: Brent −1,90% (US$ 83,17) e WTI −1,86% (US$ 76,08)",
+      "texto": "Dólar perto das máximas do ciclo (USDJPY a 162,14 em 15/12) e spread de high yield dos EUA a 382 pb, o maior desde o início de 2025; Brent abaixo de US$ 83, mínima de 4 meses",
       "categoria": "mercados",
-      "fonte": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/world/2026/12/16/dow-falls-16-percent-on-ppi-pressure-nvidia-hits-year-low"
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
     },
     {
-      "texto": "VIX fecha a 25,40 (+3,21%), acima de 25; DVOL do BTC a 73,92 (+8,28% em 24 h)",
+      "texto": "ES fez mínima de 3 meses em 15/12 (6.896,75)",
+      "categoria": "marco_preco",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "BTC segue abaixo de US$ 44 mil: perpétuo a 43.680,5 (−3,54% em 24 h); DVOL a 75,59 (+4,09%), acima de 70; VIX recua a 24,53 (−3,43%)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -79,14 +84,14 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 3,
-      "porque": "Núcleo do PPI +0,4% vs. 0,2% e Williams vê mais aperto provável; Dow zerou o ano e VIX passou de 25"
+      "porque": "Cerca de 80% de chance de alta em janeiro, dólar na máxima do ciclo e spread de high yield no maior nível desde 2025"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Pressão sobre chips e financiamento de IA",
       "vies": "bear",
       "peso": 2,
-      "porque": "Nvidia na mínima de 2026 e SK hynix −5,38%, mas SOX só −0,52%; Micron divulga balanço em 17/12",
+      "porque": "Nvidia 50% abaixo do topo após suspender chips para a China; Ásia e futuros reagem hoje; Micron divulga em 17/12",
       "revisao": "2026-12-17"
     },
     {
@@ -94,22 +99,30 @@
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 2,
-      "porque": "BTC abaixo de US$ 44 mil com cerca de US$ 745 mi em liquidações, saídas de ETFs e DVOL perto de 74"
+      "porque": "BTC abaixo de US$ 44 mil, quatro pregões seguidos de saídas de ETFs e DVOL acima de 75"
+    },
+    {
+      "chave": "decisoes-bcs-17-18-12",
+      "tema": "BoE, BCE e BoJ em 17 e 18/12",
+      "vies": "neutro",
+      "peso": 2,
+      "porque": "Altas esperadas; alta maior ou sinal de mais aperto → bear, tom de pausa → bull",
+      "revisao": "2026-12-18"
+    },
+    {
+      "chave": "g20-trump-xi",
+      "tema": "Trégua comercial EUA-China",
+      "vies": "neutro",
+      "peso": 1,
+      "porque": "Jantar sem extensão nem ruptura; trégua vence em 10/01: extensão → bull, fim da trégua ou novas tarifas → bear",
+      "revisao": "2027-01-10"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Risco segue no radar, mas sem notícia nova e com o petróleo em queda (Brent −1,9%)"
-    },
-    {
-      "chave": "g20-trump-xi",
-      "tema": "G20 e encontro Trump-Xi",
-      "vies": "neutro",
-      "peso": 2,
-      "porque": "Jantar hoje à noite em Miami sem anúncio previsto; extensão da trégua que vence em 10/01 → bull, impasse ou novas tarifas → bear",
-      "revisao": "2026-12-16"
+      "porque": "Risco segue no radar, sem notícia nova e com o Brent na mínima de 4 meses"
     }
   ],
   "nota_sugerida": -3,
