@@ -1,7 +1,16 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-06T10:50:00Z",
+  "atualizado_em": "2026-12-17T22:18:50Z",
   "alertas": [
+    {
+      "id": "2026-12-17-recorde-ataques-petroleiros-golfo",
+      "gerado_em": "2026-12-17T22:18:50Z",
+      "categoria": "geopolitica",
+      "titulo": "Ira atinge recorde de petroleiros atacados no Golfo em 24h",
+      "texto": "Reuters (fontes de seguranca maritima) diz que o Ira atingiu ao menos 8 petroleiros no Golfo em 24h, recorde diario desde o inicio da guerra; petroleiro afundou perto de Djibouti, com 7 tripulantes desaparecidos.",
+      "fonte": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+    },
     {
       "id": "2026-11-06-halt-kospi",
       "gerado_em": "2026-11-06T10:50:00Z",
