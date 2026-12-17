@@ -1,11 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "SOX|variacao_dia_pct|queda|2026-12-07": {
-      "em": "2026-12-07T14:59:19Z",
-      "status": "enviado",
-      "texto": "🔴 SOX −4,8% no dia (gatilho: queda > 4,0%) · 8.910,79"
-    },
     "DVOL|acima|acima|2026-12-08": {
       "em": "2026-12-08T04:12:04Z",
       "status": "enviado",
@@ -100,6 +95,21 @@
       "em": "2026-12-17T14:07:37Z",
       "status": "expirado",
       "texto": "Teste ponta a ponta dos alertas de noticia"
+    },
+    "NQ|variacao_dia_pct|alta|2026-12-17": {
+      "em": "2026-12-17T19:38:31Z",
+      "status": "enviado",
+      "texto": "🟢 NQ +3,9% no dia (gatilho: alta > 2,5%) · 27.544,25"
+    },
+    "ES|variacao_dia_pct|alta|2026-12-17": {
+      "em": "2026-12-17T19:38:31Z",
+      "status": "enviado",
+      "texto": "🟢 ES +2,9% no dia (gatilho: alta > 2,5%) · 7.238,75"
+    },
+    "SOX|variacao_dia_pct|alta|2026-12-17": {
+      "em": "2026-12-17T19:38:31Z",
+      "status": "enviado",
+      "texto": "🟢 SOX +7,5% no dia (gatilho: alta > 4,0%) · 10.071,63"
     }
   },
   "ultima_config_valida": {
