@@ -1,79 +1,86 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-17T10:43:15Z",
+  "gerado_em": "2026-12-17T23:42:46Z",
   "data": "2026-12-17",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "BCE decide hoje (17/12) às 10h15 de Brasília (13h15 GMT), com coletiva às 10h45; alta de 25 pb, para 2,75%, é esperada e precificada",
-      "categoria": "agenda",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
-    },
-    {
-      "texto": "BoE decide hoje às 9h de Brasília (12h GMT): mercado precifica cerca de 75% de chance de alta para 4,25%, mas o Danske espera pausa; CPI do Reino Unido em novembro veio a 3,6% (consenso 3,7%)",
+      "texto": "Hammack (Fed de Cleveland) espera que o comitê precise subir os juros mais algumas vezes em 2027; FedWatch vai a 85% de alta em janeiro (de 80%)",
       "categoria": "bc",
-      "fonte": "FXStreet (Danske)",
-      "url": "https://www.fxstreet.com/analysis/ecb-to-hike-norges-bank-to-hold-202612170644"
+      "fonte": "TheStreet",
+      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
     },
     {
-      "texto": "BoJ deve subir o juro para 1,5%; decisão sem horário fixo, costuma sair por volta da meia-noite de Brasília de sexta (18/12) (03h GMT); CPI do Japão sai hoje às 20h30 de Brasília",
+      "texto": "Pedidos de seguro-desemprego caem a 181 mil (consenso 195 mil), menor nível desde 1969, com seis estados estimados após ciberataques; preços de importação +0,8% contra queda esperada",
+      "categoria": "macro",
+      "fonte": "TheStreet",
+      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
+    },
+    {
+      "texto": "BCE sobe 25 pb e leva a taxa de depósito a 2,75% (3ª alta do ano); Lagarde não se compromete com nova alta e projeção de inflação de 2027 sobe para 3,1% (era 2,5%)",
+      "categoria": "bc",
+      "fonte": "Eastern Herald (Reuters)",
+      "url": "https://easternherald.com/2026/12/17/ecb-rate-hike-2-75-lagarde-no-commitment-next-move/"
+    },
+    {
+      "texto": "CPI núcleo do Japão em novembro sobe 2,6% a/a, em linha com o consenso (anterior 2,2%); divulgado hoje às 20h30 de Brasília",
+      "categoria": "macro",
+      "fonte": "ChainCatcher",
+      "url": "https://www.chaincatcher.com/en/article/2313885"
+    },
+    {
+      "texto": "BoJ deve subir o juro de 1,25% para 1,50%; decisão sem hora fixa, entre ~23h30 de hoje e 00h30 de 18/12 em Brasília (meio-dia em Tóquio); coletiva de Ueda às 03h30 de Brasília",
       "categoria": "agenda",
       "fonte": "investingLive",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+      "url": "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/"
     },
     {
-      "texto": "Micron divulga o 1º tri fiscal hoje (17/12) após o fechamento de Nova York (18h de Brasília); consenso Bloomberg: LPA ajustado de US$ 38,38 e receita de US$ 62,16 bi",
+      "texto": "Sexta (18/12) tem o maior vencimento de opções já registrado nos EUA (~US$ 7,6 tri nocional, segundo o Citi) e o sentimento final de Michigan (consenso 55,7)",
       "categoria": "agenda",
-      "fonte": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915"
+      "fonte": "TheStreet",
+      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
     },
     {
-      "texto": "Lutnick deve depor no Comitê Bancário do Senado sobre exportação de chips da Nvidia à China; Bessent diz que os EUA não venderão à China chips de IA mais avançados que o H200",
+      "texto": "No Senado, Lutnick disse que Huang deve ser investigado, mas não o vê como risco à segurança nacional; Câmara vota projetos de controle de exportação na segunda (21/12)",
       "categoria": "semis",
-      "fonte": "Reuters",
-      "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
-    },
-    {
-      "texto": "ETFs de BTC à vista têm saídas de US$ 282 mi em 16/12, após US$ 251 mi em 15/12; índice de medo e ganância sobe de 6 para 8 (medo extremo)",
-      "categoria": "cripto",
-      "fonte": "FXStreet",
-      "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
+      "fonte": "TheStreet",
+      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros sobem na sessão de 17/12 com chips estendendo a alta: NQ +1,84% (27.008) e ES +1,20% (7.117); VIX −7,95% (21,88); Nvidia +5% no pré-mercado",
+      "texto": "Wall Street fecha 17/12 em forte alta: S&P 500 +3,19% (7.196,60), Nasdaq +4,14% (24.420,18) e Dow +2,21%; VIX −14,26% (20,38)",
       "categoria": "mercados",
-      "fonte": "Reuters",
-      "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
+      "fonte": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
     },
     {
-      "texto": "Pré-mercado de chips: AMD +4,1%, Micron +3,6%, Intel +3,4%, Broadcom +1,9%; Samsung planeja até US$ 133 bi em fábricas nos EUA e Anthropic negocia ~US$ 17 bi para comprar chips Nvidia",
+      "texto": "SOX +8,65% (10.180), maior alta em dois dias (~15%) desde 2002; Nvidia +11,75%, AMD +11,6% e Broadcom +7,9%, com a audiência de Lutnick vista como fim de incerteza",
       "categoria": "semis",
-      "fonte": "Investing.com",
-      "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915"
+      "fonte": "TheStreet",
+      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
     },
     {
-      "texto": "Ásia segue a tecnologia: Nikkei +2,99% (59.765,96) e KOSPI +2,26% (5.153,66), com estrangeiros vendendo na Coreia; Hang Seng −0,3%; iene perto de 162 por dólar",
+      "texto": "Micron supera: receita US$ 63,61 bi (consenso 62,16 bi), LPA aj. US$ 39,93 e guia de US$ 68 bi; ação cai ~4% a 6% no after; NQ −0,81% (27.444,5) na sessão noturna",
+      "categoria": "semis",
+      "fonte": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+    },
+    {
+      "texto": "Treasuries sobem: 2 anos +11 pb (4,82%) e 10 anos +9 pb (4,99%); WTI +3,8% (US$ 80,91) com ataques do Irã a petroleiros; dólar (DXY) −0,5%; ouro +2,6%",
       "categoria": "mercados",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+      "fonte": "TheStreet",
+      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
     },
     {
-      "texto": "Petróleo sobe cerca de 2% (Brent ~US$ 88, WTI ~US$ 79,50) após ataques a petroleiros em Hormuz e perto do Iraque; Guarda Revolucionária diz que quatro navios pegaram fogo, sem confirmação independente",
-      "categoria": "geopolitica",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+      "texto": "BoE surpreende e mantém o juro em 4% por 5 a 4 (mercado via ~80% de alta), mas diz que alta em fevereiro é possível; libra chegou a cair 0,3%",
+      "categoria": "bc",
+      "fonte": "Bloomberg (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-holds-rates-says-120851493.html"
     },
     {
-      "texto": "BTC perpétuo a 45.460 (+4,08% em 24 h); DVOL cai 14,5% para 64,5, de volta abaixo de 70",
-      "categoria": "marco_preco",
-      "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "ES fez mínima de 3 meses em 16/12 (6.862,25)",
+      "texto": "BTC perpétuo a 44.617,5 (+1,68% em 24 h); DVOL a 68,42 (−7,52%), abaixo de 70",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -84,22 +91,21 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "FedWatch segue em ~80% de alta em janeiro e Williams vê inflação de volta a 2% só em 2029; risco-on de hoje alivia, mas não muda o quadro"
+      "porque": "Hammack vê mais altas em 2027, FedWatch sobe a 85% para janeiro e yields de 2 e 10 anos avançam ~10 pb"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Chips e financiamento de IA",
-      "vies": "neutro",
-      "peso": 3,
-      "porque": "Chips puxam futuros e Ásia antes da Micron hoje às 18h de Brasília: guidance forte → bull, fraco → bear",
-      "revisao": "2026-12-17"
+      "vies": "bull",
+      "peso": 2,
+      "porque": "SOX tem a maior alta em dois dias desde 2002 e Micron bate e eleva o guia, mas a queda da ação no after pesa nos futuros"
     },
     {
       "chave": "decisoes-bcs-17-18-12",
       "tema": "BoE, BCE e BoJ em 17 e 18/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "BoE às 9h, BCE às 10h15 e BoJ na virada para sexta; alta maior ou sinal de mais aperto → bear, tom de fim de ciclo → bull",
+      "porque": "BoE manteve e BCE subiu como esperado; falta o BoJ na madrugada: alta com sinal de mais aperto → bear, tom cauteloso → bull",
       "revisao": "2026-12-18"
     },
     {
@@ -107,24 +113,24 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Novos ataques a petroleiros em Hormuz e perto do Iraque levam o petróleo a subir ~2%"
+      "porque": "Recorde de petroleiros atacados no Golfo em 24 h e WTI +3,8%, pressionando inflação e juros"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC repica 4% e DVOL volta abaixo de 70, mas ETFs seguem com saídas e o sentimento está em medo extremo"
+      "porque": "BTC segue perto de 44,6 mil sem acompanhar o rali das bolsas, apesar de o DVOL seguir abaixo de 70"
     },
     {
       "chave": "g20-trump-xi",
       "tema": "Trégua comercial EUA-China",
       "vies": "bull",
       "peso": 1,
-      "porque": "Abertura a mais exportação de chips à China sustenta o rali, mas com limite no H200 e escrutínio no Senado; trégua vence em 10/01",
+      "porque": "Audiência de Lutnick tirou incerteza das exportações de chips, mas a Câmara vota controles na segunda e a trégua vence em 10/01",
       "revisao": "2027-01-10"
     }
   ],
-  "nota_sugerida": -2,
+  "nota_sugerida": -1,
   "escala_nota": 7
 }
