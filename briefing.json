@@ -1,76 +1,65 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-18T10:43:24Z",
+  "gerado_em": "2026-12-18T23:43:46Z",
   "data": "2026-12-18",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Na coletiva, Ueda não deu ritmo nem data para a próxima alta: decide reunião a reunião, com as negociações salariais da primavera e o câmbio como peças-chave",
+      "texto": "Michigan final de dezembro sobe a 56,4, acima do consenso de 55,7; expectativa de inflação em 1 ano cai a 3,5% (menor desde fevereiro) e em 5 anos a 3,2%",
+      "categoria": "macro",
+      "fonte": "Vista Partners",
+      "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p"
+    },
+    {
+      "texto": "Fed sob Warsh estuda reformular o gráfico de pontos; Bowman chamou as projeções de \"distração\" e grupos de trabalho apresentam propostas na reunião de janeiro",
       "categoria": "bc",
-      "fonte": "Babypips",
-      "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+      "fonte": "Vista Partners",
+      "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p"
     },
     {
-      "texto": "Hoje (18/12) vence o maior volume de opções já registrado nos EUA (~US$ 7,6 tri, segundo o Citi); Morgan Stanley vê gamma de opções no nível mais negativo desde 2010",
-      "categoria": "agenda",
-      "fonte": "Investing.com (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
-    },
-    {
-      "texto": "Agenda de hoje (18/12): sentimento final de Michigan às 12h de Brasília (10h em NY) e fala de Bowman (Fed) às 13h de Brasília; PCE e PIB do 3º tri saem em 23/12",
-      "categoria": "agenda",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
-    },
-    {
-      "texto": "Lutnick disse no Senado que a Nvidia pode levar multas pesadas se não checou direito seus clientes; ação caiu mais de 2% no after de 17/12",
-      "categoria": "semis",
-      "fonte": "Investing.com (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
-    },
-    {
-      "texto": "ETFs de bitcoin tiveram saída de US$ 282 mi na quarta (16/12), quinto dia seguido de resgates",
-      "categoria": "cripto",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
-    },
-    {
-      "texto": "Congresso dos EUA aprova proibição de carros chineses por 15 anos; projeto vai à sanção de Trump",
+      "texto": "Guarda Revolucionária anuncia \"nova fase\" de controle do tráfego em Hormuz e vigilância maior sobre transferências de petróleo navio a navio, após seis avisos de ataque da UKMTO em dois dias",
       "categoria": "geopolitica",
-      "fonte": "Saxo",
-      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
+      "fonte": "Euronews",
+      "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+    },
+    {
+      "texto": "Catar diz seguir mediando entre EUA e Irã e pede contenção máxima; Araghchi afirma que qualquer acordo precisa garantir os interesses do Irã",
+      "categoria": "geopolitica",
+      "fonte": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+    },
+    {
+      "texto": "Equipe da SEC disse que alguns pools de empréstimo DeFi permissionless não precisam de registro; ether subiu 5,6% em 17/12 com a notícia",
+      "categoria": "cripto",
+      "fonte": "Capital Street FX",
+      "url": "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-18-dec-2026/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BoJ sobe o juro de 1,25% para 1,50%, maior nível desde 1995, por 7 a 2 (Asada e Sato queriam manter); iene chegou a subir 0,4% e devolveu parte",
-      "categoria": "bc",
-      "fonte": "Babypips",
-      "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+      "texto": "Wall Street fecha 18/12 em alta no vencimento recorde de opções: Nasdaq +1,92% (24.888,18), S&P 500 +1,46% (7.301,33), Dow +1,23%; NQ +1,66% (28.126) e ES +1,55% (7.373)",
+      "categoria": "mercados",
+      "fonte": "Vista Partners",
+      "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p"
     },
     {
-      "texto": "Micron cai ~6% no pré-mercado com guia de ~US$ 68 bi para o 2º tri, abaixo das estimativas acima de US$ 70 bi; NQ −0,53% (27.522) e ES −0,25% (7.242,5) na sessão de 18/12",
+      "texto": "Micron fecha em queda de ~6,2% após guia fraco e Nvidia sobe ~2,5%; SOX estável (+0,14%, 10.194) depois de +15,2% nas duas sessões anteriores",
       "categoria": "semis",
-      "fonte": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-tumbling-today-93CH-5094493"
+      "fonte": "Alain Guillot",
+      "url": "https://alainguillot.com/stock-market-recap-u-s-and-canada-december-18-2026"
     },
     {
-      "texto": "Ásia sobe atrás do rali de chips em NY: Nikkei +1,2% (60.482) em 18/12; KOSPI fica estável (−0,06%, 5.150)",
+      "texto": "Nasdaq sobe 5,5% na semana com a volta do apetite por IA; VIX cai 14,67% para 17,39, menor fechamento desde 4/11",
       "categoria": "mercados",
-      "fonte": "AP",
-      "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+      "fonte": "Alain Guillot",
+      "url": "https://alainguillot.com/stock-market-recap-u-s-and-canada-december-18-2026"
     },
     {
-      "texto": "Petróleo devolve um pouco (Brent −0,65%, US$ 89,08; WTI −0,59%, US$ 81,03), mas caminha para alta de ~5,5% na semana com os ataques do Irã a petroleiros",
-      "categoria": "mercados",
-      "fonte": "The National",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
-    },
-    {
-      "texto": "BTC perpétuo a 44.367 (−2,44% em 24 h); DVOL a 66,62 (+3,43%), abaixo de 70; VIX a 20,85 (+2,31%)",
-      "categoria": "marco_preco",
-      "fonte": "precos.json (Yahoo/Deribit)"
+      "texto": "BTC volta acima de 45 mil após mínima de 43.849 na sexta, com liquidações de US$ 503 mi em 24 h; perpétuo a 45.839,5 (+2,92% em 24 h), DVOL 65,37",
+      "categoria": "cripto",
+      "fonte": "Bitcoin.com",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
     }
   ],
   "pontos_sugeridos": [
@@ -79,35 +68,35 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Fed sinaliza mais altas em 2027, 10 anos perto de 5% e BoJ e BCE também apertando; Bowman fala hoje"
+      "porque": "Treasury de 10 anos segue perto de 5% (4,98%) e BoJ também aperta, embora a expectativa de inflação do consumidor tenha cedido"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Chips e financiamento de IA",
       "vies": "bull",
-      "peso": 1,
-      "porque": "SOX vem da maior alta em dois dias desde 2002, mas o guia da Micron e o risco de multa à Nvidia devolvem parte nos futuros"
+      "peso": 2,
+      "porque": "Apetite por IA leva o Nasdaq a +5,5% na semana; SOX segura o rali apesar da queda da Micron"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Ataques recordes a petroleiros deixam o Brent perto de US$ 89 e a caminho de +5,5% na semana, pressionando inflação e juros"
+      "porque": "Ataques a petroleiros e a nova fase de controle anunciada pela Guarda Revolucionária mantêm o risco de petróleo e inflação; Catar segue mediando"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC abaixo de 45 mil pelo terceiro dia e ETFs com cinco dias de saídas, sem acompanhar o rali das bolsas"
+      "porque": "BTC repica para 45,8 mil mas segue perto das mínimas de 3 meses e descolado do rali das bolsas"
     },
     {
       "chave": "g20-trump-xi",
       "tema": "Trégua comercial EUA-China",
       "vies": "bull",
       "peso": 1,
-      "porque": "Trégua segue de pé, mas o Congresso aprova veto a carros chineses e vota controles de chips na segunda (21/12); trégua vence em 10/01",
+      "porque": "Trégua segue de pé até 10/01, mas o Congresso endurece com a China em carros e chips",
       "revisao": "2027-01-10"
     }
   ],
