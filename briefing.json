@@ -1,86 +1,74 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-17T23:42:46Z",
-  "data": "2026-12-17",
-  "janela": "noite",
+  "gerado_em": "2026-12-18T10:43:24Z",
+  "data": "2026-12-18",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Hammack (Fed de Cleveland) espera que o comitê precise subir os juros mais algumas vezes em 2027; FedWatch vai a 85% de alta em janeiro (de 80%)",
+      "texto": "Na coletiva, Ueda não deu ritmo nem data para a próxima alta: decide reunião a reunião, com as negociações salariais da primavera e o câmbio como peças-chave",
       "categoria": "bc",
-      "fonte": "TheStreet",
-      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
+      "fonte": "Babypips",
+      "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
     },
     {
-      "texto": "Pedidos de seguro-desemprego caem a 181 mil (consenso 195 mil), menor nível desde 1969, com seis estados estimados após ciberataques; preços de importação +0,8% contra queda esperada",
-      "categoria": "macro",
-      "fonte": "TheStreet",
-      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
-    },
-    {
-      "texto": "BCE sobe 25 pb e leva a taxa de depósito a 2,75% (3ª alta do ano); Lagarde não se compromete com nova alta e projeção de inflação de 2027 sobe para 3,1% (era 2,5%)",
-      "categoria": "bc",
-      "fonte": "Eastern Herald (Reuters)",
-      "url": "https://easternherald.com/2026/12/17/ecb-rate-hike-2-75-lagarde-no-commitment-next-move/"
-    },
-    {
-      "texto": "CPI núcleo do Japão em novembro sobe 2,6% a/a, em linha com o consenso (anterior 2,2%); divulgado hoje às 20h30 de Brasília",
-      "categoria": "macro",
-      "fonte": "ChainCatcher",
-      "url": "https://www.chaincatcher.com/en/article/2313885"
-    },
-    {
-      "texto": "BoJ deve subir o juro de 1,25% para 1,50%; decisão sem hora fixa, entre ~23h30 de hoje e 00h30 de 18/12 em Brasília (meio-dia em Tóquio); coletiva de Ueda às 03h30 de Brasília",
+      "texto": "Hoje (18/12) vence o maior volume de opções já registrado nos EUA (~US$ 7,6 tri, segundo o Citi); Morgan Stanley vê gamma de opções no nível mais negativo desde 2010",
       "categoria": "agenda",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/"
+      "fonte": "Investing.com (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
     },
     {
-      "texto": "Sexta (18/12) tem o maior vencimento de opções já registrado nos EUA (~US$ 7,6 tri nocional, segundo o Citi) e o sentimento final de Michigan (consenso 55,7)",
+      "texto": "Agenda de hoje (18/12): sentimento final de Michigan às 12h de Brasília (10h em NY) e fala de Bowman (Fed) às 13h de Brasília; PCE e PIB do 3º tri saem em 23/12",
       "categoria": "agenda",
-      "fonte": "TheStreet",
-      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
     },
     {
-      "texto": "No Senado, Lutnick disse que Huang deve ser investigado, mas não o vê como risco à segurança nacional; Câmara vota projetos de controle de exportação na segunda (21/12)",
+      "texto": "Lutnick disse no Senado que a Nvidia pode levar multas pesadas se não checou direito seus clientes; ação caiu mais de 2% no after de 17/12",
       "categoria": "semis",
-      "fonte": "TheStreet",
-      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
+      "fonte": "Investing.com (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+    },
+    {
+      "texto": "ETFs de bitcoin tiveram saída de US$ 282 mi na quarta (16/12), quinto dia seguido de resgates",
+      "categoria": "cripto",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
+    },
+    {
+      "texto": "Congresso dos EUA aprova proibição de carros chineses por 15 anos; projeto vai à sanção de Trump",
+      "categoria": "geopolitica",
+      "fonte": "Saxo",
+      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street fecha 17/12 em forte alta: S&P 500 +3,19% (7.196,60), Nasdaq +4,14% (24.420,18) e Dow +2,21%; VIX −14,26% (20,38)",
-      "categoria": "mercados",
-      "fonte": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
-    },
-    {
-      "texto": "SOX +8,65% (10.180), maior alta em dois dias (~15%) desde 2002; Nvidia +11,75%, AMD +11,6% e Broadcom +7,9%, com a audiência de Lutnick vista como fim de incerteza",
-      "categoria": "semis",
-      "fonte": "TheStreet",
-      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
-    },
-    {
-      "texto": "Micron supera: receita US$ 63,61 bi (consenso 62,16 bi), LPA aj. US$ 39,93 e guia de US$ 68 bi; ação cai ~4% a 6% no after; NQ −0,81% (27.444,5) na sessão noturna",
-      "categoria": "semis",
-      "fonte": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
-    },
-    {
-      "texto": "Treasuries sobem: 2 anos +11 pb (4,82%) e 10 anos +9 pb (4,99%); WTI +3,8% (US$ 80,91) com ataques do Irã a petroleiros; dólar (DXY) −0,5%; ouro +2,6%",
-      "categoria": "mercados",
-      "fonte": "TheStreet",
-      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
-    },
-    {
-      "texto": "BoE surpreende e mantém o juro em 4% por 5 a 4 (mercado via ~80% de alta), mas diz que alta em fevereiro é possível; libra chegou a cair 0,3%",
+      "texto": "BoJ sobe o juro de 1,25% para 1,50%, maior nível desde 1995, por 7 a 2 (Asada e Sato queriam manter); iene chegou a subir 0,4% e devolveu parte",
       "categoria": "bc",
-      "fonte": "Bloomberg (Yahoo Finance)",
-      "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-holds-rates-says-120851493.html"
+      "fonte": "Babypips",
+      "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
     },
     {
-      "texto": "BTC perpétuo a 44.617,5 (+1,68% em 24 h); DVOL a 68,42 (−7,52%), abaixo de 70",
+      "texto": "Micron cai ~6% no pré-mercado com guia de ~US$ 68 bi para o 2º tri, abaixo das estimativas acima de US$ 70 bi; NQ −0,53% (27.522) e ES −0,25% (7.242,5) na sessão de 18/12",
+      "categoria": "semis",
+      "fonte": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-tumbling-today-93CH-5094493"
+    },
+    {
+      "texto": "Ásia sobe atrás do rali de chips em NY: Nikkei +1,2% (60.482) em 18/12; KOSPI fica estável (−0,06%, 5.150)",
+      "categoria": "mercados",
+      "fonte": "AP",
+      "url": "https://www.clickorlando.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/"
+    },
+    {
+      "texto": "Petróleo devolve um pouco (Brent −0,65%, US$ 89,08; WTI −0,59%, US$ 81,03), mas caminha para alta de ~5,5% na semana com os ataques do Irã a petroleiros",
+      "categoria": "mercados",
+      "fonte": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+    },
+    {
+      "texto": "BTC perpétuo a 44.367 (−2,44% em 24 h); DVOL a 66,62 (+3,43%), abaixo de 70; VIX a 20,85 (+2,31%)",
       "categoria": "marco_preco",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -91,43 +79,35 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Hammack vê mais altas em 2027, FedWatch sobe a 85% para janeiro e yields de 2 e 10 anos avançam ~10 pb"
+      "porque": "Fed sinaliza mais altas em 2027, 10 anos perto de 5% e BoJ e BCE também apertando; Bowman fala hoje"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Chips e financiamento de IA",
       "vies": "bull",
-      "peso": 2,
-      "porque": "SOX tem a maior alta em dois dias desde 2002 e Micron bate e eleva o guia, mas a queda da ação no after pesa nos futuros"
-    },
-    {
-      "chave": "decisoes-bcs-17-18-12",
-      "tema": "BoE, BCE e BoJ em 17 e 18/12",
-      "vies": "neutro",
-      "peso": 2,
-      "porque": "BoE manteve e BCE subiu como esperado; falta o BoJ na madrugada: alta com sinal de mais aperto → bear, tom cauteloso → bull",
-      "revisao": "2026-12-18"
+      "peso": 1,
+      "porque": "SOX vem da maior alta em dois dias desde 2002, mas o guia da Micron e o risco de multa à Nvidia devolvem parte nos futuros"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Recorde de petroleiros atacados no Golfo em 24 h e WTI +3,8%, pressionando inflação e juros"
+      "porque": "Ataques recordes a petroleiros deixam o Brent perto de US$ 89 e a caminho de +5,5% na semana, pressionando inflação e juros"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC segue perto de 44,6 mil sem acompanhar o rali das bolsas, apesar de o DVOL seguir abaixo de 70"
+      "porque": "BTC abaixo de 45 mil pelo terceiro dia e ETFs com cinco dias de saídas, sem acompanhar o rali das bolsas"
     },
     {
       "chave": "g20-trump-xi",
       "tema": "Trégua comercial EUA-China",
       "vies": "bull",
       "peso": 1,
-      "porque": "Audiência de Lutnick tirou incerteza das exportações de chips, mas a Câmara vota controles na segunda e a trégua vence em 10/01",
+      "porque": "Trégua segue de pé, mas o Congresso aprova veto a carros chineses e vota controles de chips na segunda (21/12); trégua vence em 10/01",
       "revisao": "2027-01-10"
     }
   ],
