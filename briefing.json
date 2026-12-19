@@ -1,65 +1,53 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-18T23:43:46Z",
-  "data": "2026-12-18",
-  "janela": "noite",
-  "modo": "util",
+  "gerado_em": "2026-12-19T10:42:52Z",
+  "data": "2026-12-19",
+  "janela": "manha",
+  "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "Michigan final de dezembro sobe a 56,4, acima do consenso de 55,7; expectativa de inflação em 1 ano cai a 3,5% (menor desde fevereiro) e em 5 anos a 3,2%",
-      "categoria": "macro",
-      "fonte": "Vista Partners",
-      "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p"
+      "texto": "ETFs à vista de BTC nos EUA têm entrada líquida de US$ 12,55 mi na sexta (18/12), encerrando seis dias seguidos de saídas; na semana, saída de cerca de US$ 902 mi",
+      "categoria": "cripto",
+      "fonte": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
     },
     {
-      "texto": "Fed sob Warsh estuda reformular o gráfico de pontos; Bowman chamou as projeções de \"distração\" e grupos de trabalho apresentam propostas na reunião de janeiro",
-      "categoria": "bc",
-      "fonte": "Vista Partners",
-      "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p"
+      "texto": "Binance restringe transferências com 16 provedores financeiros e cripto, incluindo a operadora da KuCoin Global, após o novo pacote de sanções da UE à Rússia; clientes têm até 07/01",
+      "categoria": "cripto",
+      "fonte": "Investing.com",
+      "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5045220"
     },
     {
-      "texto": "Guarda Revolucionária anuncia \"nova fase\" de controle do tráfego em Hormuz e vigilância maior sobre transferências de petróleo navio a navio, após seis avisos de ataque da UKMTO em dois dias",
-      "categoria": "geopolitica",
-      "fonte": "Euronews",
-      "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
-    },
-    {
-      "texto": "Catar diz seguir mediando entre EUA e Irã e pede contenção máxima; Araghchi afirma que qualquer acordo precisa garantir os interesses do Irã",
+      "texto": "Trump diz precisar que o Congresso aprove a lei de defesa para concluir a guerra contra o Irã; Teerã acusa os EUA de armar dissidentes",
       "categoria": "geopolitica",
       "fonte": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says"
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
     },
     {
-      "texto": "Equipe da SEC disse que alguns pools de empréstimo DeFi permissionless não precisam de registro; ether subiu 5,6% em 17/12 com a notícia",
-      "categoria": "cripto",
-      "fonte": "Capital Street FX",
-      "url": "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-18-dec-2026/"
+      "texto": "Vencimento de opções de BTC, concentrado na Deribit, na sexta (25/12)",
+      "categoria": "agenda",
+      "fonte": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street fecha 18/12 em alta no vencimento recorde de opções: Nasdaq +1,92% (24.888,18), S&P 500 +1,46% (7.301,33), Dow +1,23%; NQ +1,66% (28.126) e ES +1,55% (7.373)",
-      "categoria": "mercados",
-      "fonte": "Vista Partners",
-      "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p"
-    },
-    {
-      "texto": "Micron fecha em queda de ~6,2% após guia fraco e Nvidia sobe ~2,5%; SOX estável (+0,14%, 10.194) depois de +15,2% nas duas sessões anteriores",
-      "categoria": "semis",
-      "fonte": "Alain Guillot",
-      "url": "https://alainguillot.com/stock-market-recap-u-s-and-canada-december-18-2026"
-    },
-    {
-      "texto": "Nasdaq sobe 5,5% na semana com a volta do apetite por IA; VIX cai 14,67% para 17,39, menor fechamento desde 4/11",
-      "categoria": "mercados",
-      "fonte": "Alain Guillot",
-      "url": "https://alainguillot.com/stock-market-recap-u-s-and-canada-december-18-2026"
-    },
-    {
-      "texto": "BTC volta acima de 45 mil após mínima de 43.849 na sexta, com liquidações de US$ 503 mi em 24 h; perpétuo a 45.839,5 (+2,92% em 24 h), DVOL 65,37",
+      "texto": "BTC sobe da mínima de 43,8 mil na sexta para acima de 47 mil com liquidações de US$ 504 mi em 24 h (US$ 349 mi em vendidos); perpétuo a 47.040 (+6,02% em 24 h), DVOL 66,62",
       "categoria": "cripto",
-      "fonte": "Bitcoin.com",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/"
+      "fonte": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+    },
+    {
+      "texto": "Ether lidera a alta das altcoins: +9,68% a US$ 1.567,81; SOL +7,94% e DOGE +8,43%",
+      "categoria": "cripto",
+      "fonte": "Investing.com",
+      "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5045220"
+    },
+    {
+      "texto": "Índice Fear & Greed de cripto sobe a 12 no sábado, depois de 14 dias com leituras de um dígito",
+      "categoria": "cripto",
+      "fonte": "GNcrypto",
+      "url": "https://www.gncrypto.news/news/bitcoin-tops-47000-as-extreme-fear-streak-ends/"
     }
   ],
   "pontos_sugeridos": [
@@ -68,28 +56,28 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Treasury de 10 anos segue perto de 5% (4,98%) e BoJ também aperta, embora a expectativa de inflação do consumidor tenha cedido"
+      "porque": "Sem novidade no fim de semana; Treasury de 10 anos perto de 5% e BoJ apertando mantêm a pressão de juros"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Chips e financiamento de IA",
       "vies": "bull",
       "peso": 2,
-      "porque": "Apetite por IA leva o Nasdaq a +5,5% na semana; SOX segura o rali apesar da queda da Micron"
+      "porque": "Apetite por IA levou o Nasdaq a +5,5% na semana; SOX segurou o rali apesar da queda da Micron"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Ataques a petroleiros e a nova fase de controle anunciada pela Guarda Revolucionária mantêm o risco de petróleo e inflação; Catar segue mediando"
+      "porque": "Trump fala em concluir a guerra e o Irã acusa os EUA de armar dissidentes; risco de petróleo segue vivo na reabertura de domingo"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC repica para 45,8 mil mas segue perto das mínimas de 3 meses e descolado do rali das bolsas"
+      "porque": "Repique de 6% puxado por liquidação de vendidos, mas BTC segue perto das mínimas de 3 meses e ETFs perderam ~902 mi na semana"
     },
     {
       "chave": "g20-trump-xi",
