@@ -1,53 +1,35 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-19T10:42:52Z",
+  "gerado_em": "2026-12-19T23:42:27Z",
   "data": "2026-12-19",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "ETFs à vista de BTC nos EUA têm entrada líquida de US$ 12,55 mi na sexta (18/12), encerrando seis dias seguidos de saídas; na semana, saída de cerca de US$ 902 mi",
-      "categoria": "cripto",
-      "fonte": "CryptoTicker",
-      "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
-    },
-    {
-      "texto": "Binance restringe transferências com 16 provedores financeiros e cripto, incluindo a operadora da KuCoin Global, após o novo pacote de sanções da UE à Rússia; clientes têm até 07/01",
-      "categoria": "cripto",
-      "fonte": "Investing.com",
-      "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5045220"
-    },
-    {
-      "texto": "Trump diz precisar que o Congresso aprove a lei de defesa para concluir a guerra contra o Irã; Teerã acusa os EUA de armar dissidentes",
+      "texto": "Houthis declaram todos os portos sauditas do Mar Vermelho como alvos, em retaliação ao ataque da coalizão liderada pela Arábia Saudita ao porto de Ras Isa, no Iêmen, neste sábado (19/12)",
       "categoria": "geopolitica",
       "fonte": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
     },
     {
-      "texto": "Vencimento de opções de BTC, concentrado na Deribit, na sexta (25/12)",
-      "categoria": "agenda",
-      "fonte": "CryptoTicker",
-      "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+      "texto": "Entradas de BTC em corretoras somam média de 60.574 BTC/dia em dezembro, alta de 68,5% sobre novembro (CryptoQuant)",
+      "categoria": "cripto",
+      "fonte": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+    },
+    {
+      "texto": "Morgan Stanley compra 57 BTC via seu ETF à vista (MSBT) e chega a 11.709 BTC, cerca de US$ 549 mi, segundo a Arkham",
+      "categoria": "cripto",
+      "fonte": "CoinTurk",
+      "url": "https://en.coin-turk.com/morgan-stanley-adds-57-btc-to-holdings-bitcoin-etf-flows-turn-positive/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC sobe da mínima de 43,8 mil na sexta para acima de 47 mil com liquidações de US$ 504 mi em 24 h (US$ 349 mi em vendidos); perpétuo a 47.040 (+6,02% em 24 h), DVOL 66,62",
+      "texto": "BTC segura o repique do sábado: subiu 7,4% em 24 h a 47.322 de manhã, com US$ 313 mi em vendidos liquidados, e o perpétuo está a 47.081 (+2,7% em 24 h); DVOL 67,03",
       "categoria": "cripto",
-      "fonte": "CryptoTicker",
-      "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
-    },
-    {
-      "texto": "Ether lidera a alta das altcoins: +9,68% a US$ 1.567,81; SOL +7,94% e DOGE +8,43%",
-      "categoria": "cripto",
-      "fonte": "Investing.com",
-      "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5045220"
-    },
-    {
-      "texto": "Índice Fear & Greed de cripto sobe a 12 no sábado, depois de 14 dias com leituras de um dígito",
-      "categoria": "cripto",
-      "fonte": "GNcrypto",
-      "url": "https://www.gncrypto.news/news/bitcoin-tops-47000-as-extreme-fear-streak-ends/"
+      "fonte": "Bitcoin.com News",
+      "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
     }
   ],
   "pontos_sugeridos": [
@@ -56,28 +38,28 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Sem novidade no fim de semana; Treasury de 10 anos perto de 5% e BoJ apertando mantêm a pressão de juros"
+      "porque": "Sem novidade no fim de semana; Fed em 4%-4,25% após alta de dezembro e BoJ a 1,5% mantêm a pressão de juros"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Chips e financiamento de IA",
       "vies": "bull",
       "peso": 2,
-      "porque": "Apetite por IA levou o Nasdaq a +5,5% na semana; SOX segurou o rali apesar da queda da Micron"
+      "porque": "Apetite por IA levou o Nasdaq a +5,5% na semana; NQ fechou sexta em +1,63% e SOX segurou o rali apesar da Micron"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Trump fala em concluir a guerra e o Irã acusa os EUA de armar dissidentes; risco de petróleo segue vivo na reabertura de domingo"
+      "porque": "Houthis ameaçam portos sauditas do Mar Vermelho após ataque a Ras Isa; risco de petróleo segue vivo na reabertura de domingo"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "Repique de 6% puxado por liquidação de vendidos, mas BTC segue perto das mínimas de 3 meses e ETFs perderam ~902 mi na semana"
+      "porque": "Repique puxado por liquidação de vendidos, com entradas em corretoras elevadas e BTC ainda perto das mínimas de 3 meses"
     },
     {
       "chave": "g20-trump-xi",
