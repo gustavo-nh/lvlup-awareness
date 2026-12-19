@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-19T11:50:43Z",
-  "gerado_em_brt": "2026-12-19 08:50",
+  "gerado_em": "2026-12-19T16:53:37Z",
+  "gerado_em_brt": "2026-12-19 13:53",
   "marcos_meses": 3,
   "ativos": {
     "NQ": {
@@ -53,7 +53,7 @@
       "ultimo": 10194.412,
       "hora_ultimo": "2026-12-18T22:15:59Z",
       "sessao": "2026-12-18",
-      "fechamento_anterior": 10180.034,
+      "fechamento_anterior": 10180.0,
       "variacao_dia_pct": 0.14,
       "max_3m": 13349.9599609375,
       "min_3m": 8129.240234375,
@@ -111,10 +111,10 @@
     "BTC": {
       "fonte": "deribit",
       "simbolo": "BTC-PERPETUAL",
-      "ultimo": 47221.0,
-      "hora_ultimo": "2026-12-19T11:50:44Z",
+      "ultimo": 47197.5,
+      "hora_ultimo": "2026-12-19T16:53:39Z",
       "sessao": "2026-12-19",
-      "variacao_24h_pct": 6.15,
+      "variacao_24h_pct": 3.54,
       "max_3m": 87504.5,
       "min_3m": 40500.0,
       "ath": 126307.0,
@@ -126,10 +126,10 @@
     "DVOL": {
       "fonte": "deribit",
       "simbolo": "BTC-DVOL",
-      "ultimo": 67.73,
-      "hora_ultimo": "2026-12-19T11:00:00Z",
+      "ultimo": 66.42,
+      "hora_ultimo": "2026-12-19T16:00:00Z",
       "sessao": "2026-12-19",
-      "variacao_24h_pct": 1.15,
+      "variacao_24h_pct": -0.63,
       "desatualizado": false,
       "erro": null
     }
