@@ -1,53 +1,70 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-20T10:42:38Z",
+  "gerado_em": "2026-12-20T23:49:06Z",
   "data": "2026-12-20",
-  "janela": "manha",
-  "modo": "fim_de_semana",
+  "janela": "noite",
+  "modo": "domingo_noite",
   "fatos_relevantes": [
     {
-      "texto": "Rubio diz que os EUA não estão mais perto de encerrar a guerra com o Irã, mas que o fluxo de petróleo em Hormuz já voltou a cerca de 80%",
-      "categoria": "geopolitica",
-      "fonte": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+      "texto": "Senado aprovou por unanimidade o pacote de controle de exportação de chips (S. 6088, com Chip Security e MATCH Act, que mira fornecedores como a ASML); Câmara deve votar na segunda (21/12)",
+      "categoria": "semis",
+      "fonte": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling"
     },
     {
-      "texto": "Forças iranianas relatam quatro petroleiros atingidos por minas e em chamas em Hormuz; comandante militar do Irã alerta para risco maior às tropas dos EUA se a guerra for retomada",
-      "categoria": "geopolitica",
-      "fonte": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+      "texto": "Anthropic entra no Nasdaq-100 antes da abertura de segunda (21/12); estimativa de compra passiva por rebalanceamento acima de US$ 10 bi",
+      "categoria": "mercados",
+      "fonte": "PreMarketDaily",
+      "url": "https://premarketdaily.com/2026/12/20/can-november-pce-settle-the-inflation-debate-after-the-feds-rate-hike/"
     },
     {
-      "texto": "ETFs de BTC à vista nos EUA tiveram saída líquida de cerca de US$ 902 mi na semana; sexta (18/12) teve entrada de US$ 12,6 mi, encerrando seis sessões de resgates (Farside)",
-      "categoria": "cripto",
-      "fonte": "FinanceFeeds",
-      "url": "https://financefeeds.com/bitcoin-price-at-46461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13/"
+      "texto": "Treasury de 10 anos fechou a semana em 4,98% (+10 bp) e o de 2 anos em 4,81%, mesmo com o rali das bolsas",
+      "categoria": "mercados",
+      "fonte": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-december-20-2026"
     },
     {
-      "texto": "Índice Fear & Greed de cripto em 13/100 neste domingo, há 38 dias seguidos em medo extremo (Alternative.me)",
-      "categoria": "cripto",
-      "fonte": "FinanceFeeds",
-      "url": "https://financefeeds.com/bitcoin-price-at-46461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13/"
+      "texto": "Quarta (23/12) às 10h30 de Brasília (08h30 em Nova York): PCE de novembro, PIB do 3º tri (final) e bens duráveis; consenso de núcleo do PCE +0,2% m/m e PIB 4,3% anualizado",
+      "categoria": "agenda",
+      "fonte": "Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
     },
     {
-      "texto": "Mercado precifica cerca de 80% de chance de nova alta de 0,25 p.p. do Fed em 27/01, após Waller sinalizar altas seguidas em dezembro e janeiro",
-      "categoria": "bc",
+      "texto": "Terça (22/12): confiança do consumidor e Fed de Richmond às 12h de Brasília (10h em Nova York); Paychex divulga balanço antes da abertura",
+      "categoria": "agenda",
+      "fonte": "Investrade",
+      "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+    },
+    {
+      "texto": "Quinta (24/12): seguro-desemprego às 10h30 de Brasília; bolsas de NY fecham às 15h de Brasília (13h em Nova York); sexta (25/12) mercados dos EUA fechados",
+      "categoria": "agenda",
+      "fonte": "Investrade",
+      "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+    },
+    {
+      "texto": "China divulga a LPR de dezembro na segunda (21/12), com manutenção esperada em 3,00% (1 ano) e 3,50% (5 anos)",
+      "categoria": "agenda",
       "fonte": "Newsquawk",
       "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     },
     {
-      "texto": "Semana curta nos EUA: PCE de novembro e PIB do 3º tri (final) na quarta (23/12) às 10h30 de Brasília (08h30 em Nova York); núcleo do PCE esperado em 3,3% em 12 meses; bolsa fechada no Natal (25/12)",
+      "texto": "Japão: CPI de Tóquio de dezembro e fala de Ueda na quinta (24/12, horário local), após a alta do BoJ para 1,50% em 18/12; núcleo esperado em 3,2%",
       "categoria": "agenda",
-      "fonte": "Reuters (via Kitco)",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+      "fonte": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC devolve parte do repique de sábado: perpétuo a 46.340 (−1,4% em 24 h) neste domingo de manhã, cerca de 9% acima da mínima de quarta (42.450); DVOL em 68,6",
+      "texto": "Nasdaq subiu 5,51% e S&P 500 3,33% na semana passada; futuros reabriram neste domingo em leve alta (NQ +0,21%, ES +0,11%)",
+      "categoria": "mercados",
+      "fonte": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-december-20-2026"
+    },
+    {
+      "texto": "BTC segue fraco no domingo à noite: perpétuo a 46.261 (−1,76% em 24 h); DVOL subiu para 69,9, logo abaixo de 70",
       "categoria": "cripto",
-      "fonte": "FinanceFeeds",
-      "url": "https://financefeeds.com/bitcoin-price-at-46461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13/"
+      "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
   "pontos_sugeridos": [
@@ -56,14 +73,14 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Fed em 4%-4,25% e cerca de 80% de chance precificada de nova alta em 27/01; BoJ a 1,5% reforça a pressão de juros"
+      "porque": "Cerca de 80% de chance precificada de nova alta em 27/01; Treasury de 10 anos perto de 5% pressiona múltiplos"
     },
     {
       "chave": "pce-23-12",
       "tema": "PCE de novembro em 23/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Principal dado da semana curta; núcleo acima de 3,3% reforça alta em janeiro → bear; abaixo → bull",
+      "porque": "Principal dado da semana curta; núcleo de 0,3% m/m ou mais reforça alta em janeiro → bear; 0,2% ou menos → bull",
       "revisao": "2026-12-23"
     },
     {
@@ -71,31 +88,31 @@
       "tema": "Chips e financiamento de IA",
       "vies": "bull",
       "peso": 2,
-      "porque": "Apetite por IA sustentou o rali da semana passada; NQ fechou sexta em +1,63%, sem notícia nova no fim de semana"
+      "porque": "Apetite por IA puxou Nasdaq +5,5% na semana; entrada da Anthropic no Nasdaq-100 na segunda traz fluxo passivo"
+    },
+    {
+      "chave": "controle-exportacao-chips",
+      "tema": "Controle de exportação de chips",
+      "vies": "bear",
+      "peso": 1,
+      "porque": "Pacote aprovado no Senado endurece vendas de chips e equipamentos para a China (Nvidia, ASML); Câmara vota na segunda",
+      "revisao": "2026-12-21"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Guerra sem fim à vista e petroleiros atingidos por minas, embora o fluxo em Hormuz tenha voltado a cerca de 80%"
+      "porque": "Guerra sem fim à vista e ataques a petroleiros seguem, embora o fluxo em Hormuz esteja perto de 80% do normal"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC devolve o repique de sábado com saídas semanais de ETFs e sentimento em medo extremo"
-    },
-    {
-      "chave": "g20-trump-xi",
-      "tema": "Trégua comercial EUA-China",
-      "vies": "bull",
-      "peso": 1,
-      "porque": "Trégua segue de pé até 10/01, sem novidade no fim de semana",
-      "revisao": "2027-01-10"
+      "porque": "BTC devolve o repique de sábado e DVOL encosta em 70, com sentimento em medo extremo"
     }
   ],
-  "nota_sugerida": -1,
+  "nota_sugerida": -2,
   "escala_nota": 7
 }
