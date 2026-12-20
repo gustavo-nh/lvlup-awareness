@@ -1,16 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "DVOL|acima|acima|2026-12-10": {
-      "em": "2026-12-10T06:43:16Z",
-      "status": "enviado",
-      "texto": "⚠️ DVOL em 72,13 (gatilho: acima de 70,0)"
-    },
-    "noticia|2026-10-29-hack-binance": {
-      "em": "2026-12-10T06:43:19Z",
-      "status": "expirado",
-      "texto": "Hack de cerca de US$ 6,3 bi na Binance"
-    },
     "SOX|variacao_dia_pct|queda|2026-12-10": {
       "em": "2026-12-10T23:41:09Z",
       "status": "enviado",
@@ -100,6 +90,11 @@
       "em": "2026-12-17T22:19:26Z",
       "status": "enviado",
       "texto": "Ira atinge recorde de petroleiros atacados no Golfo em 24h"
+    },
+    "noticia|2026-10-29-hack-binance": {
+      "em": "2026-12-20T10:41:05Z",
+      "status": "expirado",
+      "texto": "Hack de cerca de US$ 6,3 bi na Binance"
     }
   },
   "ultima_config_valida": {
