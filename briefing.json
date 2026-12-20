@@ -1,35 +1,53 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-19T23:42:27Z",
-  "data": "2026-12-19",
-  "janela": "noite",
+  "gerado_em": "2026-12-20T10:42:38Z",
+  "data": "2026-12-20",
+  "janela": "manha",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "Houthis declaram todos os portos sauditas do Mar Vermelho como alvos, em retaliação ao ataque da coalizão liderada pela Arábia Saudita ao porto de Ras Isa, no Iêmen, neste sábado (19/12)",
+      "texto": "Rubio diz que os EUA não estão mais perto de encerrar a guerra com o Irã, mas que o fluxo de petróleo em Hormuz já voltou a cerca de 80%",
       "categoria": "geopolitica",
       "fonte": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
     },
     {
-      "texto": "Entradas de BTC em corretoras somam média de 60.574 BTC/dia em dezembro, alta de 68,5% sobre novembro (CryptoQuant)",
-      "categoria": "cripto",
-      "fonte": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+      "texto": "Forças iranianas relatam quatro petroleiros atingidos por minas e em chamas em Hormuz; comandante militar do Irã alerta para risco maior às tropas dos EUA se a guerra for retomada",
+      "categoria": "geopolitica",
+      "fonte": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
     },
     {
-      "texto": "Morgan Stanley compra 57 BTC via seu ETF à vista (MSBT) e chega a 11.709 BTC, cerca de US$ 549 mi, segundo a Arkham",
+      "texto": "ETFs de BTC à vista nos EUA tiveram saída líquida de cerca de US$ 902 mi na semana; sexta (18/12) teve entrada de US$ 12,6 mi, encerrando seis sessões de resgates (Farside)",
       "categoria": "cripto",
-      "fonte": "CoinTurk",
-      "url": "https://en.coin-turk.com/morgan-stanley-adds-57-btc-to-holdings-bitcoin-etf-flows-turn-positive/"
+      "fonte": "FinanceFeeds",
+      "url": "https://financefeeds.com/bitcoin-price-at-46461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13/"
+    },
+    {
+      "texto": "Índice Fear & Greed de cripto em 13/100 neste domingo, há 38 dias seguidos em medo extremo (Alternative.me)",
+      "categoria": "cripto",
+      "fonte": "FinanceFeeds",
+      "url": "https://financefeeds.com/bitcoin-price-at-46461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13/"
+    },
+    {
+      "texto": "Mercado precifica cerca de 80% de chance de nova alta de 0,25 p.p. do Fed em 27/01, após Waller sinalizar altas seguidas em dezembro e janeiro",
+      "categoria": "bc",
+      "fonte": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    },
+    {
+      "texto": "Semana curta nos EUA: PCE de novembro e PIB do 3º tri (final) na quarta (23/12) às 10h30 de Brasília (08h30 em Nova York); núcleo do PCE esperado em 3,3% em 12 meses; bolsa fechada no Natal (25/12)",
+      "categoria": "agenda",
+      "fonte": "Reuters (via Kitco)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC segura o repique do sábado: subiu 7,4% em 24 h a 47.322 de manhã, com US$ 313 mi em vendidos liquidados, e o perpétuo está a 47.081 (+2,7% em 24 h); DVOL 67,03",
+      "texto": "BTC devolve parte do repique de sábado: perpétuo a 46.340 (−1,4% em 24 h) neste domingo de manhã, cerca de 9% acima da mínima de quarta (42.450); DVOL em 68,6",
       "categoria": "cripto",
-      "fonte": "Bitcoin.com News",
-      "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+      "fonte": "FinanceFeeds",
+      "url": "https://financefeeds.com/bitcoin-price-at-46461-holds-most-of-weekend-jump-as-fear-and-greed-index-hits-13/"
     }
   ],
   "pontos_sugeridos": [
@@ -38,35 +56,43 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Sem novidade no fim de semana; Fed em 4%-4,25% após alta de dezembro e BoJ a 1,5% mantêm a pressão de juros"
+      "porque": "Fed em 4%-4,25% e cerca de 80% de chance precificada de nova alta em 27/01; BoJ a 1,5% reforça a pressão de juros"
+    },
+    {
+      "chave": "pce-23-12",
+      "tema": "PCE de novembro em 23/12",
+      "vies": "neutro",
+      "peso": 2,
+      "porque": "Principal dado da semana curta; núcleo acima de 3,3% reforça alta em janeiro → bear; abaixo → bull",
+      "revisao": "2026-12-23"
     },
     {
       "chave": "pressao-chips-ia",
       "tema": "Chips e financiamento de IA",
       "vies": "bull",
       "peso": 2,
-      "porque": "Apetite por IA levou o Nasdaq a +5,5% na semana; NQ fechou sexta em +1,63% e SOX segurou o rali apesar da Micron"
+      "porque": "Apetite por IA sustentou o rali da semana passada; NQ fechou sexta em +1,63%, sem notícia nova no fim de semana"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Houthis ameaçam portos sauditas do Mar Vermelho após ataque a Ras Isa; risco de petróleo segue vivo na reabertura de domingo"
+      "porque": "Guerra sem fim à vista e petroleiros atingidos por minas, embora o fluxo em Hormuz tenha voltado a cerca de 80%"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "Repique puxado por liquidação de vendidos, com entradas em corretoras elevadas e BTC ainda perto das mínimas de 3 meses"
+      "porque": "BTC devolve o repique de sábado com saídas semanais de ETFs e sentimento em medo extremo"
     },
     {
       "chave": "g20-trump-xi",
       "tema": "Trégua comercial EUA-China",
       "vies": "bull",
       "peso": 1,
-      "porque": "Trégua segue de pé até 10/01, mas o Congresso endurece com a China em carros e chips",
+      "porque": "Trégua segue de pé até 10/01, sem novidade no fim de semana",
       "revisao": "2027-01-10"
     }
   ],
