@@ -1,26 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "SOX|variacao_dia_pct|queda|2026-12-10": {
-      "em": "2026-12-10T23:41:09Z",
-      "status": "enviado",
-      "texto": "🔴 SOX −4,7% no dia (gatilho: queda > 4,0%) · 8.794,94"
-    },
-    "BTC|variacao_24h_pct|queda|2026-12-10": {
-      "em": "2026-12-10T23:41:09Z",
-      "status": "enviado",
-      "texto": "🔴 BTC −7,0% em 24 h (gatilho: queda > 7,0%) · 47.058,00"
-    },
-    "VIX|acima|acima|2026-12-10": {
-      "em": "2026-12-10T23:41:09Z",
-      "status": "enviado",
-      "texto": "⚠️ VIX em 26,23 (gatilho: acima de 25,0)"
-    },
-    "VIX|salto_dia_pct|salto|2026-12-10": {
-      "em": "2026-12-10T23:41:09Z",
-      "status": "enviado",
-      "texto": "⚠️ VIX +26,5% no dia (gatilho: salto > 20,0%) · 26,23"
-    },
     "KOSPI|variacao_dia_pct|queda|2026-12-11": {
       "em": "2026-12-11T10:41:02Z",
       "status": "enviado",
