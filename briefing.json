@@ -1,68 +1,79 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-20T23:49:06Z",
-  "data": "2026-12-20",
-  "janela": "noite",
-  "modo": "domingo_noite",
+  "gerado_em": "2026-12-21T10:48:52Z",
+  "data": "2026-12-21",
+  "janela": "manha",
+  "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Senado aprovou por unanimidade o pacote de controle de exportação de chips (S. 6088, com Chip Security e MATCH Act, que mira fornecedores como a ASML); Câmara deve votar na segunda (21/12)",
+      "texto": "Pacote de controle de exportação de chips aprovado pelo Senado no domingo é apresentado hoje (21/12) na Câmara; segundo a Stocktwits, a aprovação exigiria dois terços dos votos",
       "categoria": "semis",
-      "fonte": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling"
+      "fonte": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-s-nasdaq-100-entry-new-ai-export-legislation-in-focus-as-holidays-approach/cNdQbznRa3O"
     },
     {
-      "texto": "Anthropic entra no Nasdaq-100 antes da abertura de segunda (21/12); estimativa de compra passiva por rebalanceamento acima de US$ 10 bi",
+      "texto": "Anthropic entra hoje no Nasdaq-100; JPMorgan estima cerca de US$ 18,7 bi em compras passivas de ETFs e peso de ~2,4% no índice",
       "categoria": "mercados",
-      "fonte": "PreMarketDaily",
-      "url": "https://premarketdaily.com/2026/12/20/can-november-pce-settle-the-inflation-debate-after-the-feds-rate-hike/"
+      "fonte": "KuCoin News",
+      "url": "https://www.kucoin.com/news/flash/next-week-macro-outlook-pce-and-gdp-data-test-fed-s-january-hike-expectations-anthropic-joins-nasdaq-100"
     },
     {
-      "texto": "Treasury de 10 anos fechou a semana em 4,98% (+10 bp) e o de 2 anos em 4,81%, mesmo com o rali das bolsas",
+      "texto": "Rebalanceamento do Nasdaq-100 também inclui GM, Hilton, Kimberly-Clark e Medline e retira a CoreWeave; S&P 500 inclui Cheniere e Roivant, tudo antes da abertura de hoje",
       "categoria": "mercados",
-      "fonte": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-december-20-2026"
+      "fonte": "TradingKey",
+      "url": "https://tradingkey.com/analysis/stocks/us-stocks/262355375-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
     },
     {
-      "texto": "Quarta (23/12) às 10h30 de Brasília (08h30 em Nova York): PCE de novembro, PIB do 3º tri (final) e bens duráveis; consenso de núcleo do PCE +0,2% m/m e PIB 4,3% anualizado",
-      "categoria": "agenda",
-      "fonte": "Trading Economics",
-      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+      "texto": "Reportagem do FT de domingo citada pela Stocktwits: colapso estrutural em data center de US$ 45 bi em construção para a Anthropic",
+      "categoria": "semis",
+      "fonte": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-s-nasdaq-100-entry-new-ai-export-legislation-in-focus-as-holidays-approach/cNdQbznRa3O"
     },
     {
-      "texto": "Terça (22/12): confiança do consumidor e Fed de Richmond às 12h de Brasília (10h em Nova York); Paychex divulga balanço antes da abertura",
-      "categoria": "agenda",
-      "fonte": "Investrade",
-      "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+      "texto": "Trump disse que chips fabricados em Taiwan são feitos na China; chancelaria de Taiwan rebateu a declaração",
+      "categoria": "geopolitica",
+      "fonte": "AP",
+      "url": "https://www.click2houston.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
     },
     {
-      "texto": "Quinta (24/12): seguro-desemprego às 10h30 de Brasília; bolsas de NY fecham às 15h de Brasília (13h em Nova York); sexta (25/12) mercados dos EUA fechados",
-      "categoria": "agenda",
-      "fonte": "Investrade",
-      "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+      "texto": "PCE de novembro (quarta, 23/12): consenso de 3,7% a/a no índice cheio (de 3,8%) e 3,3% no núcleo; futuros de Fed funds precificam ~80% de chance de alta de 25 bp em janeiro",
+      "categoria": "macro",
+      "fonte": "KuCoin News",
+      "url": "https://www.kucoin.com/news/flash/next-week-macro-outlook-pce-and-gdp-data-test-fed-s-january-hike-expectations-anthropic-joins-nasdaq-100"
     },
     {
-      "texto": "China divulga a LPR de dezembro na segunda (21/12), com manutenção esperada em 3,00% (1 ano) e 3,50% (5 anos)",
+      "texto": "Hoje (21/12): índice de atividade do Fed de Chicago às 10h30 de Brasília (08h30 em Nova York); terça (22/12): confiança do consumidor do Conference Board às 12h de Brasília",
       "categoria": "agenda",
-      "fonte": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
-    },
-    {
-      "texto": "Japão: CPI de Tóquio de dezembro e fala de Ueda na quinta (24/12, horário local), após a alta do BoJ para 1,50% em 18/12; núcleo esperado em 3,2%",
-      "categoria": "agenda",
-      "fonte": "Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+      "fonte": "TradingKey",
+      "url": "https://tradingkey.com/analysis/stocks/us-stocks/262355375-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Nasdaq subiu 5,51% e S&P 500 3,33% na semana passada; futuros reabriram neste domingo em leve alta (NQ +0,21%, ES +0,11%)",
+      "texto": "KOSPI fechou em alta de 2,72% (5.290,34), maior fechamento desde 10/12, com exportações de chips +237,3% a/a nos 20 primeiros dias de dezembro; Samsung +4,21%",
       "categoria": "mercados",
-      "fonte": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-december-20-2026"
+      "fonte": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/kospi-jumps-nearly-3-as-sentiment-rises-with-robust-export-data/13033873"
     },
     {
-      "texto": "BTC segue fraco no domingo à noite: perpétuo a 46.261 (−1,76% em 24 h); DVOL subiu para 69,9, logo abaixo de 70",
+      "texto": "Nikkei fechou em alta de 1,58% (61.438,76), com SoftBank +6,88%",
+      "categoria": "mercados",
+      "fonte": "TradingKey",
+      "url": "https://www.tradingkey.com/analysis/stocks/more/262355994-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+    },
+    {
+      "texto": "Futuros americanos sobem na sessão de hoje (21/12): NQ 28.302 (+0,65%) e ES 7.405 (+0,45%)",
+      "categoria": "mercados",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "Petróleo em alta na Ásia: Brent +0,6% a US$ 90,52 e WTI +0,6% a US$ 81,20",
+      "categoria": "mercados",
+      "fonte": "AP",
+      "url": "https://www.click2houston.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/"
+    },
+    {
+      "texto": "BTC segue em queda: perpétuo a 45.178 (−2,51% em 24 h); DVOL em 68,7",
       "categoria": "cripto",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -73,14 +84,14 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Cerca de 80% de chance precificada de nova alta em 27/01; Treasury de 10 anos perto de 5% pressiona múltiplos"
+      "porque": "Cerca de 80% de chance precificada de alta de 25 bp em janeiro e ~58 bp de altas acumuladas até 2027"
     },
     {
       "chave": "pce-23-12",
       "tema": "PCE de novembro em 23/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Principal dado da semana curta; núcleo de 0,3% m/m ou mais reforça alta em janeiro → bear; 0,2% ou menos → bull",
+      "porque": "Principal dado da semana curta; núcleo acima do consenso reforça alta em janeiro → bear; abaixo → bull",
       "revisao": "2026-12-23"
     },
     {
@@ -88,29 +99,29 @@
       "tema": "Chips e financiamento de IA",
       "vies": "bull",
       "peso": 2,
-      "porque": "Apetite por IA puxou Nasdaq +5,5% na semana; entrada da Anthropic no Nasdaq-100 na segunda traz fluxo passivo"
+      "porque": "Exportações de chips da Coreia +237% a/a puxam a Ásia; entrada da Anthropic no Nasdaq-100 traz fluxo passivo"
     },
     {
       "chave": "controle-exportacao-chips",
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 1,
-      "porque": "Pacote aprovado no Senado endurece vendas de chips e equipamentos para a China (Nvidia, ASML); Câmara vota na segunda",
-      "revisao": "2026-12-21"
+      "porque": "Pacote aprovado no Senado chega hoje à Câmara; endurece vendas de chips e equipamentos para a China (Nvidia, ASML)",
+      "revisao": "2026-12-22"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Guerra sem fim à vista e ataques a petroleiros seguem, embora o fluxo em Hormuz esteja perto de 80% do normal"
+      "porque": "Guerra segue sem fim à vista após recorde de ataques a petroleiros na semana passada; Brent volta a subir"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC devolve o repique de sábado e DVOL encosta em 70, com sentimento em medo extremo"
+      "porque": "BTC perde mais 2,5% em 24 h e não acompanha o rali das bolsas; DVOL perto de 70"
     }
   ],
   "nota_sugerida": -2,
