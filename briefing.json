@@ -1,85 +1,80 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-21T23:44:08Z",
-  "data": "2026-12-21",
-  "janela": "noite",
+  "gerado_em": "2026-12-22T10:42:41Z",
+  "data": "2026-12-22",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Câmara aprovou hoje (21/12) por 331 a 0 o pacote de controle de exportação de chips já aprovado pelo Senado; texto vai à sanção de Trump e cria categorias que atingem Blackwell e H200 da Nvidia",
+      "texto": "Casa Branca ainda não disse se Trump sanciona ou veta o pacote de controle de exportação de chips; prazo é de 10 dias (sem domingos) após o envio do texto, data ainda não informada",
       "categoria": "semis",
-      "fonte": "ABC News",
-      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      "fonte": "Nacionale",
+      "url": "https://www.nacionale.com/en/articles/will-trump-sign-chip-export-control-bill-house-passes-331-0-nvidia-what-happens-next"
     },
     {
-      "texto": "ETFs spot de bitcoin nos EUA tiveram saídas líquidas de cerca de US$ 1 bi na semana, segundo a Glassnode",
+      "texto": "O pacote obriga aliados como Japão e Holanda a restringir vendas de equipamentos de chips para a China, o que pode atingir a ASML",
+      "categoria": "semis",
+      "fonte": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html"
+    },
+    {
+      "texto": "ETFs spot de bitcoin tiveram saída líquida de US$ 216,6 mi em 21/12, 7ª saída em 8 pregões; desde 10/12 já são US$ 1,357 bi (IBIT −102 mi, FBTC −100,8 mi)",
       "categoria": "cripto",
-      "fonte": "Bitcoin.com",
-      "url": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
+      "fonte": "crypto.news",
+      "url": "https://crypto.news/bitcoin-etf-outflows-ethereum-inflows-december-21/"
     },
     {
-      "texto": "Segundo a AP, muitos dirigentes do Fed esperam ao menos duas altas de juros no ano que vem",
-      "categoria": "bc",
-      "fonte": "AP",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
-    },
-    {
-      "texto": "Quarta (23/12): além do PCE de novembro, saem o PIB final do 3º trimestre e os pedidos semanais de seguro-desemprego nos EUA",
-      "categoria": "agenda",
-      "fonte": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+      "texto": "UKMTO relatou ontem (21/12) graneleiro atingido por projétil em Hormuz; Irã ampliou ataques a transbordos de petróleo fora do Golfo; Brent estável a US$ 90,41 (−0,2%)",
+      "categoria": "geopolitica",
+      "fonte": "Investing.com",
+      "url": "https://uk.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5047939"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street fecha em alta pela 4ª sessão seguida: S&P 500 +0,66% (7.349,16), Nasdaq +0,52% (25.017,28) e Dow +0,45% (49.799,83)",
+      "texto": "Futuros caem com o pacote de controle de exportação de chips: NQ 27.861,75 (−1,12%) e ES 7.387,25 (−0,37%), interrompendo rali de 4 sessões",
       "categoria": "mercados",
-      "fonte": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+      "fonte": "Reuters",
+      "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
     },
     {
-      "texto": "Anthropic caiu 4,2% (US$ 148,50) no primeiro pregão no Nasdaq-100, depois da compra passiva dos fundos de índice; chegou a recuar 10,6% no dia",
-      "categoria": "mercados",
-      "fonte": "Benzinga",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64348805/anthropic-stock-worst-day-since-ipo-nasdaq-100"
-    },
-    {
-      "texto": "Alphabet subiu 2,7% (US$ 290,16) com elogios ao modelo Gemini Helium",
-      "categoria": "mercados",
-      "fonte": "Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/"
-    },
-    {
-      "texto": "SOX recuou 0,67% (10.125,62) com o avanço do controle de exportação; AMD −1,5%, Micron −0,8%, Nvidia +0,2% e Broadcom +2,4%",
+      "texto": "No pré-mercado, Nvidia −4,3%, AMD −4,7%, Broadcom −3,5%, Micron −3,5% e Intel −3,2%; Microsoft e Apple sobem 0,7%",
       "categoria": "semis",
-      "fonte": "AP",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+      "fonte": "Reuters",
+      "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
     },
     {
-      "texto": "Treasury de 10 anos voltou acima de 5%: 5,01%, de 4,98% na sexta; Brent subiu 0,7% a US$ 90,61 com os ataques a petroleiros no Oriente Médio",
+      "texto": "Chips puxam a Ásia para baixo: KOSPI −2,21% (5.173,41), Taiex −2,16% e Nikkei −0,69%; Hang Seng foi exceção (+0,38%)",
       "categoria": "mercados",
-      "fonte": "AP",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+      "fonte": "FXStreet",
+      "url": "https://fxstreet.com/news/asian-stocks-slide-as-concerns-about-export-restrictions-on-us-chips-hit-tech-shares-202612220625"
     },
     {
-      "texto": "BTC perdeu os 45 mil (mínima de 44.674); liquidações de US$ 270 mi em 24 h, 78% em posições compradas; perpétuo a 44.942 (−2,87% em 24 h)",
-      "categoria": "cripto",
-      "fonte": "Bitcoin.com",
-      "url": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
+      "texto": "Ações de chips na Ásia: SK Hynix −4,5%, Samsung −2,7%, TSMC −1,1%, Tokyo Electron −3,3%, Screen −4,6% e SMIC −4,3%",
+      "categoria": "semis",
+      "fonte": "Investing.com",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html"
     },
     {
-      "texto": "Futuros na sessão da noite: NQ 28.230 (+0,19%) e ES 7.424 (+0,13%); VIX fechou em 17,00 (−2,24%)",
+      "texto": "VIX em 17,81 (+4,76%); BTC a 45.658 (+1,04% em 24 h) e DVOL em 65,1 (−5,2%)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
   "pontos_sugeridos": [
     {
+      "chave": "controle-exportacao-chips",
+      "tema": "Controle de exportação de chips",
+      "vies": "bear",
+      "peso": 2,
+      "porque": "Pacote à espera de sanção derruba Nvidia, AMD e chips asiáticos; Casa Branca ainda indefinida sobre sancionar ou vetar"
+    },
+    {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Alta de 25 bp em janeiro amplamente precificada e Treasury de 10 anos de volta acima de 5%"
+      "porque": "Alta de 25 bp em janeiro amplamente precificada e Treasury de 10 anos acima de 5%"
     },
     {
       "chave": "pce-23-12",
@@ -90,34 +85,20 @@
       "revisao": "2026-12-23"
     },
     {
-      "chave": "pressao-chips-ia",
-      "tema": "Rali de IA nas big techs",
-      "vies": "bull",
-      "peso": 1,
-      "porque": "S&P 500 no 4º ganho seguido puxado por Alphabet; perdeu força com SOX em queda e Anthropic devolvendo o fluxo do índice"
-    },
-    {
-      "chave": "controle-exportacao-chips",
-      "tema": "Controle de exportação de chips",
-      "vies": "bear",
-      "peso": 1,
-      "porque": "Pacote aprovado por unanimidade nas duas Casas vai à sanção; restringe vendas de Blackwell e H200 para a China"
-    },
-    {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Ataques a petroleiros e da milícia houthi à Arábia Saudita seguem; Brent de volta acima de US$ 90"
+      "porque": "Ataques a navios seguem, agora também fora do Golfo; Brent firme acima de US$ 90"
     },
     {
       "chave": "fraqueza-btc",
       "tema": "BTC fraco perto das mínimas",
       "vies": "bear",
       "peso": 1,
-      "porque": "BTC abaixo de 45 mil com saídas de ~US$ 1 bi nos ETFs na semana e liquidações de compradas"
+      "porque": "BTC perto de 45 mil com saídas seguidas nos ETFs (US$ 1,36 bi desde 10/12)"
     }
   ],
-  "nota_sugerida": -2,
+  "nota_sugerida": -3,
   "escala_nota": 7
 }
