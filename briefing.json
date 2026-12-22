@@ -1,62 +1,80 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-22T10:42:41Z",
+  "gerado_em": "2026-12-22T23:43:23Z",
   "data": "2026-12-22",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Casa Branca ainda não disse se Trump sanciona ou veta o pacote de controle de exportação de chips; prazo é de 10 dias (sem domingos) após o envio do texto, data ainda não informada",
+      "texto": "Casa Branca não disse até a manhã de 22/12 quando Trump vai agir sobre o pacote de exportação de chips; prazo é de 10 dias (sem domingos) e regras de equipamentos têm prazos de 90 e 150 dias",
       "categoria": "semis",
       "fonte": "Nacionale",
-      "url": "https://www.nacionale.com/en/articles/will-trump-sign-chip-export-control-bill-house-passes-331-0-nvidia-what-happens-next"
+      "url": "https://www.nacionale.com/en/articles/why-is-nvidia-stock-down-today-december-22-chip-export-bill-trump-amd-lam"
     },
     {
-      "texto": "O pacote obriga aliados como Japão e Holanda a restringir vendas de equipamentos de chips para a China, o que pode atingir a ASML",
+      "texto": "S&P Global rebaixou o rating de longo prazo da Nvidia de AA para AA−, citando possíveis violações de controle de exportação e supervisão executiva",
       "categoria": "semis",
-      "fonte": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html"
+      "fonte": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22"
     },
     {
-      "texto": "ETFs spot de bitcoin tiveram saída líquida de US$ 216,6 mi em 21/12, 7ª saída em 8 pregões; desde 10/12 já são US$ 1,357 bi (IBIT −102 mi, FBTC −100,8 mi)",
-      "categoria": "cripto",
-      "fonte": "crypto.news",
-      "url": "https://crypto.news/bitcoin-etf-outflows-ethereum-inflows-december-21/"
+      "texto": "Confiança do consumidor (Conference Board) caiu para 92,2 em dezembro, ante consenso de 101,8 e 102,4 em novembro; expectativas em 73,8",
+      "categoria": "macro",
+      "fonte": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22"
     },
     {
-      "texto": "UKMTO relatou ontem (21/12) graneleiro atingido por projétil em Hormuz; Irã ampliou ataques a transbordos de petróleo fora do Golfo; Brent estável a US$ 90,41 (−0,2%)",
+      "texto": "Amanhã (23/12): PCE de novembro (consenso 0,0% m/m; núcleo +0,2%), renda e gastos (+0,3%), bens duráveis (−0,5%) e PIB final do 3º tri (4,3%)",
+      "categoria": "agenda",
+      "fonte": "Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "texto": "Bolsas dos EUA fecham mais cedo na quinta (24/12) e não abrem na sexta (25/12)",
+      "categoria": "agenda",
+      "fonte": "Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    },
+    {
+      "texto": "Irã afirmou que mais quatro petroleiros pegaram fogo hoje (22/12); Trump recebe o premiê de Israel, Gadi Eisenkot, em Mar-a-Lago",
       "categoria": "geopolitica",
-      "fonte": "Investing.com",
-      "url": "https://uk.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5047939"
+      "fonte": "Bloomberg via Rigzone",
+      "url": "https://rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros caem com o pacote de controle de exportação de chips: NQ 27.861,75 (−1,12%) e ES 7.387,25 (−0,37%), interrompendo rali de 4 sessões",
-      "categoria": "mercados",
-      "fonte": "Reuters",
-      "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
-    },
-    {
-      "texto": "No pré-mercado, Nvidia −4,3%, AMD −4,7%, Broadcom −3,5%, Micron −3,5% e Intel −3,2%; Microsoft e Apple sobem 0,7%",
+      "texto": "Pacote de exportação de chips derrubou os semis: SOX fechou em 9.662,6 (−4,57%); AMD chegou a −8% e Nvidia a −4% no pregão",
       "categoria": "semis",
-      "fonte": "Reuters",
-      "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+      "fonte": "Shattered / precos.json",
+      "url": "https://shattered.io/wall-st-falls-chip-export-curbs-jolt-ai-trade-chips-index-6-2-percent-dec-22/"
     },
     {
-      "texto": "Chips puxam a Ásia para baixo: KOSPI −2,21% (5.173,41), Taiex −2,16% e Nikkei −0,69%; Hang Seng foi exceção (+0,38%)",
-      "categoria": "mercados",
-      "fonte": "FXStreet",
-      "url": "https://fxstreet.com/news/asian-stocks-slide-as-concerns-about-export-restrictions-on-us-chips-hit-tech-shares-202612220625"
-    },
-    {
-      "texto": "Ações de chips na Ásia: SK Hynix −4,5%, Samsung −2,7%, TSMC −1,1%, Tokyo Electron −3,3%, Screen −4,6% e SMIC −4,3%",
+      "texto": "Software de design de chips liderou as perdas: Cadence −13,9%, Synopsys −10,7%, Coherent −12,6% e Teradyne −8,3%",
       "categoria": "semis",
-      "fonte": "Investing.com",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html"
+      "fonte": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22"
     },
     {
-      "texto": "VIX em 17,81 (+4,76%); BTC a 45.658 (+1,04% em 24 h) e DVOL em 65,1 (−5,2%)",
+      "texto": "Nasdaq fechou em 24.745,98 (−1,1%) e S&P 500 em −0,4%; QQQ −1,3% e XLK −2,3%, com energia (XLE) em +1,5%",
+      "categoria": "mercados",
+      "fonte": "Bitcoin Magazine / Unusual Whales",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+    },
+    {
+      "texto": "Brent subiu 3,6% para US$ 93,90 e WTI 3,3% para US$ 84,34 com ataques a petroleiros perto de Hormuz; Brent acumula cerca de +13% em cinco dias",
+      "categoria": "geopolitica",
+      "fonte": "Bloomberg via Rigzone",
+      "url": "https://rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+    },
+    {
+      "texto": "BTC passou de 48 mil no fim da tarde (máxima de 48.336,82 na Coinbase, maior desde 13/12), com liquidação de shorts; agora 47.974 (+6,71% em 24 h)",
+      "categoria": "cripto",
+      "fonte": "Bitcoin Magazine / precos.json",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+    },
+    {
+      "texto": "Na reabertura noturna, NQ 27.868,25 (+0,19%) e ES 7.390,25 (+0,09%); VIX fechou em 17,35 (−0,23%) e DVOL está em 66,8",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -66,22 +84,22 @@
       "chave": "controle-exportacao-chips",
       "tema": "Controle de exportação de chips",
       "vies": "bear",
-      "peso": 2,
-      "porque": "Pacote à espera de sanção derruba Nvidia, AMD e chips asiáticos; Casa Branca ainda indefinida sobre sancionar ou vetar"
+      "peso": 3,
+      "porque": "SOX caiu 4,6% com o pacote à espera de sanção, rating da Nvidia rebaixado e Casa Branca ainda sem posição"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Alta de 25 bp em janeiro amplamente precificada e Treasury de 10 anos acima de 5%"
+      "porque": "Mercado espera que o Fed siga subindo juros em 2027; PCE de amanhã pode reforçar"
     },
     {
       "chave": "pce-23-12",
       "tema": "PCE de novembro em 23/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Principal dado da semana curta, junto com o PIB final; núcleo acima do consenso reforça alta em janeiro → bear; abaixo → bull",
+      "porque": "Principal dado da semana curta; núcleo acima de 0,2% reforça alta em janeiro → bear; abaixo → bull",
       "revisao": "2026-12-23"
     },
     {
@@ -89,14 +107,7 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 2,
-      "porque": "Ataques a navios seguem, agora também fora do Golfo; Brent firme acima de US$ 90"
-    },
-    {
-      "chave": "fraqueza-btc",
-      "tema": "BTC fraco perto das mínimas",
-      "vies": "bear",
-      "peso": 1,
-      "porque": "BTC perto de 45 mil com saídas seguidas nos ETFs (US$ 1,36 bi desde 10/12)"
+      "porque": "Novos ataques a petroleiros levaram o Brent a US$ 93,90 (+13% em cinco dias)"
     }
   ],
   "nota_sugerida": -3,
