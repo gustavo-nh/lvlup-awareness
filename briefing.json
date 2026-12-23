@@ -1,75 +1,74 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-23T10:43:44Z",
+  "gerado_em": "2026-12-23T23:43:00Z",
   "data": "2026-12-23",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "China avalia novas restrições à exportação de terras raras, possivelmente até proibição total, em retaliação ao pacote de chips dos EUA (duas fontes)",
-      "categoria": "geopolitica",
-      "fonte": "Reuters via NewsBreak",
-      "url": "https://www.newsbreak.com/reuters-555486/5086322040155-stocks-stumble-as-sweeping-us-chip-curbs-revive-ai-doubts"
+      "texto": "PCE de novembro: núcleo em 3,4% a/a (máxima em três anos, ante 3,3% em outubro) e cheio em 3,8% vs 3,7% esperado; no mês, +0,2% e +0,1%, em linha",
+      "categoria": "macro",
+      "fonte": "The Motley Fool (Reuters/CNBC)",
+      "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/"
     },
     {
-      "texto": "Trump se recusou ontem (22/12) a dizer se vai sancionar o pacote de exportação de chips aprovado por unanimidade na Câmara",
+      "texto": "CME FedWatch: chance de alta de 0,25 p.p. na reunião de janeiro subiu de cerca de 83% para 85% após o PCE; para março, cerca de 62,5%",
+      "categoria": "bc",
+      "fonte": "The Motley Fool (CME FedWatch)",
+      "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/"
+    },
+    {
+      "texto": "PIB dos EUA do 3º tri na leitura final: +4,3% anualizado",
+      "categoria": "macro",
+      "fonte": "Invezz",
+      "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+    },
+    {
+      "texto": "Trump sinalizou resistência a sancionar o pacote de controle de exportação de chips aprovado pelo Congresso e disse que ele poderia iniciar uma guerra comercial",
       "categoria": "semis",
-      "fonte": "Investing.com via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html"
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
     },
     {
-      "texto": "Após receber o premiê de Israel, Gadi Eisenkot, Trump disse não haver plano imediato de atacar o Irã; decisão viria se Teerã não 'praticamente se render'",
+      "texto": "Trégua comercial EUA-China e suspensão dos controles chineses de terras raras vencem em 10/01; Pequim promete 'medidas' contra o pacote de chips",
       "categoria": "geopolitica",
-      "fonte": "Political.org",
-      "url": "https://political.org/2026/12/22/oil-prices-dip-after-trump-says-no-plan-to-attack-iran-day-after-hormuz-tanker-strikes/"
+      "fonte": "Asia Times",
+      "url": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"
     },
     {
-      "texto": "Hoje (23/12) às 10h30 de Brasília (08h30 em Nova York): PCE de novembro e PIB final do 3º tri; consenso de núcleo +0,2% m/m e cheio em ~3,7% a/a",
+      "texto": "Sexta (25/12) às 05h de Brasília (08h UTC): vencimento de cerca de US$ 9,5 bi em opções de BTC na Deribit (US$ 5,5 bi em calls e US$ 4 bi em puts)",
       "categoria": "agenda",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
-    },
-    {
-      "texto": "Índice do dólar em 106,21, perto da máxima de 21 meses tocada na semana passada; alta de mais de 8% no ano",
-      "categoria": "mercados",
-      "fonte": "Reuters via NewsBreak",
-      "url": "https://www.newsbreak.com/reuters-555486/5086322040155-stocks-stumble-as-sweeping-us-chip-curbs-revive-ai-doubts"
-    },
-    {
-      "texto": "ETFs de bitcoin à vista nos EUA tiveram saída líquida de US$ 77,4 mi em 22/12 (IBIT +8,3 mi; BITB −45 mi), após −902 mi na semana até 18/12",
-      "categoria": "cripto",
-      "fonte": "crypto.news (SoSoValue)",
-      "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+      "fonte": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-slips-46k-900m-weekly-etf-outflows"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Semis asiáticos seguiram a queda de NY com o pacote de chips: Taiwan −2,8%, TSMC −3%, Tokyo Electron cerca de −3% e Advantest −4%",
+      "texto": "NY fechou em alta liderada por tech: Nasdaq +1,14% (25.028,96), S&P 500 +0,82% (7.378,44) e Dow +0,65% (50.106,46)",
+      "categoria": "mercados",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    },
+    {
+      "texto": "Nvidia subiu 4,36% (US$ 140,81) com relatos de pedido de US$ 250 bi em chips pela SpaceX; AMD +2,5% e Broadcom +2,8%; SOX +1,75% (9.831,27)",
       "categoria": "semis",
-      "fonte": "Investing.com via Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html"
+      "fonte": "The Motley Fool / precos.json (Yahoo)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
     },
     {
-      "texto": "Nikkei fechou em 60.196,63 (−1,34%) e KOSPI em 5.223,44 (+0,97%); Hang Seng subiu cerca de 2,6%",
+      "texto": "Futuros após o fechamento: NQ 28.224,75 (+0,29%) e ES 7.458,25 (+0,23%); VIX caiu para 15,68 (−9,63%)",
       "categoria": "mercados",
-      "fonte": "precos.json (Yahoo) / Investing.com",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html"
+      "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "Petróleo devolveu parte da alta após a fala de Trump sobre o Irã: Brent a US$ 92,95 e WTI a US$ 83,73, ante US$ 93,90 e US$ 84,34 no fechamento de ontem",
+      "texto": "Petróleo em queda no dia, com o WTI perto de US$ 81,39 (−3,5%); recuo ajudou ações de aéreas",
       "categoria": "geopolitica",
-      "fonte": "FinScans (OilPrice)",
-      "url": "https://finscans.com/news/2026/12/23/brent-crude-slips-to-9295-as-trump-signals-no-immediate"
+      "fonte": "Yahoo Finance / AP via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
     },
     {
-      "texto": "BTC em 47.228 (+3,44% em 24 h) após faixa de 44.670 a 49.270; liquidação de shorts de US$ 362 mi em 12 h; DVOL em 68,3",
+      "texto": "BTC devolveu parte do rali de terça: 47.003 (−2,05% em 24 h); DVOL em 64,0 (−4,1%)",
       "categoria": "cripto",
-      "fonte": "crypto.news (CoinGlass) / precos.json (Deribit)",
-      "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
-    },
-    {
-      "texto": "Futuros estáveis antes do PCE: NQ 27.831,75 (+0,06%) e ES 7.392,75 (+0,13%); VIX em 17,24 (−0,63%)",
-      "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
@@ -78,30 +77,29 @@
       "chave": "controle-exportacao-chips",
       "tema": "Controle de exportação de chips",
       "vies": "bear",
-      "peso": 3,
-      "porque": "Pacote à espera de Trump já derrubou SOX e semis asiáticos; China avalia retaliar com terras raras"
+      "peso": 2,
+      "porque": "Pacote segue à espera de Trump, que resiste a sancioná-lo; semis repicaram, mas China ameaça retaliar antes de 10/01"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Fed sinalizou mais altas em 2027 e dólar segue perto da máxima de 21 meses"
-    },
-    {
-      "chave": "pce-23-12",
-      "tema": "PCE de novembro em 23/12",
-      "vies": "neutro",
-      "peso": 2,
-      "porque": "Sai hoje às 10h30; núcleo acima de 0,2% m/m reforça alta em janeiro → bear; abaixo → bull",
-      "revisao": "2026-12-23"
+      "porque": "Núcleo do PCE na máxima de três anos e PIB forte elevaram a 85% a chance de alta em janeiro"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques a petroleiros seguem, mas Trump disse não haver plano imediato de ataque e o Brent recuou"
+      "porque": "Ataques a navios continuam, mas o petróleo recuou hoje"
+    },
+    {
+      "chave": "demanda-chips-ia",
+      "tema": "Demanda por chips de IA",
+      "vies": "bull",
+      "peso": 1,
+      "porque": "Relatos de pedido de US$ 250 bi da SpaceX puxaram Nvidia e o rebote de semis"
     }
   ],
   "nota_sugerida": -2,
