@@ -1,80 +1,74 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-22T23:43:23Z",
-  "data": "2026-12-22",
-  "janela": "noite",
+  "gerado_em": "2026-12-23T10:43:44Z",
+  "data": "2026-12-23",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Casa Branca não disse até a manhã de 22/12 quando Trump vai agir sobre o pacote de exportação de chips; prazo é de 10 dias (sem domingos) e regras de equipamentos têm prazos de 90 e 150 dias",
-      "categoria": "semis",
-      "fonte": "Nacionale",
-      "url": "https://www.nacionale.com/en/articles/why-is-nvidia-stock-down-today-december-22-chip-export-bill-trump-amd-lam"
-    },
-    {
-      "texto": "S&P Global rebaixou o rating de longo prazo da Nvidia de AA para AA−, citando possíveis violações de controle de exportação e supervisão executiva",
-      "categoria": "semis",
-      "fonte": "Unusual Whales",
-      "url": "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22"
-    },
-    {
-      "texto": "Confiança do consumidor (Conference Board) caiu para 92,2 em dezembro, ante consenso de 101,8 e 102,4 em novembro; expectativas em 73,8",
-      "categoria": "macro",
-      "fonte": "Unusual Whales",
-      "url": "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22"
-    },
-    {
-      "texto": "Amanhã (23/12): PCE de novembro (consenso 0,0% m/m; núcleo +0,2%), renda e gastos (+0,3%), bens duráveis (−0,5%) e PIB final do 3º tri (4,3%)",
-      "categoria": "agenda",
-      "fonte": "Trading Economics",
-      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
-    },
-    {
-      "texto": "Bolsas dos EUA fecham mais cedo na quinta (24/12) e não abrem na sexta (25/12)",
-      "categoria": "agenda",
-      "fonte": "Trading Economics",
-      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
-    },
-    {
-      "texto": "Irã afirmou que mais quatro petroleiros pegaram fogo hoje (22/12); Trump recebe o premiê de Israel, Gadi Eisenkot, em Mar-a-Lago",
+      "texto": "China avalia novas restrições à exportação de terras raras, possivelmente até proibição total, em retaliação ao pacote de chips dos EUA (duas fontes)",
       "categoria": "geopolitica",
-      "fonte": "Bloomberg via Rigzone",
-      "url": "https://rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+      "fonte": "Reuters via NewsBreak",
+      "url": "https://www.newsbreak.com/reuters-555486/5086322040155-stocks-stumble-as-sweeping-us-chip-curbs-revive-ai-doubts"
+    },
+    {
+      "texto": "Trump se recusou ontem (22/12) a dizer se vai sancionar o pacote de exportação de chips aprovado por unanimidade na Câmara",
+      "categoria": "semis",
+      "fonte": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html"
+    },
+    {
+      "texto": "Após receber o premiê de Israel, Gadi Eisenkot, Trump disse não haver plano imediato de atacar o Irã; decisão viria se Teerã não 'praticamente se render'",
+      "categoria": "geopolitica",
+      "fonte": "Political.org",
+      "url": "https://political.org/2026/12/22/oil-prices-dip-after-trump-says-no-plan-to-attack-iran-day-after-hormuz-tanker-strikes/"
+    },
+    {
+      "texto": "Hoje (23/12) às 10h30 de Brasília (08h30 em Nova York): PCE de novembro e PIB final do 3º tri; consenso de núcleo +0,2% m/m e cheio em ~3,7% a/a",
+      "categoria": "agenda",
+      "fonte": "investingLive",
+      "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+    },
+    {
+      "texto": "Índice do dólar em 106,21, perto da máxima de 21 meses tocada na semana passada; alta de mais de 8% no ano",
+      "categoria": "mercados",
+      "fonte": "Reuters via NewsBreak",
+      "url": "https://www.newsbreak.com/reuters-555486/5086322040155-stocks-stumble-as-sweeping-us-chip-curbs-revive-ai-doubts"
+    },
+    {
+      "texto": "ETFs de bitcoin à vista nos EUA tiveram saída líquida de US$ 77,4 mi em 22/12 (IBIT +8,3 mi; BITB −45 mi), após −902 mi na semana até 18/12",
+      "categoria": "cripto",
+      "fonte": "crypto.news (SoSoValue)",
+      "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Pacote de exportação de chips derrubou os semis: SOX fechou em 9.662,6 (−4,57%); AMD chegou a −8% e Nvidia a −4% no pregão",
+      "texto": "Semis asiáticos seguiram a queda de NY com o pacote de chips: Taiwan −2,8%, TSMC −3%, Tokyo Electron cerca de −3% e Advantest −4%",
       "categoria": "semis",
-      "fonte": "Shattered / precos.json",
-      "url": "https://shattered.io/wall-st-falls-chip-export-curbs-jolt-ai-trade-chips-index-6-2-percent-dec-22/"
+      "fonte": "Investing.com via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html"
     },
     {
-      "texto": "Software de design de chips liderou as perdas: Cadence −13,9%, Synopsys −10,7%, Coherent −12,6% e Teradyne −8,3%",
-      "categoria": "semis",
-      "fonte": "Unusual Whales",
-      "url": "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22"
-    },
-    {
-      "texto": "Nasdaq fechou em 24.745,98 (−1,1%) e S&P 500 em −0,4%; QQQ −1,3% e XLK −2,3%, com energia (XLE) em +1,5%",
+      "texto": "Nikkei fechou em 60.196,63 (−1,34%) e KOSPI em 5.223,44 (+0,97%); Hang Seng subiu cerca de 2,6%",
       "categoria": "mercados",
-      "fonte": "Bitcoin Magazine / Unusual Whales",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+      "fonte": "precos.json (Yahoo) / Investing.com",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html"
     },
     {
-      "texto": "Brent subiu 3,6% para US$ 93,90 e WTI 3,3% para US$ 84,34 com ataques a petroleiros perto de Hormuz; Brent acumula cerca de +13% em cinco dias",
+      "texto": "Petróleo devolveu parte da alta após a fala de Trump sobre o Irã: Brent a US$ 92,95 e WTI a US$ 83,73, ante US$ 93,90 e US$ 84,34 no fechamento de ontem",
       "categoria": "geopolitica",
-      "fonte": "Bloomberg via Rigzone",
-      "url": "https://rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+      "fonte": "FinScans (OilPrice)",
+      "url": "https://finscans.com/news/2026/12/23/brent-crude-slips-to-9295-as-trump-signals-no-immediate"
     },
     {
-      "texto": "BTC passou de 48 mil no fim da tarde (máxima de 48.336,82 na Coinbase, maior desde 13/12), com liquidação de shorts; agora 47.974 (+6,71% em 24 h)",
+      "texto": "BTC em 47.228 (+3,44% em 24 h) após faixa de 44.670 a 49.270; liquidação de shorts de US$ 362 mi em 12 h; DVOL em 68,3",
       "categoria": "cripto",
-      "fonte": "Bitcoin Magazine / precos.json",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+      "fonte": "crypto.news (CoinGlass) / precos.json (Deribit)",
+      "url": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     },
     {
-      "texto": "Na reabertura noturna, NQ 27.868,25 (+0,19%) e ES 7.390,25 (+0,09%); VIX fechou em 17,35 (−0,23%) e DVOL está em 66,8",
+      "texto": "Futuros estáveis antes do PCE: NQ 27.831,75 (+0,06%) e ES 7.392,75 (+0,13%); VIX em 17,24 (−0,63%)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -85,31 +79,31 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 3,
-      "porque": "SOX caiu 4,6% com o pacote à espera de sanção, rating da Nvidia rebaixado e Casa Branca ainda sem posição"
+      "porque": "Pacote à espera de Trump já derrubou SOX e semis asiáticos; China avalia retaliar com terras raras"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Mercado espera que o Fed siga subindo juros em 2027; PCE de amanhã pode reforçar"
+      "porque": "Fed sinalizou mais altas em 2027 e dólar segue perto da máxima de 21 meses"
     },
     {
       "chave": "pce-23-12",
       "tema": "PCE de novembro em 23/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Principal dado da semana curta; núcleo acima de 0,2% reforça alta em janeiro → bear; abaixo → bull",
+      "porque": "Sai hoje às 10h30; núcleo acima de 0,2% m/m reforça alta em janeiro → bear; abaixo → bull",
       "revisao": "2026-12-23"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
-      "peso": 2,
-      "porque": "Novos ataques a petroleiros levaram o Brent a US$ 93,90 (+13% em cinco dias)"
+      "peso": 1,
+      "porque": "Ataques a petroleiros seguem, mas Trump disse não haver plano imediato de ataque e o Brent recuou"
     }
   ],
-  "nota_sugerida": -3,
+  "nota_sugerida": -2,
   "escala_nota": 7
 }
