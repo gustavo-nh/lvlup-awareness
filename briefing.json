@@ -1,57 +1,70 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-24T10:43:59Z",
+  "gerado_em": "2026-12-24T23:42:48Z",
   "data": "2026-12-24",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Secretário do Tesouro, Scott Bessent, anunciou na quarta (23/12) a prorrogação por seis meses da trégua comercial EUA-China, de 10/01 para 10/07/2027, com alívio em restrições de terras raras",
-      "categoria": "geopolitica",
-      "fonte": "Kaohoon International",
-      "url": "https://www.kaohooninternational.com/markets/597150"
-    },
-    {
-      "texto": "Pequim ainda não havia confirmado a duração da prorrogação; segundo a Reuters, a China avalia endurecer exportações de terras raras se o pacote de chips virar lei",
-      "categoria": "geopolitica",
-      "fonte": "The Company Chronicle (Reuters/BBC)",
-      "url": "https://thecompanychronicle.com/story/the-nightcap-december-23-2026"
-    },
-    {
-      "texto": "Trump segue sem dizer se sanciona o pacote de controle de exportação de chips aprovado por unanimidade no Congresso",
+      "texto": "Trump disse à NBC que não vai vetar e que sancionará o pacote de controle de exportação de chips (\"I'm not going to do a veto\"); no Polymarket, chance de não haver veto subiu a 84%",
       "categoria": "semis",
-      "fonte": "BBN Times",
-      "url": "https://www.bbntimes.com/global-economy/s-p-500-futures-rise-0-18-to-7-455-25-as-us-china-trade-truce-is-extended-what-to-expect-before-the-christmas-eve-close"
+      "fonte": "Stocktwits / Unusual Whales",
+      "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA"
     },
     {
-      "texto": "Hoje (24/12) as bolsas de NY fecham às 15h de Brasília (13h em NY) e os futuros do S&P param às 15h15; sexta (25/12) fechado; futuros reabrem domingo (27/12) às 20h de Brasília",
-      "categoria": "agenda",
-      "fonte": "BBN Times",
-      "url": "https://www.bbntimes.com/global-economy/s-p-500-futures-rise-0-18-to-7-455-25-as-us-china-trade-truce-is-extended-what-to-expect-before-the-christmas-eve-close"
+      "texto": "Chancelaria e Ministério do Comércio da China disseram nesta quinta (24/12) que o pacote rompe entendimentos anteriores e prometeram contramedidas firmes, mirando terras raras",
+      "categoria": "geopolitica",
+      "fonte": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA"
+    },
+    {
+      "texto": "Ministério do Comércio da China confirmou nesta quinta (24/12) a prorrogação por seis meses da trégua comercial com os EUA, até 10/07/2027",
+      "categoria": "geopolitica",
+      "fonte": "AP (ABC News)",
+      "url": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399"
+    },
+    {
+      "texto": "CME FedWatch segue apontando o mercado majoritariamente precificando alta de 0,25 p.p. na reunião do Fed de janeiro",
+      "categoria": "bc",
+      "fonte": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
+    },
+    {
+      "texto": "Cerca de US$ 10 bi em opções de BTC (~44% do OI da Deribit) vencem amanhã (25/12) às 05h de Brasília (08h UTC); o vencimento mensal da CME liquidou hoje às 13h de Brasília",
+      "categoria": "cripto",
+      "fonte": "crypto.news / CryptoSlate",
+      "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros sobem levemente em sessão de liquidez reduzida após a prorrogação da trégua: NQ 28.215,25 (+0,26%) e ES 7.456,75 (+0,20%); VIX em 15,59 (−0,57%)",
+      "texto": "NY fechou em alta na sessão encurtada de quinta (24/12) com a trégua EUA-China: S&P 500 +0,7% (7.430), Dow +0,9% (50.539) e Nasdaq +0,6% (25.187); S&P +1,8% na semana",
       "categoria": "mercados",
-      "fonte": "Kaohoon International / precos.json (Yahoo/Deribit)",
-      "url": "https://www.kaohooninternational.com/markets/597150"
+      "fonte": "Kiplinger",
+      "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
     },
     {
-      "texto": "Ásia fechou em alta moderada nesta quinta: Nikkei +0,70% (60.615,39) e KOSPI +0,44% (5.246,43)",
+      "texto": "Semis ficaram para trás: SOX −0,90% no dia (9.743) e −4,4% na semana; Marvell −2,4% e ASML −1,5%, com Nvidia +0,7%",
+      "categoria": "semis",
+      "fonte": "Unusual Whales / precos.json (Yahoo/Deribit)",
+      "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
+    },
+    {
+      "texto": "Ações de terras raras viraram após a fala de Trump: MP Materials apagou queda de 8% e fechou em +3,7%; USA Rare Earth +4,7% após cair quase 11%",
+      "categoria": "mercados",
+      "fonte": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA"
+    },
+    {
+      "texto": "VIX caiu a 14,82 (−5,48%) na sessão de quinta",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "Yield do Treasury de 10 anos fechou quarta em 5,03% (+1 bp), acima de 5% mesmo com o rali das ações",
-      "categoria": "mercados",
-      "fonte": "The Company Chronicle",
-      "url": "https://thecompanychronicle.com/story/the-nightcap-december-23-2026"
-    },
-    {
-      "texto": "BTC recuperou parte da queda de quarta: 48.325,5 (+2,32% em 24 h), antes do vencimento de opções de sexta na Deribit",
+      "texto": "BTC estendeu o rebote antes do vencimento de opções: 49.291 (+4,87% em 24 h); Strategy +7,3% e Coinbase +3,6% em NY",
       "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit)"
+      "fonte": "precos.json (Yahoo/Deribit) / Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
     }
   ],
   "pontos_sugeridos": [
@@ -60,35 +73,35 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Pacote segue à espera de Trump; a China ameaça retaliar com terras raras se ele virar lei"
+      "porque": "Trump diz que vai sancionar e a China promete contramedidas em terras raras; SOX caiu 4,4% na semana"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Mercado precifica cerca de 85% de chance de alta em 26-27/01 e o yield de 10 anos segue acima de 5%"
+      "porque": "FedWatch segue precificando alta de 0,25 p.p. em janeiro, com yield de 10 anos perto de 5%"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques a navios seguem como risco de fundo, sem desdobramento novo nesta janela"
+      "porque": "Ataques a navios e bloqueio dos EUA seguem como risco de fundo, sem desdobramento novo nesta janela"
     },
     {
       "chave": "demanda-chips-ia",
       "tema": "Demanda por chips de IA",
       "vies": "bull",
       "peso": 1,
-      "porque": "Relatos de pedido de US$ 250 bi da SpaceX sustentaram o rebote de Nvidia e semis"
+      "porque": "Narrativa de demanda por IA segue sustentando Nvidia, mesmo com semis atrasados na semana"
     },
     {
       "chave": "tregua-eua-china",
       "tema": "Trégua comercial EUA-China prorrogada",
       "vies": "bull",
-      "peso": 1,
-      "porque": "Prorrogação até 10/07/2027 afasta o vencimento de 10/01, mas falta confirmação de Pequim"
+      "peso": 2,
+      "porque": "Pequim confirmou a prorrogação até 10/07/2027 e a trégua puxou a alta de NY na quinta"
     }
   ],
   "nota_sugerida": -1,
