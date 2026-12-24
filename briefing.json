@@ -1,73 +1,55 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-23T23:43:00Z",
-  "data": "2026-12-23",
-  "janela": "noite",
+  "gerado_em": "2026-12-24T10:43:59Z",
+  "data": "2026-12-24",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "PCE de novembro: núcleo em 3,4% a/a (máxima em três anos, ante 3,3% em outubro) e cheio em 3,8% vs 3,7% esperado; no mês, +0,2% e +0,1%, em linha",
-      "categoria": "macro",
-      "fonte": "The Motley Fool (Reuters/CNBC)",
-      "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/"
-    },
-    {
-      "texto": "CME FedWatch: chance de alta de 0,25 p.p. na reunião de janeiro subiu de cerca de 83% para 85% após o PCE; para março, cerca de 62,5%",
-      "categoria": "bc",
-      "fonte": "The Motley Fool (CME FedWatch)",
-      "url": "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/"
-    },
-    {
-      "texto": "PIB dos EUA do 3º tri na leitura final: +4,3% anualizado",
-      "categoria": "macro",
-      "fonte": "Invezz",
-      "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
-    },
-    {
-      "texto": "Trump sinalizou resistência a sancionar o pacote de controle de exportação de chips aprovado pelo Congresso e disse que ele poderia iniciar uma guerra comercial",
-      "categoria": "semis",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-    },
-    {
-      "texto": "Trégua comercial EUA-China e suspensão dos controles chineses de terras raras vencem em 10/01; Pequim promete 'medidas' contra o pacote de chips",
+      "texto": "Secretário do Tesouro, Scott Bessent, anunciou na quarta (23/12) a prorrogação por seis meses da trégua comercial EUA-China, de 10/01 para 10/07/2027, com alívio em restrições de terras raras",
       "categoria": "geopolitica",
-      "fonte": "Asia Times",
-      "url": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"
+      "fonte": "Kaohoon International",
+      "url": "https://www.kaohooninternational.com/markets/597150"
     },
     {
-      "texto": "Sexta (25/12) às 05h de Brasília (08h UTC): vencimento de cerca de US$ 9,5 bi em opções de BTC na Deribit (US$ 5,5 bi em calls e US$ 4 bi em puts)",
+      "texto": "Pequim ainda não havia confirmado a duração da prorrogação; segundo a Reuters, a China avalia endurecer exportações de terras raras se o pacote de chips virar lei",
+      "categoria": "geopolitica",
+      "fonte": "The Company Chronicle (Reuters/BBC)",
+      "url": "https://thecompanychronicle.com/story/the-nightcap-december-23-2026"
+    },
+    {
+      "texto": "Trump segue sem dizer se sanciona o pacote de controle de exportação de chips aprovado por unanimidade no Congresso",
+      "categoria": "semis",
+      "fonte": "BBN Times",
+      "url": "https://www.bbntimes.com/global-economy/s-p-500-futures-rise-0-18-to-7-455-25-as-us-china-trade-truce-is-extended-what-to-expect-before-the-christmas-eve-close"
+    },
+    {
+      "texto": "Hoje (24/12) as bolsas de NY fecham às 15h de Brasília (13h em NY) e os futuros do S&P param às 15h15; sexta (25/12) fechado; futuros reabrem domingo (27/12) às 20h de Brasília",
       "categoria": "agenda",
-      "fonte": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-slips-46k-900m-weekly-etf-outflows"
+      "fonte": "BBN Times",
+      "url": "https://www.bbntimes.com/global-economy/s-p-500-futures-rise-0-18-to-7-455-25-as-us-china-trade-truce-is-extended-what-to-expect-before-the-christmas-eve-close"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "NY fechou em alta liderada por tech: Nasdaq +1,14% (25.028,96), S&P 500 +0,82% (7.378,44) e Dow +0,65% (50.106,46)",
+      "texto": "Futuros sobem levemente em sessão de liquidez reduzida após a prorrogação da trégua: NQ 28.215,25 (+0,26%) e ES 7.456,75 (+0,20%); VIX em 15,59 (−0,57%)",
       "categoria": "mercados",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      "fonte": "Kaohoon International / precos.json (Yahoo/Deribit)",
+      "url": "https://www.kaohooninternational.com/markets/597150"
     },
     {
-      "texto": "Nvidia subiu 4,36% (US$ 140,81) com relatos de pedido de US$ 250 bi em chips pela SpaceX; AMD +2,5% e Broadcom +2,8%; SOX +1,75% (9.831,27)",
-      "categoria": "semis",
-      "fonte": "The Motley Fool / precos.json (Yahoo)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
-    },
-    {
-      "texto": "Futuros após o fechamento: NQ 28.224,75 (+0,29%) e ES 7.458,25 (+0,23%); VIX caiu para 15,68 (−9,63%)",
+      "texto": "Ásia fechou em alta moderada nesta quinta: Nikkei +0,70% (60.615,39) e KOSPI +0,44% (5.246,43)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "Petróleo em queda no dia, com o WTI perto de US$ 81,39 (−3,5%); recuo ajudou ações de aéreas",
-      "categoria": "geopolitica",
-      "fonte": "Yahoo Finance / AP via BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
+      "texto": "Yield do Treasury de 10 anos fechou quarta em 5,03% (+1 bp), acima de 5% mesmo com o rali das ações",
+      "categoria": "mercados",
+      "fonte": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/the-nightcap-december-23-2026"
     },
     {
-      "texto": "BTC devolveu parte do rali de terça: 47.003 (−2,05% em 24 h); DVOL em 64,0 (−4,1%)",
+      "texto": "BTC recuperou parte da queda de quarta: 48.325,5 (+2,32% em 24 h), antes do vencimento de opções de sexta na Deribit",
       "categoria": "cripto",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -78,30 +60,37 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Pacote segue à espera de Trump, que resiste a sancioná-lo; semis repicaram, mas China ameaça retaliar antes de 10/01"
+      "porque": "Pacote segue à espera de Trump; a China ameaça retaliar com terras raras se ele virar lei"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Núcleo do PCE na máxima de três anos e PIB forte elevaram a 85% a chance de alta em janeiro"
+      "porque": "Mercado precifica cerca de 85% de chance de alta em 26-27/01 e o yield de 10 anos segue acima de 5%"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques a navios continuam, mas o petróleo recuou hoje"
+      "porque": "Ataques a navios seguem como risco de fundo, sem desdobramento novo nesta janela"
     },
     {
       "chave": "demanda-chips-ia",
       "tema": "Demanda por chips de IA",
       "vies": "bull",
       "peso": 1,
-      "porque": "Relatos de pedido de US$ 250 bi da SpaceX puxaram Nvidia e o rebote de semis"
+      "porque": "Relatos de pedido de US$ 250 bi da SpaceX sustentaram o rebote de Nvidia e semis"
+    },
+    {
+      "chave": "tregua-eua-china",
+      "tema": "Trégua comercial EUA-China prorrogada",
+      "vies": "bull",
+      "peso": 1,
+      "porque": "Prorrogação até 10/07/2027 afasta o vencimento de 10/01, mas falta confirmação de Pequim"
     }
   ],
-  "nota_sugerida": -2,
+  "nota_sugerida": -1,
   "escala_nota": 7
 }
