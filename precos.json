@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-24T07:16:17Z",
-  "gerado_em_brt": "2026-12-24 04:16",
+  "gerado_em": "2026-12-24T10:40:55Z",
+  "gerado_em_brt": "2026-12-24 07:40",
   "marcos_meses": 3,
   "ativos": {
     "NQ": {
       "fonte": "yahoo",
       "simbolo": "NQ=F",
-      "ultimo": 28137.75,
-      "hora_ultimo": "2026-12-24T07:06:14Z",
+      "ultimo": 28215.25,
+      "hora_ultimo": "2026-12-24T10:30:53Z",
       "sessao": "2026-12-24",
       "fechamento_anterior": 28142.5,
-      "variacao_dia_pct": -0.02,
+      "variacao_dia_pct": 0.26,
       "max_3m": 31616.5,
       "min_3m": 24976.5,
       "ath": 31616.5,
@@ -23,11 +23,11 @@
     "ES": {
       "fonte": "yahoo",
       "simbolo": "ES=F",
-      "ultimo": 7452.75,
-      "hora_ultimo": "2026-12-24T07:06:14Z",
+      "ultimo": 7456.75,
+      "hora_ultimo": "2026-12-24T10:30:53Z",
       "sessao": "2026-12-24",
       "fechamento_anterior": 7441.5,
-      "variacao_dia_pct": 0.15,
+      "variacao_dia_pct": 0.2,
       "max_3m": 7897.5,
       "min_3m": 6862.25,
       "ath": 7897.5,
@@ -55,11 +55,11 @@
     "VIX": {
       "fonte": "yahoo",
       "simbolo": "^VIX",
-      "ultimo": 15.68,
-      "hora_ultimo": "2026-12-23T21:15:01Z",
-      "sessao": "2026-12-23",
-      "fechamento_anterior": 17.0,
-      "variacao_dia_pct": -7.76,
+      "ultimo": 15.59,
+      "hora_ultimo": "2026-12-24T10:25:46Z",
+      "sessao": "2026-12-24",
+      "fechamento_anterior": 15.68,
+      "variacao_dia_pct": -0.57,
       "max_3m": 40.029998779296875,
       "min_3m": 14.119999885559082,
       "ath": 89.52999877929688,
@@ -100,11 +100,11 @@
     "BTC": {
       "fonte": "deribit",
       "simbolo": "BTC-PERPETUAL",
-      "ultimo": 47730.0,
-      "hora_ultimo": "2026-12-24T07:16:19Z",
+      "ultimo": 48325.5,
+      "hora_ultimo": "2026-12-24T10:40:56Z",
       "sessao": "2026-12-24",
-      "variacao_24h_pct": 0.82,
-      "max_3m": 87292.0,
+      "variacao_24h_pct": 2.32,
+      "max_3m": 87248.5,
       "min_3m": 40500.0,
       "ath": 126307.0,
       "ath_data": "2025-10-06",
@@ -119,9 +119,11 @@
       "hora_ultimo": "2026-12-24T07:00:00Z",
       "sessao": "2026-12-24",
       "variacao_24h_pct": -4.53,
-      "desatualizado": false,
-      "erro": null
+      "desatualizado": true,
+      "erro": "https://www.deribit.com/api/v2/public/get_volatility_index_data -> HTTP Error 400: Bad Request"
     }
   },
-  "erros": []
+  "erros": [
+    "DVOL: https://www.deribit.com/api/v2/public/get_volatility_index_data -> HTTP Error 400: Bad Request"
+  ]
 }
