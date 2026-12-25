@@ -1,70 +1,47 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-24T23:42:48Z",
-  "data": "2026-12-24",
-  "janela": "noite",
+  "gerado_em": "2026-12-25T10:42:02Z",
+  "data": "2026-12-25",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Trump disse à NBC que não vai vetar e que sancionará o pacote de controle de exportação de chips (\"I'm not going to do a veto\"); no Polymarket, chance de não haver veto subiu a 84%",
-      "categoria": "semis",
-      "fonte": "Stocktwits / Unusual Whales",
-      "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA"
+      "texto": "Bolsas dos EUA e da Europa fechadas nesta sexta (25/12) pelo Natal; Hong Kong, Coreia e Austrália também não abriram",
+      "categoria": "agenda",
+      "fonte": "AP (Boston 25 News) / Chip Dispatch",
+      "url": "https://www.boston25news.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
     },
     {
-      "texto": "Chancelaria e Ministério do Comércio da China disseram nesta quinta (24/12) que o pacote rompe entendimentos anteriores e prometeram contramedidas firmes, mirando terras raras",
-      "categoria": "geopolitica",
-      "fonte": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA"
+      "texto": "Inflação núcleo de Tóquio subiu a 3,1% em dezembro (de 2,8%)",
+      "categoria": "macro",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day"
     },
     {
-      "texto": "Ministério do Comércio da China confirmou nesta quinta (24/12) a prorrogação por seis meses da trégua comercial com os EUA, até 10/07/2027",
-      "categoria": "geopolitica",
-      "fonte": "AP (ABC News)",
-      "url": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399"
-    },
-    {
-      "texto": "CME FedWatch segue apontando o mercado majoritariamente precificando alta de 0,25 p.p. na reunião do Fed de janeiro",
-      "categoria": "bc",
-      "fonte": "Unusual Whales",
-      "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
-    },
-    {
-      "texto": "Cerca de US$ 10 bi em opções de BTC (~44% do OI da Deribit) vencem amanhã (25/12) às 05h de Brasília (08h UTC); o vencimento mensal da CME liquidou hoje às 13h de Brasília",
+      "texto": "ETFs spot de BTC nos EUA tiveram entrada líquida de US$ 281,7 mi na quinta (24/12), liderada por FBTC e IBIT (dados SoSoValue)",
       "categoria": "cripto",
-      "fonte": "crypto.news / CryptoSlate",
-      "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+      "fonte": "CoinGape",
+      "url": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "NY fechou em alta na sessão encurtada de quinta (24/12) com a trégua EUA-China: S&P 500 +0,7% (7.430), Dow +0,9% (50.539) e Nasdaq +0,6% (25.187); S&P +1,8% na semana",
+      "texto": "Ásia caiu em pregão esvaziado de Natal: Nikkei −0,61% (60.245), Shanghai −0,4% e Shenzhen −1,47% no meio da tarde, sem gatilho específico",
       "categoria": "mercados",
-      "fonte": "Kiplinger",
-      "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
+      "fonte": "precos.json (Yahoo/Deribit) / AP / Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day"
     },
     {
-      "texto": "Semis ficaram para trás: SOX −0,90% no dia (9.743) e −4,4% na semana; Marvell −2,4% e ASML −1,5%, com Nvidia +0,7%",
+      "texto": "Chips de Tóquio pressionados nesta sexta (25/12): Advantest −2,1%, Tokyo Electron −1,7% e SoftBank −2,3% perto do fechamento",
       "categoria": "semis",
-      "fonte": "Unusual Whales / precos.json (Yahoo/Deribit)",
-      "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day"
     },
     {
-      "texto": "Ações de terras raras viraram após a fala de Trump: MP Materials apagou queda de 8% e fechou em +3,7%; USA Rare Earth +4,7% após cair quase 11%",
-      "categoria": "mercados",
-      "fonte": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA"
-    },
-    {
-      "texto": "VIX caiu a 14,82 (−5,48%) na sessão de quinta",
-      "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "BTC estendeu o rebote antes do vencimento de opções: 49.291 (+4,87% em 24 h); Strategy +7,3% e Coinbase +3,6% em NY",
+      "texto": "BTC passou de US$ 50 mil após o vencimento de US$ 10,8 bi em opções de BTC e ETH hoje às 05h de Brasília (max pain do BTC em 60 mil); 50.579,5 (+4,62% em 24 h)",
       "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit) / Unusual Whales",
-      "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"
+      "fonte": "CoinGape / precos.json (Yahoo/Deribit)",
+      "url": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
     }
   ],
   "pontos_sugeridos": [
@@ -73,21 +50,21 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Trump diz que vai sancionar e a China promete contramedidas em terras raras; SOX caiu 4,4% na semana"
+      "porque": "Trump diz que vai sancionar e Pequim ameaça retaliar via terras raras; chips de Tóquio caíram no Natal"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "FedWatch segue precificando alta de 0,25 p.p. em janeiro, com yield de 10 anos perto de 5%"
+      "porque": "Mercado segue precificando alta de 0,25 p.p. em janeiro, com yield de 10 anos em 5,03%"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques a navios e bloqueio dos EUA seguem como risco de fundo, sem desdobramento novo nesta janela"
+      "porque": "Ataques a navios seguem como risco de fundo; Brent em US$ 88, sem desdobramento novo nesta janela"
     },
     {
       "chave": "demanda-chips-ia",
@@ -101,7 +78,7 @@
       "tema": "Trégua comercial EUA-China prorrogada",
       "vies": "bull",
       "peso": 2,
-      "porque": "Pequim confirmou a prorrogação até 10/07/2027 e a trégua puxou a alta de NY na quinta"
+      "porque": "Trégua prorrogada até julho de 2027 segue como apoio aos ativos de risco"
     }
   ],
   "nota_sugerida": -1,
