@@ -1,46 +1,28 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-25T10:42:02Z",
+  "gerado_em": "2026-12-25T23:42:26Z",
   "data": "2026-12-25",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Bolsas dos EUA e da Europa fechadas nesta sexta (25/12) pelo Natal; Hong Kong, Coreia e Austrália também não abriram",
-      "categoria": "agenda",
-      "fonte": "AP (Boston 25 News) / Chip Dispatch",
-      "url": "https://www.boston25news.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
+      "texto": "Trump tem até 01/01 para sancionar ou vetar a lei de controle de exportação de chips de IA aprovada por unanimidade; disse \"vamos ver\" e que ela pode derrubar ações de chips",
+      "categoria": "semis",
+      "fonte": "Reuters (Korea Times) / ABC News",
+      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
     },
     {
-      "texto": "Inflação núcleo de Tóquio subiu a 3,1% em dezembro (de 2,8%)",
-      "categoria": "macro",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day"
-    },
-    {
-      "texto": "ETFs spot de BTC nos EUA tiveram entrada líquida de US$ 281,7 mi na quinta (24/12), liderada por FBTC e IBIT (dados SoSoValue)",
-      "categoria": "cripto",
-      "fonte": "CoinGape",
-      "url": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
+      "texto": "Sem ação de Trump até 01/01, a lei vira lei sem assinatura; China avalia amplas restrições à exportação de terras raras, incluindo proibição total, se ela entrar em vigor",
+      "categoria": "geopolitica",
+      "fonte": "Reuters (Korea Times)",
+      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Ásia caiu em pregão esvaziado de Natal: Nikkei −0,61% (60.245), Shanghai −0,4% e Shenzhen −1,47% no meio da tarde, sem gatilho específico",
-      "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit) / AP / Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day"
-    },
-    {
-      "texto": "Chips de Tóquio pressionados nesta sexta (25/12): Advantest −2,1%, Tokyo Electron −1,7% e SoftBank −2,3% perto do fechamento",
-      "categoria": "semis",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/1-47-off-shenzhen-slides-tokyo-chip-names-fall-on-christmas-day"
-    },
-    {
-      "texto": "BTC passou de US$ 50 mil após o vencimento de US$ 10,8 bi em opções de BTC e ETH hoje às 05h de Brasília (max pain do BTC em 60 mil); 50.579,5 (+4,62% em 24 h)",
+      "texto": "BTC segue perto de US$ 50 mil no Natal, em 49.887,5 (+1,32% em 24 h); DVOL recuou 6% no dia, para 59,2",
       "categoria": "cripto",
-      "fonte": "CoinGape / precos.json (Yahoo/Deribit)",
+      "fonte": "precos.json (Yahoo/Deribit)",
       "url": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
     }
   ],
@@ -50,21 +32,22 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Trump diz que vai sancionar e Pequim ameaça retaliar via terras raras; chips de Tóquio caíram no Natal"
+      "porque": "Lei aprovada no Congresso vira lei em 01/01 sem veto; Trump hesita e Pequim ameaça retaliar com terras raras",
+      "revisao": "2027-01-01"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Mercado segue precificando alta de 0,25 p.p. em janeiro, com yield de 10 anos em 5,03%"
+      "porque": "Mercado segue precificando alta de 0,25 p.p. em janeiro, sem fato novo no feriado"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques a navios seguem como risco de fundo; Brent em US$ 88, sem desdobramento novo nesta janela"
+      "porque": "Ataques a navios seguem como risco de fundo; sem desdobramento novo nesta janela"
     },
     {
       "chave": "demanda-chips-ia",
@@ -78,7 +61,7 @@
       "tema": "Trégua comercial EUA-China prorrogada",
       "vies": "bull",
       "peso": 2,
-      "porque": "Trégua prorrogada até julho de 2027 segue como apoio aos ativos de risco"
+      "porque": "Trégua prorrogada até julho de 2027 segue como apoio, mas fica em risco se a lei de chips avançar"
     }
   ],
   "nota_sugerida": -1,
