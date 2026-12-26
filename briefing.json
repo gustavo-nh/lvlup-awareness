@@ -1,39 +1,27 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-26T10:49:14Z",
+  "gerado_em": "2026-12-26T23:43:35Z",
   "data": "2026-12-26",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "Trump disse à NBC em 24/12 que vai sancionar a lei de controle de exportação de chips de IA (\"não vou vetar\"), embora ela possa \"causar muitos problemas\"; ainda sem data",
-      "categoria": "semis",
-      "fonte": "AP (ABC News) / Axios",
-      "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+      "texto": "Coinbase confirma em 25/12 que bug no processamento de depósitos foi explorado para tirar caixa corporativo; rastreadores on-chain estimam US$ 80–86 mi; clientes não afetados, bug corrigido",
+      "categoria": "cripto",
+      "fonte": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
     },
     {
-      "texto": "Chancelaria chinesa diz que a lei é \"séria ruptura\" do entendimento Trump-Xi e promete \"contramedidas resolutas\" se ela entrar em vigor",
-      "categoria": "geopolitica",
-      "fonte": "AP (ABC News)",
-      "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+      "texto": "Ata da última reunião do Fed (alta unânime de juros) sai na quarta (30/12); semana tem ainda PMIs oficiais da China e feriado de Ano-Novo encurtando pregões",
+      "categoria": "agenda",
+      "fonte": "Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
     },
     {
-      "texto": "Guarda Revolucionária diz que mais 4 petroleiros bateram em minas perto de Hormuz em 25/12 (14 em dois dias, sem confirmação); Bessent chama as alegações de falsas e diz que o estreito segue aberto",
-      "categoria": "geopolitica",
-      "fonte": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
-    },
-    {
-      "texto": "Trump disse em 25/12 que os EUA \"controlam o petróleo do Irã e o Estreito de Hormuz\"; comandante da Guarda Revolucionária promete \"resposta esmagadora e rápida\"",
-      "categoria": "geopolitica",
-      "fonte": "Gulf News",
-      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
-    },
-    {
-      "texto": "Milícia Kataeb Hezbollah reivindica ataque a base dos EUA no Kuwait em 25/12; petroleiro atingido por projétil perto de Al Jubail (Arábia Saudita), sem feridos",
-      "categoria": "geopolitica",
-      "fonte": "Gulf News",
-      "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
+      "texto": "Mercado precifica cerca de 85% de chance de alta de 0,25 p.p. na reunião do Fed de 26–27/01, após núcleo do PCE de novembro em 3,4% em 12 meses, o maior em cerca de três anos",
+      "categoria": "bc",
+      "fonte": "investingLive",
+      "url": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/"
     }
   ],
   "moveu_mercados": [],
@@ -51,7 +39,8 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Mercado segue precificando alta de 0,25 p.p. em janeiro, sem fato novo no feriado"
+      "porque": "Mercado precifica cerca de 85% de chance de alta de 0,25 p.p. em 27/01; ata do Fed sai em 30/12",
+      "revisao": "2026-12-30"
     },
     {
       "chave": "tensao-ira-hormuz",

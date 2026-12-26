@@ -1,7 +1,16 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T22:18:50Z",
+  "atualizado_em": "2026-12-26T23:43:35Z",
   "alertas": [
+    {
+      "id": "2026-12-25-hack-coinbase",
+      "gerado_em": "2026-12-26T23:43:35Z",
+      "categoria": "cripto",
+      "titulo": "Coinbase confirma exploit e perda de caixa corporativo",
+      "texto": "Coinbase diz que bug no processamento de depósitos foi explorado em 25/12 para tirar caixa corporativo; rastreadores on-chain estimam US$ 80–86 mi, convertidos em ETH e DAI. Clientes não afetados; bug corrigido.",
+      "fonte": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
     {
       "id": "2026-12-17-recorde-ataques-petroleiros-golfo",
       "gerado_em": "2026-12-17T22:18:50Z",
