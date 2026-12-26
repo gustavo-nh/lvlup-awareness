@@ -1,38 +1,49 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-25T23:42:26Z",
-  "data": "2026-12-25",
-  "janela": "noite",
-  "modo": "util",
+  "gerado_em": "2026-12-26T10:49:14Z",
+  "data": "2026-12-26",
+  "janela": "manha",
+  "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "Trump tem até 01/01 para sancionar ou vetar a lei de controle de exportação de chips de IA aprovada por unanimidade; disse \"vamos ver\" e que ela pode derrubar ações de chips",
+      "texto": "Trump disse à NBC em 24/12 que vai sancionar a lei de controle de exportação de chips de IA (\"não vou vetar\"), embora ela possa \"causar muitos problemas\"; ainda sem data",
       "categoria": "semis",
-      "fonte": "Reuters (Korea Times) / ABC News",
-      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
+      "fonte": "AP (ABC News) / Axios",
+      "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
     },
     {
-      "texto": "Sem ação de Trump até 01/01, a lei vira lei sem assinatura; China avalia amplas restrições à exportação de terras raras, incluindo proibição total, se ela entrar em vigor",
+      "texto": "Chancelaria chinesa diz que a lei é \"séria ruptura\" do entendimento Trump-Xi e promete \"contramedidas resolutas\" se ela entrar em vigor",
       "categoria": "geopolitica",
-      "fonte": "Reuters (Korea Times)",
-      "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
-    }
-  ],
-  "moveu_mercados": [
+      "fonte": "AP (ABC News)",
+      "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770"
+    },
     {
-      "texto": "BTC segue perto de US$ 50 mil no Natal, em 49.887,5 (+1,32% em 24 h); DVOL recuou 6% no dia, para 59,2",
-      "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit)",
-      "url": "https://coingape.com/markets/bitcoin-price-reclaims-50k-on-christmas-day-after-10-83b-options-expiry-more-recovery/"
+      "texto": "Guarda Revolucionária diz que mais 4 petroleiros bateram em minas perto de Hormuz em 25/12 (14 em dois dias, sem confirmação); Bessent chama as alegações de falsas e diz que o estreito segue aberto",
+      "categoria": "geopolitica",
+      "fonte": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    },
+    {
+      "texto": "Trump disse em 25/12 que os EUA \"controlam o petróleo do Irã e o Estreito de Hormuz\"; comandante da Guarda Revolucionária promete \"resposta esmagadora e rápida\"",
+      "categoria": "geopolitica",
+      "fonte": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+    },
+    {
+      "texto": "Milícia Kataeb Hezbollah reivindica ataque a base dos EUA no Kuwait em 25/12; petroleiro atingido por projétil perto de Al Jubail (Arábia Saudita), sem feridos",
+      "categoria": "geopolitica",
+      "fonte": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
     }
   ],
+  "moveu_mercados": [],
   "pontos_sugeridos": [
     {
       "chave": "controle-exportacao-chips",
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Lei aprovada no Congresso vira lei em 01/01 sem veto; Trump hesita e Pequim ameaça retaliar com terras raras",
+      "porque": "Trump diz que vai sancionar a lei; Pequim promete contramedidas e avalia restringir terras raras",
       "revisao": "2027-01-01"
     },
     {
@@ -47,21 +58,21 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques a navios seguem como risco de fundo; sem desdobramento novo nesta janela"
+      "porque": "Irã alega petroleiros em minas e ameaça resposta; EUA negam e dizem que o estreito segue aberto"
     },
     {
       "chave": "demanda-chips-ia",
       "tema": "Demanda por chips de IA",
       "vies": "bull",
       "peso": 1,
-      "porque": "Narrativa de demanda por IA segue sustentando Nvidia, mesmo com semis atrasados na semana"
+      "porque": "Narrativa de demanda por IA segue sustentando Nvidia, sem fato novo no feriado"
     },
     {
       "chave": "tregua-eua-china",
       "tema": "Trégua comercial EUA-China prorrogada",
       "vies": "bull",
-      "peso": 2,
-      "porque": "Trégua prorrogada até julho de 2027 segue como apoio, mas fica em risco se a lei de chips avançar"
+      "peso": 1,
+      "porque": "Trégua vai até julho de 2027, mas perde força: Pequim diz que a lei de chips rompe o entendimento"
     }
   ],
   "nota_sugerida": -1,
