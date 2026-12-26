@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-26T10:40:54Z",
-  "gerado_em_brt": "2026-12-26 07:40",
+  "gerado_em": "2026-12-26T16:11:51Z",
+  "gerado_em_brt": "2026-12-26 13:11",
   "marcos_meses": 3,
   "ativos": {
     "NQ": {
@@ -100,10 +100,10 @@
     "BTC": {
       "fonte": "deribit",
       "simbolo": "BTC-PERPETUAL",
-      "ultimo": 49017.5,
-      "hora_ultimo": "2026-12-26T10:40:57Z",
+      "ultimo": 49346.5,
+      "hora_ultimo": "2026-12-26T16:11:52Z",
       "sessao": "2026-12-26",
-      "variacao_24h_pct": -3.15,
+      "variacao_24h_pct": -0.02,
       "max_3m": 87248.5,
       "min_3m": 40500.0,
       "ath": 126307.0,
@@ -119,9 +119,11 @@
       "hora_ultimo": "2026-12-26T10:00:00Z",
       "sessao": "2026-12-26",
       "variacao_24h_pct": 0.21,
-      "desatualizado": false,
-      "erro": null
+      "desatualizado": true,
+      "erro": "https://www.deribit.com/api/v2/public/get_volatility_index_data -> HTTP Error 400: Bad Request"
     }
   },
-  "erros": []
+  "erros": [
+    "DVOL: https://www.deribit.com/api/v2/public/get_volatility_index_data -> HTTP Error 400: Bad Request"
+  ]
 }
