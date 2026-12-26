@@ -1,11 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "DVOL|acima|acima|2026-12-16": {
-      "em": "2026-12-16T07:56:51Z",
-      "status": "enviado",
-      "texto": "⚠️ DVOL em 72,05 (gatilho: acima de 70,0)"
-    },
     "SOX|variacao_dia_pct|alta|2026-12-16": {
       "em": "2026-12-16T18:48:49Z",
       "status": "enviado",
