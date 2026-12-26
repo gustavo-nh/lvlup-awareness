@@ -1,11 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "VIX|acima|acima|2026-12-15": {
-      "em": "2026-12-15T23:41:00Z",
-      "status": "enviado",
-      "texto": "⚠️ VIX em 25,40 (gatilho: acima de 25,0)"
-    },
     "DVOL|acima|acima|2026-12-16": {
       "em": "2026-12-16T07:56:51Z",
       "status": "enviado",
