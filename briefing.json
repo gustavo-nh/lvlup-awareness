@@ -1,35 +1,63 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-27T10:43:22Z",
+  "gerado_em": "2026-12-27T23:43:08Z",
   "data": "2026-12-27",
-  "janela": "manha",
-  "modo": "fim_de_semana",
+  "janela": "noite",
+  "modo": "domingo_noite",
   "fatos_relevantes": [
     {
-      "texto": "Trump ainda não sancionou a lei de controle de exportação de chips de IA; prazo para sancionar ou vetar vai até 01/01 e Pequim repete que responderá com contramedidas",
+      "texto": "Lei de controle de exportação de chips de IA segue na mesa de Trump, que disse que vai sancionar e descartou veto; Pequim promete contramedidas e terras raras estão no radar",
       "categoria": "geopolitica",
-      "fonte": "dpa / News Tribune",
-      "url": "https://www.newstribune.com/news/2026/dec/27/china-threatens-retaliation-as-trump-says-he-will/"
+      "fonte": "BBN Times",
+      "url": "https://www.bbntimes.com/financial/s-p-500-futures-rise-0-66-to-7-490-25-as-china-truce-lifts-wall-street-what-to-expect-when-markets-reopen-after-christmas"
     },
     {
-      "texto": "ETFs de bitcoin à vista nos EUA caminham para o primeiro ano de saídas líquidas (US$ 7,45 bi até 24/12), apesar de entrada de US$ 281,7 mi em 24/12, a maior desde 08/12",
-      "categoria": "cripto",
-      "fonte": "Cryptonews / Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html"
+      "texto": "UKMTO relata petroleiros atingidos por projéteis no Golfo (a nordeste de Jubail) e em Hormuz no fim de semana; Irã diz que quatro petroleiros bateram em minas no domingo (sem confirmação)",
+      "categoria": "geopolitica",
+      "fonte": "Iran International / Khaleej Times",
+      "url": "https://www.iranintl.com/en/liveblog/202612267802"
     },
     {
-      "texto": "Israel ataca prédio ao sul de Beirute no sábado (26/12) mirando membro do Hezbollah; Iraque põe forças em alerta máximo após aviso do Kataib Hezbollah sobre a embaixada dos EUA",
+      "texto": "Houthis atacam a Arábia Saudita: destroços de míssil interceptado mataram 2 em Riade no sábado (26/12) e grupo reivindica ataque a estação de energia em Jeddah no domingo; Tadawul caiu 0,66%",
       "categoria": "geopolitica",
-      "fonte": "Profile News",
-      "url": "https://www.profilenews.com/en/daily-report-december-26-2026/"
+      "fonte": "The Company Chronicle / Khaleej Times",
+      "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
+    },
+    {
+      "texto": "Chefe nuclear do Irã, Mohammad Eslami, diz que o programa segue sem redução e descarta negociar a transferência do urânio enriquecido para o exterior",
+      "categoria": "geopolitica",
+      "fonte": "Iran International",
+      "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+      "texto": "Agenda: ata do FOMC (reunião de 08–09/12, alta para 4,00–4,25%) sai qua (30/12) às 16h de Brasília (14h em Nova York); futuros precificavam ~85% de chance de nova alta em 27/01 (dado de 24/12)",
+      "categoria": "agenda",
+      "fonte": "Newsquawk / Kalkine",
+      "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+    },
+    {
+      "texto": "Agenda: leilões do Tesouro dos EUA de 2 anos (US$ 69 bi) e 5 anos (US$ 70 bi) na seg (28/12) e de 7 anos (US$ 44 bi) na ter (29/12); pedidos de seguro-desemprego na qui (31/12)",
+      "categoria": "agenda",
+      "fonte": "Kalkine / Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "texto": "Agenda: PMIs oficiais de dezembro da China com data de 31/12 (indústria esperada em 49,4); Japão, Coreia e Alemanha fecham em 31/12 e mercados globais fecham em 01/01",
+      "categoria": "agenda",
+      "fonte": "Newsquawk / Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "BTC segue perto de US$ 49–50 mil em mercado fino de feriado (49.768; +1,5% em 24 h); liquidações de futuros passaram de US$ 100 mi no sábado, cerca de US$ 74,5 mi em compras",
+      "texto": "Futuros reabriram no domingo em leve queda: NQ −0,39% (28.162,25) e ES −0,27% (7.474,25) na sessão de 27/12",
+      "categoria": "mercados",
+      "fonte": "precos.json (Yahoo/Deribit)"
+    },
+    {
+      "texto": "BTC segue de lado perto de US$ 49 mil no fim de semana (49.182; −0,2% em 24 h); DVOL em 62,7 (+2,5% em 24 h)",
       "categoria": "cripto",
-      "fonte": "Investing.com",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179"
+      "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
   "pontos_sugeridos": [
@@ -38,7 +66,7 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Trump diz que vai sancionar até 01/01; Pequim promete contramedidas e avalia restringir terras raras",
+      "porque": "Trump tem até 01/01 para sancionar e diz que vai; Pequim promete contramedidas, com terras raras no radar",
       "revisao": "2027-01-01"
     },
     {
@@ -46,7 +74,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Mercado precifica alta em janeiro e mais duas ou três em 2027; ata do Fed sai em 30/12",
+      "porque": "Futuros viam ~85% de alta em 27/01; ata de 30/12 às 16h pode reforçar ou aliviar essa precificação",
       "revisao": "2026-12-30"
     },
     {
@@ -54,21 +82,21 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Irã segue alegando petroleiros em minas; região tem novos ataques no Líbano e alerta máximo no Iraque"
+      "porque": "Novos petroleiros atingidos no Golfo e em Hormuz, ataques houthis à Arábia Saudita e Irã fechado a negociar urânio"
     },
     {
       "chave": "demanda-chips-ia",
       "tema": "Demanda por chips de IA",
       "vies": "bull",
       "peso": 1,
-      "porque": "Narrativa de demanda por IA segue sustentando Nvidia, sem fato novo no feriado"
+      "porque": "Narrativa de demanda por IA segue de pé, sem fato novo no feriado"
     },
     {
       "chave": "tregua-eua-china",
       "tema": "Trégua comercial EUA-China prorrogada",
       "vies": "bull",
       "peso": 1,
-      "porque": "Trégua vai até 10/07/2027, mas perde força: Pequim diz que a lei de chips rompe o entendimento"
+      "porque": "Trégua vai até 07/2027, mas perde força se a lei de chips for sancionada e Pequim retaliar"
     }
   ],
   "nota_sugerida": -1,
