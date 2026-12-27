@@ -1,37 +1,44 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-26T23:43:35Z",
-  "data": "2026-12-26",
-  "janela": "noite",
+  "gerado_em": "2026-12-27T10:43:22Z",
+  "data": "2026-12-27",
+  "janela": "manha",
   "modo": "fim_de_semana",
   "fatos_relevantes": [
     {
-      "texto": "Coinbase confirma em 25/12 que bug no processamento de depósitos foi explorado para tirar caixa corporativo; rastreadores on-chain estimam US$ 80–86 mi; clientes não afetados, bug corrigido",
+      "texto": "Trump ainda não sancionou a lei de controle de exportação de chips de IA; prazo para sancionar ou vetar vai até 01/01 e Pequim repete que responderá com contramedidas",
+      "categoria": "geopolitica",
+      "fonte": "dpa / News Tribune",
+      "url": "https://www.newstribune.com/news/2026/dec/27/china-threatens-retaliation-as-trump-says-he-will/"
+    },
+    {
+      "texto": "ETFs de bitcoin à vista nos EUA caminham para o primeiro ano de saídas líquidas (US$ 7,45 bi até 24/12), apesar de entrada de US$ 281,7 mi em 24/12, a maior desde 08/12",
       "categoria": "cripto",
-      "fonte": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+      "fonte": "Cryptonews / Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html"
     },
     {
-      "texto": "Ata da última reunião do Fed (alta unânime de juros) sai na quarta (30/12); semana tem ainda PMIs oficiais da China e feriado de Ano-Novo encurtando pregões",
-      "categoria": "agenda",
-      "fonte": "Trading Economics",
-      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
-    },
-    {
-      "texto": "Mercado precifica cerca de 85% de chance de alta de 0,25 p.p. na reunião do Fed de 26–27/01, após núcleo do PCE de novembro em 3,4% em 12 meses, o maior em cerca de três anos",
-      "categoria": "bc",
-      "fonte": "investingLive",
-      "url": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/"
+      "texto": "Israel ataca prédio ao sul de Beirute no sábado (26/12) mirando membro do Hezbollah; Iraque põe forças em alerta máximo após aviso do Kataib Hezbollah sobre a embaixada dos EUA",
+      "categoria": "geopolitica",
+      "fonte": "Profile News",
+      "url": "https://www.profilenews.com/en/daily-report-december-26-2026/"
     }
   ],
-  "moveu_mercados": [],
+  "moveu_mercados": [
+    {
+      "texto": "BTC segue perto de US$ 49–50 mil em mercado fino de feriado (49.768; +1,5% em 24 h); liquidações de futuros passaram de US$ 100 mi no sábado, cerca de US$ 74,5 mi em compras",
+      "categoria": "cripto",
+      "fonte": "Investing.com",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179"
+    }
+  ],
   "pontos_sugeridos": [
     {
       "chave": "controle-exportacao-chips",
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Trump diz que vai sancionar a lei; Pequim promete contramedidas e avalia restringir terras raras",
+      "porque": "Trump diz que vai sancionar até 01/01; Pequim promete contramedidas e avalia restringir terras raras",
       "revisao": "2027-01-01"
     },
     {
@@ -39,7 +46,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Mercado precifica cerca de 85% de chance de alta de 0,25 p.p. em 27/01; ata do Fed sai em 30/12",
+      "porque": "Mercado precifica alta em janeiro e mais duas ou três em 2027; ata do Fed sai em 30/12",
       "revisao": "2026-12-30"
     },
     {
@@ -47,7 +54,7 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Irã alega petroleiros em minas e ameaça resposta; EUA negam e dizem que o estreito segue aberto"
+      "porque": "Irã segue alegando petroleiros em minas; região tem novos ataques no Líbano e alerta máximo no Iraque"
     },
     {
       "chave": "demanda-chips-ia",
@@ -61,7 +68,7 @@
       "tema": "Trégua comercial EUA-China prorrogada",
       "vies": "bull",
       "peso": 1,
-      "porque": "Trégua vai até julho de 2027, mas perde força: Pequim diz que a lei de chips rompe o entendimento"
+      "porque": "Trégua vai até 10/07/2027, mas perde força: Pequim diz que a lei de chips rompe o entendimento"
     }
   ],
   "nota_sugerida": -1,
