@@ -1,70 +1,87 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-28T10:43:18Z",
+  "gerado_em": "2026-12-28T23:44:03Z",
   "data": "2026-12-28",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Trump disse no domingo (27/12) que não vai assinar nem vetar a lei de controle de exportação de chips de IA, que passou por unanimidade e vira lei sem sua assinatura",
-      "categoria": "semis",
-      "fonte": "Korea JoongAng Daily (Yonhap)",
-      "url": "https://www.koreajoongangdaily.com/business/kospi-slips-over-2-on-chip-export-curb-woes/13043246"
-    },
-    {
-      "texto": "Ministério do Comércio da China ameaça contramedidas se a lei entrar em vigor; há relatos de que Pequim avalia proibir a exportação de terras raras (sem confirmação)",
+      "texto": "Cuba rompe relações diplomáticas com os EUA e manda diplomatas americanos deixarem o país; China, Rússia e México condenam o ataque",
       "categoria": "geopolitica",
-      "fonte": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"
+      "fonte": "Axios",
+      "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
     },
     {
-      "texto": "Após o ataque, Trump ameaça ofensiva bem mais forte se Cuba reagir e Hegseth fala em força esmagadora; Rússia chama de ataque não provocado e Irã condena",
+      "texto": "Autoridades do governo Trump disseram à CBS que não há novos ataques planejados contra Cuba; mercado absorveu a notícia por ver o conflito contido",
       "categoria": "geopolitica",
-      "fonte": "ABC News",
-      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+      "fonte": "CBS News",
+      "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
     },
     {
-      "texto": "Carteiras da Mt. Gox moveram 34.358 BTC (cerca de US$ 1,66 bi) para novos endereços nesta segunda, quase todo o saldo restante; não há confirmação de venda",
+      "texto": "Chancelaria da China promete contramedidas resolutas se a lei de controle de exportação de chips for implementada; lei vigora na sexta (01/01) salvo veto",
+      "categoria": "geopolitica",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html"
+    },
+    {
+      "texto": "Os 34.358 BTC da Mt. Gox foram para oito carteiras novas; nenhuma moeda tinha ido para exchange até a última checagem",
       "categoria": "cripto",
-      "fonte": "crypto.news",
-      "url": "https://crypto.news/bitcoin-price-key-events-crypto-market-week-ahead/"
+      "fonte": "BeInCrypto",
+      "url": "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
     },
     {
-      "texto": "Brent quase estável (−0,14%, US$ 90,67) na madrugada: esperança de negociação direta EUA-Irã compensa novos ataques a petroleiros",
-      "categoria": "mercados",
-      "fonte": "Business Recorder (Reuters)",
-      "url": "https://brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
+      "texto": "ETFs de BTC à vista acumulam saída líquida de US$ 7,54 bi em 2026 até 24/12 e caminham para o primeiro ano negativo desde o lançamento",
+      "categoria": "cripto",
+      "fonte": "FXStreet (SoSoValue)",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-slips-below-50k-as-etfs-face-first-annual-outflows-202612282153"
+    },
+    {
+      "texto": "Ata do Fed (reunião de 8–9/12, alta para 4,00%–4,25%) sai qua (30/12) às 16h de Brasília (14h em Nova York); PMI de Chicago às 11h45 de Brasília",
+      "categoria": "agenda",
+      "fonte": "Plus500",
+      "url": "https://us.plus500.com/en/newsandmarketinsights/28-december-week-ahead-us-chip-export-law-china-fed-minutes"
+    },
+    {
+      "texto": "PMIs oficiais da China qua (30/12) às 22h30 de Brasília (09h30 de 31/12 em Pequim); seguro-desemprego dos EUA qui (31/12) às 10h30; bolsas dos EUA fechadas sex (01/01)",
+      "categoria": "agenda",
+      "fonte": "Plus500",
+      "url": "https://us.plus500.com/en/newsandmarketinsights/28-december-week-ahead-us-chip-export-law-china-fed-minutes"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "EUA lançam ataque de precisão contra Cuba na madrugada de segunda: F-35 atingem estaleiro naval e instalações militares no porto de Havana; Trump fala em 32 bombas guiadas",
-      "categoria": "geopolitica",
-      "fonte": "ABC News",
-      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+      "texto": "Wall Street recupera a maior parte da queda da manhã em 28/12: Nasdaq −0,37% (25.093,78), S&P 500 −0,16% (7.418,97) e Dow −0,11% (50.482,30)",
+      "categoria": "mercados",
+      "fonte": "FinanceFeeds",
+      "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
     },
     {
-      "texto": "Futuros em queda na sessão de 28/12 com Cuba e lei de chips: NQ −1,02% (27.984,75) e ES −0,50% (7.457,00); VIX sobe 15,4% a 17,1",
+      "texto": "Chips se recuperam no pregão de 28/12: Nvidia fecha quase estável após cair cerca de 2% de manhã; Broadcom +1,4% e AMD +0,6%",
+      "categoria": "semis",
+      "fonte": "CBS News",
+      "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+    },
+    {
+      "texto": "Sessão de 28/12: SOX +0,84% (9.825,07) e VIX +4,1% (15,43); futuros à noite com NQ +0,15% (28.227) e ES +0,06% (7.485)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "KOSPI cai 2,05% (5.139,09) com a lei de chips dos EUA; Samsung −2,72% e SK Hynix −3,74%; Nikkei −0,49% (59.947,27)",
+      "texto": "Reportagem do FT de que a OpenAI ficou abaixo das metas internas no 4º tri pesa sobre Oracle (cerca de −3% de manhã), CoreWeave e Nebius",
       "categoria": "semis",
-      "fonte": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"
+      "fonte": "FinanceFeeds",
+      "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
     },
     {
-      "texto": "Em Hong Kong, SMIC cai mais de 5% e Hang Seng Tech mais de 3% no intradia, dentro de queda de 1,4% do Hang Seng",
-      "categoria": "semis",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/2-kospi-drop-5-smic-fall-ai-chip-bill-hits-asia-markets"
+      "texto": "Ações de terras raras sobem com a lei de chips e o risco de retaliação chinesa: USA Rare Earth cerca de +5% e Critical Metals +3,7% no início do pregão",
+      "categoria": "mercados",
+      "fonte": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html"
     },
     {
-      "texto": "BTC perde US$ 48 mil após o anúncio do ataque a Cuba (48.142; −3,2% em 24 h); DVOL em 64,9 (+5,8% em 24 h)",
+      "texto": "BTC volta a US$ 49.070 (−0,27% em 24 h) após mínima abaixo de 48 mil pela manhã; DVOL recua a 60,7 (−2,8% em 24 h)",
       "categoria": "cripto",
-      "fonte": "Finbold",
-      "url": "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/"
+      "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
   "pontos_sugeridos": [
@@ -73,22 +90,22 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Lei vira lei sem assinatura de Trump, já derruba chips na Ásia e Pequim ameaça contramedidas, com terras raras no radar",
+      "porque": "Lei vigora em 01/01 e Pequim promete contramedidas, com terras raras no radar; chips nos EUA já se recuperaram no dia",
       "revisao": "2027-01-01"
     },
     {
       "chave": "ataque-eua-cuba",
       "tema": "Ataque dos EUA a Cuba",
       "vies": "bear",
-      "peso": 2,
-      "porque": "Nova frente militar puxou futuros e BTC para baixo; EUA ameaçam ataque maior se Cuba reagir e Rússia avalia resposta"
+      "peso": 1,
+      "porque": "Cuba rompe relações, mas EUA dizem não planejar novos ataques e o mercado absorveu; perde força se não houver escalada"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Mercado precifica nova alta em 27/01; ata de qua (30/12) às 16h de Brasília pode reforçar ou aliviar",
+      "porque": "Fed subiu juros em 09/12 (4,00%–4,25%); ata de qua (30/12) às 16h de Brasília pode reforçar ou aliviar o viés",
       "revisao": "2026-12-30"
     },
     {
@@ -96,14 +113,14 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques a petroleiros seguem, mas esperança de negociação direta EUA-Irã segura o Brent"
+      "porque": "Ataques a petroleiros seguem sem fato novo hoje; esperança de negociação direta EUA-Irã segura o petróleo"
     },
     {
       "chave": "demanda-chips-ia",
       "tema": "Demanda por chips de IA",
       "vies": "bull",
       "peso": 1,
-      "porque": "Narrativa de demanda por IA segue de pé, sem fato novo"
+      "porque": "SOX sobe no dia, mas a reportagem do FT sobre a OpenAI abaixo das metas é um contraponto a acompanhar"
     },
     {
       "chave": "tregua-eua-china",
