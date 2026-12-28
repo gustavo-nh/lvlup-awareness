@@ -35,6 +35,11 @@
       "em": "2026-12-27T23:39:29Z",
       "status": "expirado",
       "texto": "Ira atinge recorde de petroleiros atacados no Golfo em 24h"
+    },
+    "noticia|2026-12-28-ataque-eua-cuba": {
+      "em": "2026-12-28T10:43:45Z",
+      "status": "enviado",
+      "texto": "EUA lançam ataque militar contra Cuba"
     }
   },
   "ultima_config_valida": {
