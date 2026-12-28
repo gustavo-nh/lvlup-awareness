@@ -1,63 +1,70 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-27T23:43:08Z",
-  "data": "2026-12-27",
-  "janela": "noite",
-  "modo": "domingo_noite",
+  "gerado_em": "2026-12-28T10:43:18Z",
+  "data": "2026-12-28",
+  "janela": "manha",
+  "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Lei de controle de exportação de chips de IA segue na mesa de Trump, que disse que vai sancionar e descartou veto; Pequim promete contramedidas e terras raras estão no radar",
+      "texto": "Trump disse no domingo (27/12) que não vai assinar nem vetar a lei de controle de exportação de chips de IA, que passou por unanimidade e vira lei sem sua assinatura",
+      "categoria": "semis",
+      "fonte": "Korea JoongAng Daily (Yonhap)",
+      "url": "https://www.koreajoongangdaily.com/business/kospi-slips-over-2-on-chip-export-curb-woes/13043246"
+    },
+    {
+      "texto": "Ministério do Comércio da China ameaça contramedidas se a lei entrar em vigor; há relatos de que Pequim avalia proibir a exportação de terras raras (sem confirmação)",
       "categoria": "geopolitica",
-      "fonte": "BBN Times",
-      "url": "https://www.bbntimes.com/financial/s-p-500-futures-rise-0-66-to-7-490-25-as-china-truce-lifts-wall-street-what-to-expect-when-markets-reopen-after-christmas"
+      "fonte": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"
     },
     {
-      "texto": "UKMTO relata petroleiros atingidos por projéteis no Golfo (a nordeste de Jubail) e em Hormuz no fim de semana; Irã diz que quatro petroleiros bateram em minas no domingo (sem confirmação)",
+      "texto": "Após o ataque, Trump ameaça ofensiva bem mais forte se Cuba reagir e Hegseth fala em força esmagadora; Rússia chama de ataque não provocado e Irã condena",
       "categoria": "geopolitica",
-      "fonte": "Iran International / Khaleej Times",
-      "url": "https://www.iranintl.com/en/liveblog/202612267802"
+      "fonte": "ABC News",
+      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
     },
     {
-      "texto": "Houthis atacam a Arábia Saudita: destroços de míssil interceptado mataram 2 em Riade no sábado (26/12) e grupo reivindica ataque a estação de energia em Jeddah no domingo; Tadawul caiu 0,66%",
-      "categoria": "geopolitica",
-      "fonte": "The Company Chronicle / Khaleej Times",
-      "url": "https://thecompanychronicle.com/story/weekend-brief-december-27-2026"
+      "texto": "Carteiras da Mt. Gox moveram 34.358 BTC (cerca de US$ 1,66 bi) para novos endereços nesta segunda, quase todo o saldo restante; não há confirmação de venda",
+      "categoria": "cripto",
+      "fonte": "crypto.news",
+      "url": "https://crypto.news/bitcoin-price-key-events-crypto-market-week-ahead/"
     },
     {
-      "texto": "Chefe nuclear do Irã, Mohammad Eslami, diz que o programa segue sem redução e descarta negociar a transferência do urânio enriquecido para o exterior",
-      "categoria": "geopolitica",
-      "fonte": "Iran International",
-      "url": "https://www.iranintl.com/en/liveblog/202612267802"
-    },
-    {
-      "texto": "Agenda: ata do FOMC (reunião de 08–09/12, alta para 4,00–4,25%) sai qua (30/12) às 16h de Brasília (14h em Nova York); futuros precificavam ~85% de chance de nova alta em 27/01 (dado de 24/12)",
-      "categoria": "agenda",
-      "fonte": "Newsquawk / Kalkine",
-      "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
-    },
-    {
-      "texto": "Agenda: leilões do Tesouro dos EUA de 2 anos (US$ 69 bi) e 5 anos (US$ 70 bi) na seg (28/12) e de 7 anos (US$ 44 bi) na ter (29/12); pedidos de seguro-desemprego na qui (31/12)",
-      "categoria": "agenda",
-      "fonte": "Kalkine / Newsquawk",
-      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
-    },
-    {
-      "texto": "Agenda: PMIs oficiais de dezembro da China com data de 31/12 (indústria esperada em 49,4); Japão, Coreia e Alemanha fecham em 31/12 e mercados globais fecham em 01/01",
-      "categoria": "agenda",
-      "fonte": "Newsquawk / Trading Economics",
-      "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+      "texto": "Brent quase estável (−0,14%, US$ 90,67) na madrugada: esperança de negociação direta EUA-Irã compensa novos ataques a petroleiros",
+      "categoria": "mercados",
+      "fonte": "Business Recorder (Reuters)",
+      "url": "https://brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros reabriram no domingo em leve queda: NQ −0,39% (28.162,25) e ES −0,27% (7.474,25) na sessão de 27/12",
+      "texto": "EUA lançam ataque de precisão contra Cuba na madrugada de segunda: F-35 atingem estaleiro naval e instalações militares no porto de Havana; Trump fala em 32 bombas guiadas",
+      "categoria": "geopolitica",
+      "fonte": "ABC News",
+      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    },
+    {
+      "texto": "Futuros em queda na sessão de 28/12 com Cuba e lei de chips: NQ −1,02% (27.984,75) e ES −0,50% (7.457,00); VIX sobe 15,4% a 17,1",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "BTC segue de lado perto de US$ 49 mil no fim de semana (49.182; −0,2% em 24 h); DVOL em 62,7 (+2,5% em 24 h)",
+      "texto": "KOSPI cai 2,05% (5.139,09) com a lei de chips dos EUA; Samsung −2,72% e SK Hynix −3,74%; Nikkei −0,49% (59.947,27)",
+      "categoria": "semis",
+      "fonte": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears"
+    },
+    {
+      "texto": "Em Hong Kong, SMIC cai mais de 5% e Hang Seng Tech mais de 3% no intradia, dentro de queda de 1,4% do Hang Seng",
+      "categoria": "semis",
+      "fonte": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/2-kospi-drop-5-smic-fall-ai-chip-bill-hits-asia-markets"
+    },
+    {
+      "texto": "BTC perde US$ 48 mil após o anúncio do ataque a Cuba (48.142; −3,2% em 24 h); DVOL em 64,9 (+5,8% em 24 h)",
       "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit)"
+      "fonte": "Finbold",
+      "url": "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/"
     }
   ],
   "pontos_sugeridos": [
@@ -66,15 +73,22 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Trump tem até 01/01 para sancionar e diz que vai; Pequim promete contramedidas, com terras raras no radar",
+      "porque": "Lei vira lei sem assinatura de Trump, já derruba chips na Ásia e Pequim ameaça contramedidas, com terras raras no radar",
       "revisao": "2027-01-01"
+    },
+    {
+      "chave": "ataque-eua-cuba",
+      "tema": "Ataque dos EUA a Cuba",
+      "vies": "bear",
+      "peso": 2,
+      "porque": "Nova frente militar puxou futuros e BTC para baixo; EUA ameaçam ataque maior se Cuba reagir e Rússia avalia resposta"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Futuros viam ~85% de alta em 27/01; ata de 30/12 às 16h pode reforçar ou aliviar essa precificação",
+      "porque": "Mercado precifica nova alta em 27/01; ata de qua (30/12) às 16h de Brasília pode reforçar ou aliviar",
       "revisao": "2026-12-30"
     },
     {
@@ -82,23 +96,23 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Novos petroleiros atingidos no Golfo e em Hormuz, ataques houthis à Arábia Saudita e Irã fechado a negociar urânio"
+      "porque": "Ataques a petroleiros seguem, mas esperança de negociação direta EUA-Irã segura o Brent"
     },
     {
       "chave": "demanda-chips-ia",
       "tema": "Demanda por chips de IA",
       "vies": "bull",
       "peso": 1,
-      "porque": "Narrativa de demanda por IA segue de pé, sem fato novo no feriado"
+      "porque": "Narrativa de demanda por IA segue de pé, sem fato novo"
     },
     {
       "chave": "tregua-eua-china",
       "tema": "Trégua comercial EUA-China prorrogada",
       "vies": "bull",
       "peso": 1,
-      "porque": "Trégua vai até 07/2027, mas perde força se a lei de chips for sancionada e Pequim retaliar"
+      "porque": "Trégua vai até 07/2027, mas perde força se Pequim retaliar contra a lei de chips"
     }
   ],
-  "nota_sugerida": -1,
+  "nota_sugerida": -2,
   "escala_nota": 7
 }

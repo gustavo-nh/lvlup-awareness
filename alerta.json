@@ -1,7 +1,16 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T23:43:35Z",
+  "atualizado_em": "2026-12-28T10:43:23Z",
   "alertas": [
+    {
+      "id": "2026-12-28-ataque-eua-cuba",
+      "gerado_em": "2026-12-28T10:43:23Z",
+      "categoria": "geopolitica",
+      "titulo": "EUA lançam ataque militar contra Cuba",
+      "texto": "Trump anuncia ataque de precisão contra Cuba: F-35 atingem estaleiro naval e instalações militares em Havana (32 bombas, segundo ele) e ameaçam ataque maior se Cuba reagir. NQ −1%, VIX +15%, BTC abaixo de US$ 48 mil.",
+      "fonte": "ABC News",
+      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    },
     {
       "id": "2026-12-25-hack-coinbase",
       "gerado_em": "2026-12-26T23:43:35Z",
