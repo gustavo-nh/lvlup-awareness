@@ -1,85 +1,61 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-28T23:44:03Z",
-  "data": "2026-12-28",
-  "janela": "noite",
+  "gerado_em": "2026-12-29T10:43:02Z",
+  "data": "2026-12-29",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Cuba rompe relações diplomáticas com os EUA e manda diplomatas americanos deixarem o país; China, Rússia e México condenam o ataque",
+      "texto": "Trump disse que não \"terminou\" com Cuba, sinalizando possíveis novos ataques; Cuba, Rússia, China, Brasil e México condenaram o bombardeio a Havana",
       "categoria": "geopolitica",
-      "fonte": "Axios",
-      "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+      "fonte": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/business/2026/12/29/oil-prices-settle-lower-shaking-off-us-strike-on-cuba"
     },
     {
-      "texto": "Autoridades do governo Trump disseram à CBS que não há novos ataques planejados contra Cuba; mercado absorveu a notícia por ver o conflito contido",
+      "texto": "Trump afirmou que Washington seguirá conversando com Havana \"por um curto período\" após os ataques de segunda (28/12) ao estaleiro cubano",
       "categoria": "geopolitica",
-      "fonte": "CBS News",
-      "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+      "fonte": "CNBC TV18",
+      "url": "https://www.tradingview.com/news/cnbctv:70aeb7017094b:0/"
     },
     {
-      "texto": "Chancelaria da China promete contramedidas resolutas se a lei de controle de exportação de chips for implementada; lei vigora na sexta (01/01) salvo veto",
+      "texto": "Irã diz que só negocia com os EUA se as sanções forem suspensas e o bloqueio naval acabar; petroleiro foi atingido por projétil a 33 km de Khasab (Omã) no domingo",
       "categoria": "geopolitica",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html"
+      "fonte": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/business/2026/12/29/oil-prices-settle-lower-shaking-off-us-strike-on-cuba"
     },
     {
-      "texto": "Os 34.358 BTC da Mt. Gox foram para oito carteiras novas; nenhuma moeda tinha ido para exchange até a última checagem",
-      "categoria": "cripto",
-      "fonte": "BeInCrypto",
-      "url": "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
+      "texto": "Reserva estratégica de petróleo dos EUA cai a 255,7 milhões de barris, menor nível desde o início da série em 1982 (dados do DOE)",
+      "categoria": "mercados",
+      "fonte": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/business/2026/12/29/oil-prices-settle-lower-shaking-off-us-strike-on-cuba"
     },
     {
-      "texto": "ETFs de BTC à vista acumulam saída líquida de US$ 7,54 bi em 2026 até 24/12 e caminham para o primeiro ano negativo desde o lançamento",
-      "categoria": "cripto",
-      "fonte": "FXStreet (SoSoValue)",
-      "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-slips-below-50k-as-etfs-face-first-annual-outflows-202612282153"
-    },
-    {
-      "texto": "Ata do Fed (reunião de 8–9/12, alta para 4,00%–4,25%) sai qua (30/12) às 16h de Brasília (14h em Nova York); PMI de Chicago às 11h45 de Brasília",
+      "texto": "Bolsa da Coreia tem o último pregão de 2026 amanhã (30/12) e reabre em 04/01 com abertura às 10h locais (22h de 03/01 em Brasília)",
       "categoria": "agenda",
-      "fonte": "Plus500",
-      "url": "https://us.plus500.com/en/newsandmarketinsights/28-december-week-ahead-us-chip-export-law-china-fed-minutes"
-    },
-    {
-      "texto": "PMIs oficiais da China qua (30/12) às 22h30 de Brasília (09h30 de 31/12 em Pequim); seguro-desemprego dos EUA qui (31/12) às 10h30; bolsas dos EUA fechadas sex (01/01)",
-      "categoria": "agenda",
-      "fonte": "Plus500",
-      "url": "https://us.plus500.com/en/newsandmarketinsights/28-december-week-ahead-us-chip-export-law-china-fed-minutes"
+      "fonte": "TradingKey",
+      "url": "https://tradingkey.com/analysis/stocks/more/262363790-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-tradingkey"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street recupera a maior parte da queda da manhã em 28/12: Nasdaq −0,37% (25.093,78), S&P 500 −0,16% (7.418,97) e Dow −0,11% (50.482,30)",
+      "texto": "Ásia sobe em 29/12 puxada por chips: KOSPI +1,93% (5.238,44) e Nikkei +1,35% (60.755,81); SK Hynix +2,03% e Kioxia +1,92%",
       "categoria": "mercados",
-      "fonte": "FinanceFeeds",
-      "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
+      "fonte": "TradingKey",
+      "url": "https://tradingkey.com/analysis/stocks/more/262363790-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-tradingkey"
     },
     {
-      "texto": "Chips se recuperam no pregão de 28/12: Nvidia fecha quase estável após cair cerca de 2% de manhã; Broadcom +1,4% e AMD +0,6%",
-      "categoria": "semis",
-      "fonte": "CBS News",
-      "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+      "texto": "Petróleo devolve o salto do ataque a Cuba em 28/12: Brent −0,7% (US$ 90,15) e WTI −1,3% (US$ 79,89)",
+      "categoria": "mercados",
+      "fonte": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/business/2026/12/29/oil-prices-settle-lower-shaking-off-us-strike-on-cuba"
     },
     {
-      "texto": "Sessão de 28/12: SOX +0,84% (9.825,07) e VIX +4,1% (15,43); futuros à noite com NQ +0,15% (28.227) e ES +0,06% (7.485)",
+      "texto": "Futuros na manhã de 29/12: NQ −0,21% (28.126,75) e ES −0,11% (7.471,75); VIX 15,94 (+3,3%)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "Reportagem do FT de que a OpenAI ficou abaixo das metas internas no 4º tri pesa sobre Oracle (cerca de −3% de manhã), CoreWeave e Nebius",
-      "categoria": "semis",
-      "fonte": "FinanceFeeds",
-      "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
-    },
-    {
-      "texto": "Ações de terras raras sobem com a lei de chips e o risco de retaliação chinesa: USA Rare Earth cerca de +5% e Critical Metals +3,7% no início do pregão",
-      "categoria": "mercados",
-      "fonte": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html"
-    },
-    {
-      "texto": "BTC volta a US$ 49.070 (−0,27% em 24 h) após mínima abaixo de 48 mil pela manhã; DVOL recua a 60,7 (−2,8% em 24 h)",
+      "texto": "BTC em US$ 48.388 (+0,49% em 24 h); DVOL recua a 60,8 (−7,4% em 24 h)",
       "categoria": "cripto",
       "fonte": "precos.json (Yahoo/Deribit)"
     }
@@ -90,7 +66,7 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Lei vigora em 01/01 e Pequim promete contramedidas, com terras raras no radar; chips nos EUA já se recuperaram no dia",
+      "porque": "Lei vigora em 01/01 e Pequim promete contramedidas, com terras raras no radar; sem fato novo nesta manhã",
       "revisao": "2027-01-01"
     },
     {
@@ -98,14 +74,14 @@
       "tema": "Ataque dos EUA a Cuba",
       "vies": "bear",
       "peso": 1,
-      "porque": "Cuba rompe relações, mas EUA dizem não planejar novos ataques e o mercado absorveu; perde força se não houver escalada"
+      "porque": "Trump diz que não terminou com Cuba, mas mantém conversas; mercado absorveu e petróleo devolveu o salto"
     },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Fed subiu juros em 09/12 (4,00%–4,25%); ata de qua (30/12) às 16h de Brasília pode reforçar ou aliviar o viés",
+      "porque": "Fed subiu juros em 09/12 (4,00%–4,25%); ata de amanhã (30/12) às 16h de Brasília pode reforçar ou aliviar o viés",
       "revisao": "2026-12-30"
     },
     {
@@ -113,14 +89,14 @@
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ataques a petroleiros seguem sem fato novo hoje; esperança de negociação direta EUA-Irã segura o petróleo"
+      "porque": "Irã condiciona negociação ao fim de sanções e bloqueio, e ataques a petroleiros seguem; Brent perto de US$ 90"
     },
     {
       "chave": "demanda-chips-ia",
       "tema": "Demanda por chips de IA",
       "vies": "bull",
       "peso": 1,
-      "porque": "SOX sobe no dia, mas a reportagem do FT sobre a OpenAI abaixo das metas é um contraponto a acompanhar"
+      "porque": "SOX subiu em 28/12 e chips asiáticos lideram a alta de hoje; reportagem do FT sobre a OpenAI segue como contraponto"
     },
     {
       "chave": "tregua-eua-china",
