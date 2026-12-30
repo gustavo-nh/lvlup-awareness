@@ -1,11 +1,6 @@
 {
   "versao": 1,
   "disparos": {
-    "noticia|2026-10-29-hack-binance": {
-      "em": "2026-12-20T10:41:05Z",
-      "status": "expirado",
-      "texto": "Hack de cerca de US$ 6,3 bi na Binance"
-    },
     "DVOL|acima|acima|2026-12-20": {
       "em": "2026-12-20T19:54:33Z",
       "status": "enviado",
@@ -40,6 +35,11 @@
       "em": "2026-12-28T10:43:45Z",
       "status": "enviado",
       "texto": "EUA lançam ataque militar contra Cuba"
+    },
+    "noticia|2026-10-29-hack-binance": {
+      "em": "2026-12-30T11:43:01Z",
+      "status": "expirado",
+      "texto": "Hack de cerca de US$ 6,3 bi na Binance"
     }
   },
   "ultima_config_valida": {
