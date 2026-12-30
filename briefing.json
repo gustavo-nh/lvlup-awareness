@@ -1,76 +1,57 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-30T10:43:23Z",
+  "gerado_em": "2026-12-30T23:42:40Z",
   "data": "2026-12-30",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Ata da reunião de 08–09/12 do Fed sai hoje (30/12) às 16h de Brasília (14h em Nova York); mercado vê 83,8% de chance de alta de 0,25 p.p. em janeiro e precifica 0,56 p.p. de altas em 2027",
-      "categoria": "agenda",
-      "fonte": "Investing.com",
-      "url": "https://investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150"
+      "texto": "Ata da reunião de 08–09/12 do Fed: 'quase todos' veem novas altas como provavelmente apropriadas; maioria vê o avanço da inflação 'estagnado' e 'alguns poucos' viram mérito em alta de 0,5 p.p.",
+      "categoria": "bc",
+      "fonte": "TheStreet Pro",
+      "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
     },
     {
-      "texto": "Segundo a Axios, Trump avalia retomar operações militares de grande porte contra o Irã nas próximas semanas, sem pressa para decidir; Vance conversou com o assessor de segurança de Israel em 29/12",
+      "texto": "Após a ata, CME FedWatch mostra 85% de chance de alta de 0,25 p.p. em 27/01 e ~61% de a faixa chegar a 4,50–4,75% até a reunião de 17/03",
+      "categoria": "bc",
+      "fonte": "Spreely",
+      "url": "https://news.spreely.com/stocks-slide-as-fed-minutes-signal-possible-rate-hikes-ahead/"
+    },
+    {
+      "texto": "Agenda de janeiro: payroll de dezembro em 08/01 e CPI de dezembro em 13/01, ambos às 10h30 de Brasília (08h30 em Washington); decisão do Fed em 26–27/01",
+      "categoria": "agenda",
+      "fonte": "TheStreet Pro",
+      "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
+    },
+    {
+      "texto": "Hormuz: UKMTO relata petroleiro atingido por projétil perto de Khasab (Omã) em 28/12, sem vítimas; CENTCOM diz ter destruído embarcação não tripulada iraniana suspeita de lançar minas",
       "categoria": "geopolitica",
-      "fonte": "Investing.com (Axios)",
-      "url": "https://investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150"
-    },
-    {
-      "texto": "Oracle teria obtido empréstimo de até US$ 16 bi da Broadcom para comprar chips de IA sob medida para a OpenAI, segundo a The Information",
-      "categoria": "semis",
-      "fonte": "Investing.com (The Information)",
-      "url": "https://investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150"
-    },
-    {
-      "texto": "ETFs de BTC à vista tiveram saída líquida de ~US$ 12,7 mi em 29/12, após três dias de entradas; 2026 caminha para o primeiro ano inteiro de saídas líquidas",
-      "categoria": "cripto",
-      "fonte": "The Crypto Times (Farside)",
-      "url": "https://www.cryptotimes.io/2026/12/30/bitcoin-price-today-50k-resistance-holds-amid-mixed-etf-flows-and-neutral-technicals/"
-    },
-    {
-      "texto": "CFTC vai recorrer da decisão que suspendeu a aprovação de perpétuos de ações ligados a Kalshi, Bitnomial e Coinbase; CEX.IO suspendeu operações e saques após atividade anormal no sistema",
-      "categoria": "cripto",
-      "fonte": "Gate",
-      "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
-    },
-    {
-      "texto": "Feriados: Coreia fechada em 31/12 e 01/01; Hong Kong sem sessão da tarde em 31/12; China fechada de 01 a 03/01; bolsas dos EUA fechadas em 01/01",
-      "categoria": "agenda",
-      "fonte": "MLQ.ai (Yonhap)",
-      "url": "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21/"
+      "fonte": "Roya News",
+      "url": "https://en.royanews.tv/news/77713/Day-305-%7C-Iran-condemns-US-strikes-on-Cuba%2C-Trump-warns-Tehran-over-Gulf-activity"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Nasdaq fecha 29/12 em −0,61% (24.936,3) puxado por chips e memória; Micron −4,5%, pior ação do S&P 500",
-      "categoria": "semis",
-      "fonte": "Gate",
-      "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
-    },
-    {
-      "texto": "Alphabet cai 1,6% em 29/12 após o Google revelar que um hacker roubou código de dois modelos Gemini",
+      "texto": "Ações dos EUA caem ~1% em 30/12 após a ata hawkish, terceiro dia de queda; S&P 500 fecha perto de 7.317 e apaga o ganho de dezembro; QQQ −1,1%",
       "categoria": "mercados",
-      "fonte": "Yahoo Finance (Investing.com)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html"
+      "fonte": "Spreely",
+      "url": "https://news.spreely.com/stocks-slide-as-fed-minutes-signal-possible-rate-hikes-ahead/"
     },
     {
-      "texto": "KOSPI fecha o último pregão de 2026 em −1,16% (5.177,8), com Samsung caindo mais de 2%; Nikkei +0,5% (61.060,5) e Taiex +0,78%",
+      "texto": "Treasury de 10 anos em 5,06%–5,07% e de 2 anos em 4,85% após a ata; ouro −0,4% (US$ 3.527) e prata −1,5%",
       "categoria": "mercados",
-      "fonte": "MLQ.ai (Yonhap)",
-      "url": "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21/"
+      "fonte": "TheStreet Pro; Spreely",
+      "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
     },
     {
-      "texto": "Futuros na manhã de 30/12: NQ +0,29% (28.101,25) e ES +0,02% (7.456,25); VIX em 15,73 (+1,2%)",
+      "texto": "Sessão de 30/12: NQ −0,76% (27.807,25), ES −0,91% (7.387,5), SOX −1,49% (9.491,4); VIX fecha em 16,82 (+8,2%)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "BTC em US$ 48.572 (+0,34% em 24 h), DVOL em 59,1 (−2,9%); liquidações de US$ 61,3 mi em 24 h, a maioria de compradas",
+      "texto": "BTC em US$ 49.875 (+3,8% em 24 h) na contramão das bolsas; DVOL em 60,6",
       "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit); Gate",
-      "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
+      "fonte": "precos.json (Yahoo/Deribit)"
     }
   ],
   "pontos_sugeridos": [
@@ -79,23 +60,15 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Treasury de 10 anos acima de 5% e ~84% de chance de alta em janeiro; ata de hoje pode reforçar o viés",
-      "revisao": "2026-12-30"
-    },
-    {
-      "chave": "ata-fed-30-12",
-      "tema": "Ata do Fed em 30/12",
-      "vies": "neutro",
-      "peso": 2,
-      "porque": "Ata da alta de 09/12 sai hoje às 16h de Brasília; sinal de novas altas → bear, debate sobre pausa → bull",
-      "revisao": "2026-12-30"
+      "porque": "Ata confirmou que quase todos veem mais altas; 85% de chance de alta em 27/01, Treasury de 10 anos acima de 5% e bolsas em queda",
+      "revisao": "2027-01-27"
     },
     {
       "chave": "controle-exportacao-chips",
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Lei de chips vira lei em 01/01 sem assinatura de Trump e foi citada na queda de chips nos EUA e na Coreia; Micron e Samsung lideraram as perdas",
+      "porque": "Lei de chips vira lei em 01/01 sem assinatura de Trump; SOX caiu mais 1,5% hoje",
       "revisao": "2027-01-01"
     },
     {
@@ -103,14 +76,14 @@
       "tema": "Ataque dos EUA a Cuba",
       "vies": "bear",
       "peso": 1,
-      "porque": "Ainda citado entre os fatores de risco na Ásia, mas sem retaliação cubana e sem desdobramento novo"
+      "porque": "Sem retaliação cubana nem desdobramento novo; segue como risco de fundo"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Trump avalia retomar grandes operações contra o Irã nas próximas semanas; petróleo por ora segue sem reagir"
+      "porque": "Ataques a navios seguem em Hormuz e Trump avalia retomar grandes operações contra o Irã nas próximas semanas"
     },
     {
       "chave": "tregua-eua-china",
