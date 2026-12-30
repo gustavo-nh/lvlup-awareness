@@ -1,86 +1,76 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-29T23:43:47Z",
-  "data": "2026-12-29",
-  "janela": "noite",
+  "gerado_em": "2026-12-30T10:43:23Z",
+  "data": "2026-12-30",
+  "janela": "manha",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Cuba rompeu relações diplomáticas com os EUA na segunda (28/12) após o bombardeio a Havana; até agora não houve retaliação militar cubana",
-      "categoria": "geopolitica",
-      "fonte": "Reuters (via WTVB)",
-      "url": "https://wtvbam.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+      "texto": "Ata da reunião de 08–09/12 do Fed sai hoje (30/12) às 16h de Brasília (14h em Nova York); mercado vê 83,8% de chance de alta de 0,25 p.p. em janeiro e precifica 0,56 p.p. de altas em 2027",
+      "categoria": "agenda",
+      "fonte": "Investing.com",
+      "url": "https://investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150"
     },
     {
-      "texto": "Novos ataques a navios em Hormuz em 29/12; EUA dizem ter destruído drone marítimo que tentava plantar minas, mas os fluxos de petróleo do Oriente Médio seguem firmes",
+      "texto": "Segundo a Axios, Trump avalia retomar operações militares de grande porte contra o Irã nas próximas semanas, sem pressa para decidir; Vance conversou com o assessor de segurança de Israel em 29/12",
       "categoria": "geopolitica",
-      "fonte": "Rigzone (via The Circuitry)",
-      "url": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+      "fonte": "Investing.com (Axios)",
+      "url": "https://investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150"
     },
     {
-      "texto": "Reuters: Google espera igualar o volume da Nvidia nas fábricas terceirizadas em 2027 e distribuidores relatam mais cancelamentos de pedidos de chips Nvidia",
+      "texto": "Oracle teria obtido empréstimo de até US$ 16 bi da Broadcom para comprar chips de IA sob medida para a OpenAI, segundo a The Information",
       "categoria": "semis",
-      "fonte": "Stocktwits (Reuters)",
-      "url": "https://www.tradingview.com/news/stocktwits:1b0948b67094b:0-google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/"
+      "fonte": "Investing.com (The Information)",
+      "url": "https://investing.com/news/economy-news/fed-minutes-ai-financing-and-cyberattacks--whats-moving-markets-5107150"
     },
     {
-      "texto": "ETFs de BTC à vista tiveram entrada líquida de US$ 147,8 mi em 28/12, terceiro dia seguido; carteiras ligadas à Mt. Gox moveram 34.358 BTC (~US$ 1,66 bi)",
+      "texto": "ETFs de BTC à vista tiveram saída líquida de ~US$ 12,7 mi em 29/12, após três dias de entradas; 2026 caminha para o primeiro ano inteiro de saídas líquidas",
       "categoria": "cripto",
-      "fonte": "The Crypto Times",
-      "url": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains"
+      "fonte": "The Crypto Times (Farside)",
+      "url": "https://www.cryptotimes.io/2026/12/30/bitcoin-price-today-50k-resistance-holds-amid-mixed-etf-flows-and-neutral-technicals/"
     },
     {
-      "texto": "Ata da reunião de 08–09/12 do Fed sai amanhã (30/12) às 16h de Brasília (14h em Nova York); futuros apontavam ~85% de chance de alta em 27/01",
-      "categoria": "agenda",
-      "fonte": "Kalkine Media",
-      "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+      "texto": "CFTC vai recorrer da decisão que suspendeu a aprovação de perpétuos de ações ligados a Kalshi, Bitnomial e Coinbase; CEX.IO suspendeu operações e saques após atividade anormal no sistema",
+      "categoria": "cripto",
+      "fonte": "Gate",
+      "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
     },
     {
-      "texto": "Bolsas dos EUA fecham na sexta (01/01) pelo Ano-Novo; contrato de fevereiro do Brent vence na quinta (31/12)",
+      "texto": "Feriados: Coreia fechada em 31/12 e 01/01; Hong Kong sem sessão da tarde em 31/12; China fechada de 01 a 03/01; bolsas dos EUA fechadas em 01/01",
       "categoria": "agenda",
-      "fonte": "Rigzone (via The Circuitry)",
-      "url": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+      "fonte": "MLQ.ai (Yonhap)",
+      "url": "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Wall Street fecha em queda em 29/12 com temor sobre IA e yields mais altos: S&P 500 −0,34%; setor de energia sobe mais de 1%",
-      "categoria": "mercados",
-      "fonte": "Rigzone (via The Circuitry)",
-      "url": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
-    },
-    {
-      "texto": "Treasury de 10 anos volta a passar de 5% em 29/12 pela primeira vez desde 04/12, pesando sobre ativos de risco junto com a lei de chips",
-      "categoria": "mercados",
-      "fonte": "Reuters (via WTVB)",
-      "url": "https://wtvbam.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
-    },
-    {
-      "texto": "Nvidia cai 1,5% em 29/12 após reportagem da Reuters sobre clientes migrando para chips do Google e da AMD; Alphabet −1,5% e Meta −1%",
+      "texto": "Nasdaq fecha 29/12 em −0,61% (24.936,3) puxado por chips e memória; Micron −4,5%, pior ação do S&P 500",
       "categoria": "semis",
-      "fonte": "Stocktwits (Reuters)",
-      "url": "https://www.tradingview.com/news/stocktwits:1b0948b67094b:0-google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/"
+      "fonte": "Gate",
+      "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
     },
     {
-      "texto": "SOX fecha 29/12 em −1,94% (9.634,8), devolvendo a alta de segunda",
-      "categoria": "semis",
-      "fonte": "precos.json (Yahoo/Deribit)"
-    },
-    {
-      "texto": "Petróleo cai de novo apesar dos ataques em Hormuz: Brent −0,87% (US$ 89,37) e WTI −1,2% (US$ 78,93) em 29/12",
+      "texto": "Alphabet cai 1,6% em 29/12 após o Google revelar que um hacker roubou código de dois modelos Gemini",
       "categoria": "mercados",
-      "fonte": "Rigzone (via The Circuitry)",
-      "url": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"
+      "fonte": "Yahoo Finance (Investing.com)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html"
     },
     {
-      "texto": "Futuros na noite de 29/12: NQ −0,06% (28.002,75) e ES −0,06% (7.450,25); VIX fechou em 15,55 (+0,8%)",
+      "texto": "KOSPI fecha o último pregão de 2026 em −1,16% (5.177,8), com Samsung caindo mais de 2%; Nikkei +0,5% (61.060,5) e Taiex +0,78%",
+      "categoria": "mercados",
+      "fonte": "MLQ.ai (Yonhap)",
+      "url": "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21/"
+    },
+    {
+      "texto": "Futuros na manhã de 30/12: NQ +0,29% (28.101,25) e ES +0,02% (7.456,25); VIX em 15,73 (+1,2%)",
       "categoria": "mercados",
       "fonte": "precos.json (Yahoo/Deribit)"
     },
     {
-      "texto": "BTC em US$ 48.018 (−1,84% em 24 h), devolvendo a alta da manhã; DVOL estável em 60,4",
+      "texto": "BTC em US$ 48.572 (+0,34% em 24 h), DVOL em 59,1 (−2,9%); liquidações de US$ 61,3 mi em 24 h, a maioria de compradas",
       "categoria": "cripto",
-      "fonte": "precos.json (Yahoo/Deribit)"
+      "fonte": "precos.json (Yahoo/Deribit); Gate",
+      "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-december-30-2026-26569544"
     }
   ],
   "pontos_sugeridos": [
@@ -89,7 +79,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Treasury de 10 anos de volta acima de 5% e mercado precificando alta em janeiro; ata de amanhã pode reforçar o viés",
+      "porque": "Treasury de 10 anos acima de 5% e ~84% de chance de alta em janeiro; ata de hoje pode reforçar o viés",
       "revisao": "2026-12-30"
     },
     {
@@ -97,7 +87,7 @@
       "tema": "Ata do Fed em 30/12",
       "vies": "neutro",
       "peso": 2,
-      "porque": "Ata da alta de 09/12 sai às 16h de Brasília; sinal de novas altas → bear, debate sobre pausa → bull",
+      "porque": "Ata da alta de 09/12 sai hoje às 16h de Brasília; sinal de novas altas → bear, debate sobre pausa → bull",
       "revisao": "2026-12-30"
     },
     {
@@ -105,7 +95,7 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Lei de chips citada pela Reuters entre os fatores da queda de hoje; Nvidia ainda pressionada por clientes migrando para rivais",
+      "porque": "Lei de chips vira lei em 01/01 sem assinatura de Trump e foi citada na queda de chips nos EUA e na Coreia; Micron e Samsung lideraram as perdas",
       "revisao": "2027-01-01"
     },
     {
@@ -113,14 +103,14 @@
       "tema": "Ataque dos EUA a Cuba",
       "vies": "bear",
       "peso": 1,
-      "porque": "Cuba rompeu relações, mas sem retaliação militar; mercado e petróleo seguem absorvendo o tema"
+      "porque": "Ainda citado entre os fatores de risco na Ásia, mas sem retaliação cubana e sem desdobramento novo"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
       "peso": 1,
-      "porque": "Novos ataques a navios e tentativa de minar o estreito; Irã mantém condições para negociar, mas petróleo segue caindo"
+      "porque": "Trump avalia retomar grandes operações contra o Irã nas próximas semanas; petróleo por ora segue sem reagir"
     },
     {
       "chave": "tregua-eua-china",
