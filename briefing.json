@@ -1,65 +1,65 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-31T10:43:12Z",
+  "gerado_em": "2026-12-31T23:43:44Z",
   "data": "2026-12-31",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Trump reuniu a equipe de segurança nacional em Mar-a-Lago na quarta (30/12) para avaliar novos ataques ao Irã, segundo Axios e NYT; autoridade dos EUA diz que ele 'ainda não decidiu'",
-      "categoria": "geopolitica",
-      "fonte": "Arab News (Axios/NYT)",
-      "url": "https://www.arabnews.com/middle-east/trump-mulling-new-attacks-on-iran-axios-and-nyt-3018352"
+      "texto": "Pedidos de seguro-desemprego nos EUA sobem para 188 mil na semana até 26/12 (consenso 190 mil; anterior revisado 182 mil); pedidos contínuos caem a 1,637 mi, menor nível desde fev/2023",
+      "categoria": "macro",
+      "fonte": "Reuters (KELO)",
+      "url": "https://kelo.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/"
     },
     {
-      "texto": "Lei de controle de exportação de chips vira lei em 01/01 sem assinatura de Trump: multa por violação sobe para US$ 1,2 mi e Blackwell da Nvidia fica vetado para a China",
+      "texto": "Lei de controle de exportação de chips vale a partir de amanhã (01/01), com bolsas dos EUA fechadas; o primeiro pregão sob as novas regras é na segunda (04/01)",
       "categoria": "semis",
-      "fonte": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s"
+      "fonte": "Kalkine",
+      "url": "https://kalkine.ca/news/technology/with-a-chip-export-law-arriving-and-shares-40-under-their-peak-is-nvidia-nasdaqnvda-ready-for-its-new-years-day-test"
     },
     {
-      "texto": "Assessores do governo chinês dizem que Pequim deve começar com retaliação modesta quando as restrições entrarem em vigor em janeiro, guardando medidas mais pesadas",
+      "texto": "China ameaça 'contramedidas resolutas' contra a lei de chips, sem anunciar nenhuma; a pausa chinesa nos controles amplos de terras raras termina em 10/01",
       "categoria": "geopolitica",
-      "fonte": "Quartz (Bloomberg)",
-      "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+      "fonte": "investingLive",
+      "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
     },
     {
-      "texto": "Trump diz, sem apresentar provas, que o Irã pode ser a origem das armas 'poderosas' de Cuba que justificaram o ataque à ilha: 'Could have been Iran'",
-      "categoria": "geopolitica",
-      "fonte": "Bloomberg (Hawaii Tribune-Herald)",
-      "url": "https://www.hawaiitribune-herald.com/2026/12/31/nation-world-news/trump-says-iran-may-be-source-of-powerful-cuban-weapons/"
-    },
-    {
-      "texto": "Hoje (31/12): pedidos semanais de seguro-desemprego nos EUA às 10h30 de Brasília (08h30 em Washington), no último pregão de 2026; Japão e Coreia sem pregão hoje",
+      "texto": "Próximo payroll (dezembro) sai em 08/01; em novembro, a folha caiu 6 mil vagas e o desemprego ficou em 4,0%",
       "categoria": "agenda",
-      "fonte": "IC Markets",
-      "url": "https://www.ic.com/blog/stock-futures-steady-as-wall-street-extends-losses-31th-december-2026-ic/"
+      "fonte": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Futuros em queda no último dia do ano: NQ −1,0% (27.741) e ES −1,18% (7.367,25) às 07h de Brasília; VIX em 17,7 (+5,2%); sem gatilho específico apontado",
+      "texto": "Wall Street fecha 2026 em queda: S&P 500 −0,9% (7.265,61), Nasdaq −1,0% e Dow −0,9%; no ano, S&P +6,1% e Nasdaq +5,4%. NQ −1,25% (27.471), ES −1,16% e SOX −1,6% na sessão",
       "categoria": "mercados",
-      "fonte": "precos.json (Yahoo/Deribit); Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4687796-sp500-nasdaq-dow-jones-outlook-stock-market"
+      "fonte": "AP (ABC News); precos.json (Yahoo/Deribit)",
+      "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
     },
     {
-      "texto": "BTC sobe 4,95% em 24 h para US$ 50.964 após desenvolvedores avançarem no consenso sobre o upgrade de segurança 'Waystone'; máxima de US$ 51.038 na Ásia",
-      "categoria": "cripto",
-      "fonte": "Longbridge (Zhitong); precos.json (Yahoo/Deribit)",
-      "url": "https://longbridge.com/en/news/310122773"
-    },
-    {
-      "texto": "Alta do BTC liquidou cerca de US$ 49,8 mi em posições vendidas em 4 h, contra US$ 2,5 mi em compradas (CoinGlass); volume em 24 h sobe ~15% para US$ 22 bi",
-      "categoria": "cripto",
-      "fonte": "Bloomingbit",
-      "url": "https://en.bloomingbit.io/feed/news/127723"
-    },
-    {
-      "texto": "Treasury de 10 anos em 5,12% na madrugada; em 2026, S&P 500 acumula +7,1% e Nasdaq +6,4% antes do último pregão",
+      "texto": "Petróleo dispara: Brent +5,3% (US$ 88,80) e WTI +5,5% (US$ 80,59) às 06h de Brasília, após o NYT dizer que Trump pesa seriamente nova rodada de ataques ao Irã",
       "categoria": "mercados",
-      "fonte": "IC Markets",
-      "url": "https://www.ic.com/blog/stock-futures-steady-as-wall-street-extends-losses-31th-december-2026-ic/"
+      "fonte": "Irish Times (Reuters)",
+      "url": "https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/"
+    },
+    {
+      "texto": "Treasury de 10 anos em 5,16% no fim da manhã (12h de Brasília), com o mercado precificando mais altas do Fed em 2027",
+      "categoria": "mercados",
+      "fonte": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"
+    },
+    {
+      "texto": "BTC devolve a alta: máxima de US$ 51.648 na noite de 30/12 e volta abaixo de US$ 50 mil; −1,41% em 24 h (49.182), com petróleo e juros pesando",
+      "categoria": "cripto",
+      "fonte": "Motley Fool; CryptoSlate; precos.json (Yahoo/Deribit)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
+    },
+    {
+      "texto": "Hack na Bittensor drena cerca de US$ 39 mi em TAO; a rede parou na quarta (30/12) e o TAO cai 14% (US$ 154)",
+      "categoria": "cripto",
+      "fonte": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
     }
   ],
   "pontos_sugeridos": [
@@ -68,7 +68,7 @@
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Ata indicou mais altas, Treasury de 10 anos segue acima de 5,1% e futuros caem pelo quarto dia",
+      "porque": "Treasury de 10 anos sobe a 5,16% e o mercado segue precificando alta em janeiro; S&P cai 2,2% na semana",
       "revisao": "2027-01-27"
     },
     {
@@ -76,36 +76,37 @@
       "tema": "Controle de exportação de chips",
       "vies": "bear",
       "peso": 2,
-      "porque": "Lei entra em vigor amanhã (01/01) e China promete retaliar, começando com medidas modestas",
-      "revisao": "2027-01-01"
+      "porque": "Lei vale a partir de 01/01; primeiro pregão sob as regras é 04/01 e a China promete contramedidas",
+      "revisao": "2027-01-04"
     },
     {
       "chave": "tensao-ira-hormuz",
       "tema": "Tensão EUA-Irã em Hormuz",
       "vies": "bear",
-      "peso": 1,
-      "porque": "Trump reuniu equipe para avaliar novos ataques ao Irã, ainda sem decisão"
+      "peso": 2,
+      "porque": "Relato do NYT de que Trump pesa novos ataques levou o petróleo a +5% e pesou em juros e risco"
     },
     {
       "chave": "ataque-eua-cuba",
       "tema": "Ataque dos EUA a Cuba",
       "vies": "bear",
       "peso": 1,
-      "porque": "Trump liga armas cubanas ao Irã, sem provas; sem retaliação cubana até agora"
+      "porque": "Sem desdobramento novo; tema segue aberto após o ataque de 28/12"
     },
     {
       "chave": "tregua-eua-china",
       "tema": "Trégua comercial EUA-China prorrogada",
       "vies": "bull",
       "peso": 1,
-      "porque": "Trégua segue vigente, mas perde força se Pequim retaliar contra a lei de chips"
+      "porque": "Trégua vigente até julho, mas a pausa chinesa em terras raras vence em 10/01 e a lei de chips pode provocar retaliação",
+      "revisao": "2027-01-10"
     },
     {
       "chave": "upgrade-seguranca-bitcoin",
       "tema": "Consenso sobre upgrade de segurança do Bitcoin",
       "vies": "bull",
       "peso": 1,
-      "porque": "Avanço no 'Waystone' reduz o temor pós-quântico que derrubou o BTC abaixo de US$ 41 mil em dezembro"
+      "porque": "Revisões no 'Waystone' aliviaram o temor pós-quântico, mas a alta foi devolvida com o petróleo e os juros"
     }
   ],
   "nota_sugerida": -2,
