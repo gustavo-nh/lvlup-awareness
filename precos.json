@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "gerado_em": "2027-01-01T03:41:17Z",
-  "gerado_em_brt": "2027-01-01 00:41",
+  "gerado_em": "2027-01-01T10:41:06Z",
+  "gerado_em_brt": "2027-01-01 07:41",
   "marcos_meses": 3,
   "ativos": {
     "NQ": {
@@ -13,16 +13,10 @@
       "fechamento_anterior": 27819.25,
       "variacao_dia_pct": -1.25,
       "max_3m": 31616.5,
-      "min_3m": 0.0,
+      "min_3m": 24976.5,
       "ath": 31616.5,
       "ath_data": "2026-10-05",
-      "marcos_recentes": [
-        {
-          "data": "2026-12-31",
-          "tipo": "min_3m",
-          "valor": 0.0
-        }
-      ],
+      "marcos_recentes": [],
       "desatualizado": false,
       "erro": null
     },
@@ -35,16 +29,10 @@
       "fechamento_anterior": 7391.5,
       "variacao_dia_pct": -1.16,
       "max_3m": 7897.5,
-      "min_3m": 0.0,
+      "min_3m": 6862.25,
       "ath": 7897.5,
       "ath_data": "2026-10-05",
-      "marcos_recentes": [
-        {
-          "data": "2026-12-31",
-          "tipo": "min_3m",
-          "valor": 0.0
-        }
-      ],
+      "marcos_recentes": [],
       "desatualizado": false,
       "erro": null
     },
@@ -70,8 +58,8 @@
       "ultimo": 17.69,
       "hora_ultimo": "2026-12-31T21:15:01Z",
       "sessao": "2026-12-31",
-      "fechamento_anterior": 16.82,
-      "variacao_dia_pct": 5.17,
+      "fechamento_anterior": 17.69,
+      "variacao_dia_pct": 0.0,
       "max_3m": 40.029998779296875,
       "min_3m": 14.6899995803833,
       "ath": 89.52999877929688,
@@ -112,10 +100,10 @@
     "BTC": {
       "fonte": "deribit",
       "simbolo": "BTC-PERPETUAL",
-      "ultimo": 49224.0,
-      "hora_ultimo": "2027-01-01T03:41:20Z",
+      "ultimo": 49467.5,
+      "hora_ultimo": "2027-01-01T10:41:09Z",
       "sessao": "2027-01-01",
-      "variacao_24h_pct": -3.57,
+      "variacao_24h_pct": -2.88,
       "max_3m": 87248.5,
       "min_3m": 40500.0,
       "ath": 126307.0,
@@ -127,10 +115,10 @@
     "DVOL": {
       "fonte": "deribit",
       "simbolo": "BTC-DVOL",
-      "ultimo": 60.21,
-      "hora_ultimo": "2027-01-01T03:00:00Z",
+      "ultimo": 57.54,
+      "hora_ultimo": "2027-01-01T10:00:00Z",
       "sessao": "2027-01-01",
-      "variacao_24h_pct": 3.13,
+      "variacao_24h_pct": -1.84,
       "desatualizado": false,
       "erro": null
     }
