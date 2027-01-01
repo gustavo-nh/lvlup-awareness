@@ -30,6 +30,11 @@
       "em": "2026-12-30T11:43:01Z",
       "status": "expirado",
       "texto": "Hack de cerca de US$ 6,3 bi na Binance"
+    },
+    "noticia|2027-01-01-ataque-eua-israel-ira": {
+      "em": "2027-01-01T23:45:32Z",
+      "status": "enviado",
+      "texto": "EUA e Israel retomam ataques contra o Irã"
     }
   },
   "ultima_config_valida": {
