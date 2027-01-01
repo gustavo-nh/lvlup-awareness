@@ -1,7 +1,16 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T10:43:23Z",
+  "atualizado_em": "2027-01-01T23:44:38Z",
   "alertas": [
+    {
+      "id": "2027-01-01-ataque-eua-israel-ira",
+      "gerado_em": "2027-01-01T23:44:38Z",
+      "categoria": "geopolitica",
+      "titulo": "EUA e Israel retomam ataques contra o Irã",
+      "texto": "Trump anuncia na noite de 01/01 ataque com mísseis, aviões e drones ao Irã; Israel diz ter retomado ataques a comandantes, lançadores e defesa aérea. TV iraniana relata explosões em Teerã. BTC abaixo de US$ 48 mil.",
+      "fonte": "AP",
+      "url": "https://www.wpxi.com/news/local/president-trump-says-us-israel-have-launched-joint-campaign-against-iran/QMSNYNVL7NCDVDHK3VNNRTUTNY/"
+    },
     {
       "id": "2026-12-28-ataque-eua-cuba",
       "gerado_em": "2026-12-28T10:43:23Z",

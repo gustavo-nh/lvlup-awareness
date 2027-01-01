@@ -1,56 +1,64 @@
 {
   "versao": 1,
-  "gerado_em": "2027-01-01T10:43:10Z",
+  "gerado_em": "2027-01-01T23:44:38Z",
   "data": "2027-01-01",
-  "janela": "manha",
+  "janela": "noite",
   "modo": "util",
   "fatos_relevantes": [
     {
-      "texto": "Trump diz que não há 'nada iminente' contra o Irã, mas que o país 'está se comportando mal'; Casa Branca nega ataques no Irã na noite de 31/12 após relatos de explosões em Qeshm e Bandar Abbas",
+      "texto": "Israel diz ter retomado ataques contra comandantes, lançadores de mísseis e defesa aérea no centro e oeste do Irã; Irã já ameaçou alvos no Golfo, incluindo cabos submarinos e data centers",
       "categoria": "geopolitica",
-      "fonte": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-nothing-imminent-planned-against-iran-even-though-its-misbehaving/"
+      "fonte": "AP (via WPXI)",
+      "url": "https://www.wpxi.com/news/local/president-trump-says-us-israel-have-launched-joint-campaign-against-iran/QMSNYNVL7NCDVDHK3VNNRTUTNY/"
     },
     {
-      "texto": "Chanceleres de Catar, Egito, Turquia, Arábia Saudita e Paquistão planejam ir a Teerã no domingo (03/01) para destravar a negociação EUA-Irã, segundo duas autoridades árabes citadas pelo Canal 12",
+      "texto": "Reino Unido retira temporariamente seus funcionários do Irã por causa da situação de segurança, horas antes dos ataques",
       "categoria": "geopolitica",
-      "fonte": "UNN",
-      "url": "https://unn.ua/en/news/explosions-rang-out-in-iran-on-new-years-eve-reports-emerged-of-a-possible-us-attack"
+      "fonte": "The New Arab",
+      "url": "https://www.newarab.com/news/uk-withdraws-iran-staff-amid-war-fears-israel-kills-20-gaza"
     },
     {
-      "texto": "Hormuz: o JMIC conta ao menos 22 navios atingidos desde o início de dezembro e mantém ameaça 'crítica'; Guarda Revolucionária diz que 7 petroleiros pegaram fogo na noite de 31/12 (alegação iraniana)",
+      "texto": "Marinha do Irã diz que dois petroleiros pegaram fogo após atingir minas a leste do Estreito de Hormuz em 01/01",
       "categoria": "geopolitica",
-      "fonte": "EA WorldView",
-      "url": "https://eaworldview.com/2027/01/us-war-on-iran-israel-gaza-10-killed/"
+      "fonte": "Il Sole 24 Ore",
+      "url": "https://en.ilsole24ore.com/art/iran-war-latest-news-two-oil-tankers-ablaze-after-striking-mines-in-the-strait-of-hormuz-AJKSZ91C"
     },
     {
-      "texto": "Lei de controle de exportação de chips vira lei sem assinatura de Trump (vigência 01/01 pela AP, 02/01 pela Bloomberg); China ainda não anunciou contramedida concreta",
-      "categoria": "semis",
-      "fonte": "Storm Media",
-      "url": "https://world.storm.mg/articles/1196227"
+      "texto": "Agenda: ISM industrial na terça (05/01) às 12h de Brasília (consenso 55,1); payroll de dezembro na sexta (08/01) às 10h30 de Brasília (consenso 70 mil vagas, desemprego 4,1%)",
+      "categoria": "agenda",
+      "fonte": "FX Leaders",
+      "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
     }
   ],
   "moveu_mercados": [
     {
-      "texto": "Petróleo fecha 31/12 em forte alta: Brent +7,1% (US$ 90,33) e WTI +5,9% (US$ 80,87); Treasury de 10 anos termina 2026 perto de 5,21%, primeiro fechamento anual acima de 5% desde 2001",
-      "categoria": "mercados",
-      "fonte": "crypto.news",
-      "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
+      "texto": "Trump anuncia na noite de 01/01 ataque com mísseis, aviões e drones ao Irã, com participação de Israel; TV estatal iraniana relata explosões em Teerã (BTC −4,07% em 24 h, 47.188,5)",
+      "categoria": "geopolitica",
+      "fonte": "AP (via WPXI); precos.json (Yahoo/Deribit)",
+      "url": "https://www.wpxi.com/news/local/president-trump-says-us-israel-have-launched-joint-campaign-against-iran/QMSNYNVL7NCDVDHK3VNNRTUTNY/"
     },
     {
-      "texto": "BTC segue abaixo de US$ 50 mil no Ano-Novo: −2,88% em 24 h (49.467,5), com US$ 102,5 mi em liquidações de futuros em 24 h até 02h06 de Brasília, 88% de posições compradas",
+      "texto": "BTC perde US$ 48 mil às 18h19 de Brasília após relato do NY Post de ataque iminente ao Irã; US$ 35,3 mi liquidados em 15 min na Binance e Bybit, 99,8% compradas",
       "categoria": "cripto",
-      "fonte": "crypto.news; precos.json (Yahoo/Deribit)",
-      "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
+      "fonte": "The Defiant",
+      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide"
     }
   ],
   "pontos_sugeridos": [
+    {
+      "chave": "tensao-ira-hormuz",
+      "tema": "Guerra EUA-Irã retomada",
+      "vies": "bear",
+      "peso": 3,
+      "porque": "EUA e Israel voltaram a atacar o Irã na noite de 01/01; risco de retaliação no Golfo e em Hormuz antes da reabertura dos futuros no domingo",
+      "revisao": "2027-01-03"
+    },
     {
       "chave": "fed-hawkish",
       "tema": "Fed com viés de alta de juros",
       "vies": "bear",
       "peso": 2,
-      "porque": "Treasury de 10 anos fecha o ano perto de 5,21% e a ata de dezembro mostra quase todos a favor de novas altas",
+      "porque": "Treasury de 10 anos fechou 2026 perto de 5,21% e a ata de dezembro mostra maioria a favor de novas altas; petróleo em alta agrava",
       "revisao": "2027-01-27"
     },
     {
@@ -60,14 +68,6 @@
       "peso": 2,
       "porque": "Lei em vigor; primeiro pregão sob as regras é 04/01 e a China promete contramedidas ainda não detalhadas",
       "revisao": "2027-01-04"
-    },
-    {
-      "chave": "tensao-ira-hormuz",
-      "tema": "Tensão EUA-Irã em Hormuz",
-      "vies": "bear",
-      "peso": 2,
-      "porque": "Ataques a navios seguem e petróleo passou de US$ 90; Trump diz 'nada iminente' e há missão diplomática a Teerã em 03/01",
-      "revisao": "2027-01-03"
     },
     {
       "chave": "ataque-eua-cuba",
@@ -83,8 +83,16 @@
       "peso": 1,
       "porque": "Trégua vigente até julho, mas a pausa chinesa em terras raras vence em 10/01 e a lei de chips pode provocar retaliação",
       "revisao": "2027-01-10"
+    },
+    {
+      "chave": "payroll-08-01",
+      "tema": "Payroll de dezembro em 08/01",
+      "vies": "neutro",
+      "peso": 2,
+      "porque": "Consenso de 70 mil com Fed inclinado a subir juros; dado forte → bear (alta em janeiro mais provável), dado fraco sem susto → bull",
+      "revisao": "2027-01-08"
     }
   ],
-  "nota_sugerida": -2,
+  "nota_sugerida": -3,
   "escala_nota": 7
 }
