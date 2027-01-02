@@ -35,6 +35,11 @@
       "em": "2027-01-01T23:45:32Z",
       "status": "enviado",
       "texto": "EUA e Israel retomam ataques contra o Irã"
+    },
+    "noticia|2027-01-02-retaliacao-ira-golfo": {
+      "em": "2027-01-02T10:44:55Z",
+      "status": "enviado",
+      "texto": "Irã retalia contra Golfo e embaixada dos EUA em Riad"
     }
   },
   "ultima_config_valida": {
