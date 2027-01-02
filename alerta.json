@@ -1,7 +1,16 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T23:44:38Z",
+  "atualizado_em": "2027-01-02T10:44:35Z",
   "alertas": [
+    {
+      "id": "2027-01-02-retaliacao-ira-golfo",
+      "gerado_em": "2027-01-02T10:44:35Z",
+      "categoria": "geopolitica",
+      "titulo": "Irã retalia contra Golfo e embaixada dos EUA em Riad",
+      "texto": "Irã lança mísseis e drones contra Israel e países do Golfo; Arábia intercepta 5 mísseis balísticos rumo a al-Kharj e a embaixada dos EUA em Riad pega fogo após ataque aéreo (WSJ), sem vítimas. Trump promete atingir a energia iraniana se o Golfo for alvo.",
+      "fonte": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+    },
     {
       "id": "2027-01-01-ataque-eua-israel-ira",
       "gerado_em": "2027-01-01T23:44:38Z",
